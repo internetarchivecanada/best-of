@@ -26,6 +26,8 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 
 
 def fmt_date(d):
+    if d and len(d) == 7:
+        return datetime.date.fromisoformat(d + "-01").strftime("%B %Y")
     try:
         dt = datetime.date.fromisoformat(d)
         return dt.strftime("%-d %B %Y")
@@ -202,7 +204,7 @@ def tile(it, up=""):
     author = f" · {e(it['author'])}" if it.get("author") else ""
     href = f"{up}item/{e(it['id'])}/"
     hay = " ".join(str(it.get(f) or "") for f in ("title", "outlet", "author", "summary", "quote", "speakers", "date"))
-    hay += " " + fmt_date(it["date"]) + " " + KINDS[it["kind"]][0]
+    hay += " " + fmt_date(it["date"]) + " " + KINDS[it["kind"]][0] + " " + " ".join(it.get("topics", []))
     data = f'data-kind="{it["kind"]}" data-key="{1 if it.get("key") else 0}" data-id="{e(it["id"])}" data-s="{e(fold(hay))}"'
     if playable:
         data += f' data-embed="{e(embed_src(it))}"'

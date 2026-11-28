@@ -1,0 +1,68 @@
+===== OL
+10570 2019-01-22 | The Guardian | Internet Archive's ebook loans face UK copyright challenge
+10536 2019-01-27 | Forbes | The Open Library Faces The Society of Authors
+10397 2019-02-25 | Forbes | The Open Library Now Faces The National Writers Union
+10162 2019-04-11 | Boing Boing | French officials call Project Gutenberg archive, 15 million ebooks, Grateful Dead recordings and Prelinge
+9509 2019-10-22 | Boing Boing | The Internet Archive's Open Library will let you sponsor a book, paying for it to be scanned
+9485 2019-10-30 | Boing Boing | The Internet Archive's massive repository of scanned books will help Wikipedia fight the disinformation w
+8977 2020-03-25 | CNET | Internet Archive's 'national emergency library' has over a million books to read right now
+8938 2020-03-30 | Times Union | Internet Archive opens 'National Emergency Library'
+8909 2020-04-02 | Vox | Why authors are so angry about the Internet Archive’s Emergency Library
+8871 2020-04-08 | Publishers Weekly | U.S. Senator Thom Tillis Questions the Internet Archive's 'National Emergency Library'
+8843 2020-04-13 | Bloomberg Law | Internet Archive Defends Massive Online ‘Emergency Library’
+8840 2020-04-14 | Publishers Weekly | Internet Archive Responds to Senator’s Concern Over National Emergency Library
+8600 2020-06-01 | ARS Technica | Lawsuit over online book lending could bankrupt Internet Archive
+8602 2020-06-01 | New York Times | Publishers Sue Internet Archive Over Free E-Books
+8606 2020-06-01 | The Verge | Publishers sue Internet Archive over Open Library ebook lending
+8609 2020-06-01 | Washington Post | Publishers sue Internet Archive over scanning of books
+8587 2020-06-02 | Gizmodo | Publishers Mad About Ebooks Again, Sue Internet Archive Over Free Library Program
+8523 2020-06-11 | New York Times | Internet Archive Will End Its Program for Free E-Books
+8524 2020-06-11 | New York Times | Internet Archive Will End Its Program for Free E-Books
+8526 2020-06-11 | Cnet | Internet Archive to end temporary free e-book program after lawsuit
+8508 2020-06-13 | Gizmodo | Internet Archive Ends Free Ebook Program Early in Bid to Stave Off Dangerous Lawsuit
+8505 2020-06-14 | The Verge | The Internet Archive has ended its ‘emergency library’ early
+8322 2020-07-22 | Bloomberg Law | Scholars Back Internet Archive’s Defense of Digital Lending
+8295 2020-07-29 | Bloomberg Law | Internet Archive Says ‘Open Library’ Protected by Fair Use
+8297 2020-07-29 | Vice | Internet Archives Fires Back in Lawsuit Over Covid-19 Emergency Library
+8234 2020-08-17 | Library Journal | Publishers’ Lawsuit Against Internet Archive Continues Despite Early Closure of Emergency Library
+6627 2021-12-02 | Publishers Weekly | Judge Extends Discovery Deadline in Internet Archive Book Scanning Suit
+6047 2022-06-13 | Publishers Weekly | Internet Archive, Publishers to Seek Summary Judgment in Book Scanning Lawsuit
+5975 2022-07-08 | Reuters | Book publishers, Internet Archive ask court to decide ebook-lending fight
+5935 2022-07-20 | The Conversation | Publishers vs the Internet Archive: why the world’s biggest online library is in court over digital book 
+5932 2022-07-21 | MarketPlace | Lawsuit against Internet Archive tackles digital lending and copyright
+5808 2022-09-06 | Reuters | Book publishers, Internet Archive spar over fate of digital-book lending lawsuit
+5746 2022-10-03 | Bloomberg | Internet Archive Pandemic Library Provokes Broader Lending Fight
+5238 2023-03-24 | The Verge | The Internet Archive has lost its first fight to scan and lend e-books like a library
+5239 2023-03-24 | Bloomberg News | Internet Archive Loses Suit Over E-book Lending, Covid Library
+5237 2023-03-25 | Reuters | Internet Archive's digital book lending violates copyrights, US judge rules
+5227 2023-03-26 | Time | Internet Archive Loses Lawsuit Over E-Book Copyright Infringement. Here’s What to Know
+5222 2023-03-27 | Publishers Weekly | In a Swift Decision, Judge Eviscerates Internet Archive’s Scanning and Lending Program
+5212 2023-03-29 | Bloomberg Law | Internet Archive Copyright Loss Hits Library Digital Lending (1)
+4848 2023-08-11 | Reuters | Publishers, Internet Archive agree to streamline digital book-lending case
+4753 2023-09-11 | The Verge | Internet Archive appeals loss in library ebook lawsuit
+4445 2023-12-18 | Publishers Weekly | Internet Archive Seeks Reversal in Book Scanning Suit
+3860 2024-06-28 | Bloomberg Law | Internet Archive Grilled by 2nd Cir. Over E-Book Library (1)
+3591 2024-09-04 | Ars Technica | Internet Archive’s e-book lending is not fair use, appeals court rules
+3596 2024-09-04 | The New York Times | Internet Archive Loses Court Appeal in Fight Over Online Lending Library
+3598 2024-09-04 | Gizmodo | In a Big Blow to Internet Archive, Appeals Court Says Online Lending Library Is Not Fair Use
+3601 2024-09-04 | The Verge | The Internet Archive just lost its appeal over ebook lending
+3603 2024-09-04 | Reuters | Major book publishers defeat Internet Archive appeal over digital scanning
+3606 2024-09-04 | Bloomberg Law | Internet Archive Digital Lending Not Fair Use, 2nd Cir. Says
+3564 2024-09-09 | TechCrunch | Another blow to the Internet Archive’s lending library
+3558 2024-09-10 | KQED | Internet Archive’s Open Library Faces Uncertain Future After Court Sides With Publishers
+===== TV
+12719 2012-09-18 | Columbia Journalism Review | Internet Archive launches TV news database
+12712 2013-04-21 | Nieman Lab | Internet Archive plans to grow its TV news catalog
+12710 2013-11-21 | Fast Company | The Incredible Story Of Marion Stokes, Who Single-Handedly Taped 35 Years Of TV News
+12709 2013-11-22 | The Verge | Philadelphia woman archived 35 years of local and cable TV news
+12692 2014-07-03 | Technical.ly / Philly | Why the Internet Archive is recording every minute of Philly TV news
+12623 2016-01-27 | Open Culture | Archive of 35,000 TV Political Ads Launched, Creating a Badly Needed Way to Hold Politicians Accountable
+12408 2017-01-06 | boingboing | The Internet Archive's Trump Archive will ensure that Trump's U-turns and lies can always be challenged
+12418 2017-01-06 | Business Insider | The Internet Archive launched a 'Trump Archive' of old TV footage to hold the president-elect to account
+12403 2017-01-09 | engadget | The Trump Archive is collecting everything he's said on video
+12393 2017-01-16 | The New Yorker | Immersion Therapy in the Trump Archive
+12395 2017-01-16 | The New Yorker | Immersion Therapy in the Trump Archive
+10043 2019-05-08 | BBC News | Marion Stokes: The woman who taped 30 years of TV news
+6430 2022-02-11 | The Washington Post | Once again, Fox News stokes a protest against a Democratic president
+3848 2024-07-02 | Rolling Stone | MTV News Is Back (Kind Of) Thanks to the Internet Archive
+3821 2024-07-08 | Open Culture | The Internet Archive Rescues MTV News’ Web Site, Making 460,000+ of Its Pages Searchable Again

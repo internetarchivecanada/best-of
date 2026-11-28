@@ -210,6 +210,72 @@ add("2025-10-09", "event", "The Commonwealth Club", "Building and Preserving the
     speakers="Tim Berners-Lee, Brewster Kahle")
 
 
+
+# ---------------------------------------------------------------- Open Library and TV News Archive (added 2026-11-28)
+RS = {f: json.load(open(R / f"{f}.json")) for f in ("open_library", "tv_news")}
+
+
+def rs(f, n, summary, *, outlet=None, title=None, key=False, author=None):
+    x = RS[f][n]
+    yid = x.get("youtube_id")
+    a = author if author is not None else x.get("author")
+    if a and (a == x["outlet"] or a.startswith(("The Associated", "C-SPAN", "CNN", "TechCrunch", "Zeitgeist")) or "(speaker)" in a):
+        a = None
+    add(x["date"], x["kind"], outlet or re.sub(r"\s*\(.*?\)", "", x["outlet"]).strip(), title or x["title"], x["url"], summary,
+        author=a, key=key, wayback_url=x.get("wayback_url") or None,
+        embed={"youtube": yid} if yid else None, image=f"https://i.ytimg.com/vi/{yid}/hqdefault.jpg" if yid else None)
+
+
+# Open Library
+rs("open_library", 1, "BBC News on the launch of Open Library and its plan for a web page for every book ever published, quoting Aaron Swartz.", key=True, outlet="BBC News")
+rs("open_library", 2, "Scott McLemee interviews Aaron Swartz about building Open Library, a catalog with a page for every book.")
+rs("open_library", 3, "Aaron Swartz explains Open Library and its aim of a web page for every book, in a talk at Harvard's Berkman Center.", key=True, outlet="Berkman Center, Harvard", title="Aaron Swartz on the Open Library")
+rs("open_library", 15, "Education Week on the Internet Archive making about a million books available in accessible formats to print-disabled readers.")
+rs("open_library", 11, "Brewster Kahle shows how a Scribe book-scanning station works.", outlet="David Weinberger", title="How to digitize a million books")
+rs("open_library", 9, "The Associated Press at the Richmond, California, warehouse where the Internet Archive keeps a physical copy of the books it scans.", outlet="CBC News / Associated Press", title="Every book wanted by internet pioneer")
+rs("open_library", 0, "David Streitfeld on the Internet Archive's physical book archive in shipping containers, and its goal of keeping one copy of every book.", key=True)
+rs("open_library", 10, "The Guardian on Britain's Society of Authors objecting to Open Library lending scanned books.")
+rs("open_library", 4, "Wired on Wikipedia book citations that now link straight to the cited page in a book the Internet Archive lends.")
+itn(8977, "article", "CNET on the National Emergency Library and how to borrow from it.", outlet="CNET")
+rs("open_library", 6, "The Guardian on writers' groups accusing the National Emergency Library of piracy.")
+rs("open_library", 7, "NPR on the authors' and publishers' case against the National Emergency Library, and the Archive's reply.")
+itn(8909, "article", "Vox explains controlled digital lending and why authors objected when the National Emergency Library lifted waitlists.", outlet="Vox")
+itn(8602, "article", "The New York Times on four major publishers suing the Internet Archive over its e-book lending.", key=True, outlet="The New York Times")
+rs("open_library", 14, "Brewster Kahle, Chris Freeland and Kyle Courtney explain controlled digital lending on Michael Geist's LawBytes podcast.", outlet="LawBytes", author="")
+rs("open_library", 12, "Open Culture on how the Internet Archive scans books page by page, around a widely shared video of a scanner operator.")
+itn(5935, "article", "The Conversation explains why the world's biggest online library is in court over digital lending.", outlet="The Conversation")
+itn(5238, "article", "The Verge on the March 2023 ruling against the Internet Archive's scanning and lending of e-books.", outlet="The Verge")
+rs("open_library", 8, "Ars Technica on about 500,000 books removed from Open Library lending after the publishers' court win.")
+itn(3596, "article", "The New York Times on the Internet Archive losing its appeal in the lending case.", outlet="The New York Times")
+rs("open_library", 17, "TechCrunch explains Open Library's one-copy, one-loan lending and the lost appeal.", outlet="TechCrunch")
+itn(3558, "article", "KQED on Open Library's uncertain future after the appeals court sided with the publishers.", key=True, outlet="KQED")
+
+# TV News Archive
+rs("tv_news", 18, "DNAinfo on the launch of Understanding 9/11, a week of television coverage from 20 channels, at NYU.", outlet="DNAinfo New York")
+itn(12720, "article", "The New York Times on the launch of the TV News Archive: US television news since 2009, searchable by what was said.", key=True,
+    outlet="The New York Times", title="All the TV News Since 2009, on One Web Site")
+itn(12716, "article", "The Wall Street Journal on the Internet Archive offering free, searchable clips of TV news.", outlet="The Wall Street Journal")
+rs("tv_news", 3, "Columbia Journalism Review on the launch of TV news search, built on closed captions from 20 US channels.")
+rs("tv_news", 4, "Smithsonian on the Internet Archive's new searchable collection of TV news recorded since 2009.", outlet="Smithsonian")
+rs("tv_news", 0, "The story that brought Marion Stokes to a wide audience: she taped TV news around the clock for decades, and her tapes went to the Internet Archive.", key=True)
+rs("tv_news", 1, "CNN on Marion Stokes's collection of news tapes and the Internet Archive's plan to digitize it.", title="TV producer Marion Stokes' 840,000 hours of news tapes to be archived")
+rs("tv_news", 2, "A CNN segment on Marion Stokes's tapes and their move to the Internet Archive.", outlet="CNN", title="News junkie puts 35 years of TV news on VHS and Beta")
+rs("tv_news", 5, "WNYC's TLDR podcast on Marion Stokes and the second life of her tapes at the Internet Archive.", outlet="WNYC TLDR", title="The Second Life of Marion Stokes", author="PJ Vogt, Alex Goldman")
+rs("tv_news", 17, "On the Media on the first of Marion Stokes's tapes going online at the Internet Archive.", outlet="WNYC On the Media")
+rs("tv_news", 13, "Kalev Leetaru charts how often each 2016 presidential candidate was mentioned on TV news, using the TV News Archive's captions.")
+rs("tv_news", 10, "PBS NewsHour on the launch of the Political TV Ad Archive, tracking where and how often 2016 campaign ads aired.")
+rs("tv_news", 11, "Nieman Lab on how newsrooms used the Political TV Ad Archive while covering the 2016 primaries.", outlet="Nieman Lab")
+rs("tv_news", 19, "Roger Macdonald, director of the TV News Archive, shows how to search television coverage of a topic.", outlet="San Francisco Public Press")
+itn(12418, "article", "Business Insider on the Trump Archive, a collection of Donald Trump's televised statements.", outlet="Business Insider")
+itn(12393, "article", "The New Yorker on spending time in the Internet Archive's Trump Archive of television footage.", outlet="The New Yorker", title="Immersion Therapy in the Trump Archive")
+rs("tv_news", 12, "The Pudding compares the on-screen headlines of CNN, MSNBC and Fox News, using the TV News Archive's chyron data.")
+rs("tv_news", 9, "Atlas Obscura on Marion Stokes's decades of taping and the Internet Archive's work digitizing her tapes.")
+itn(10043, "article", "BBC News on Marion Stokes, the woman who taped 30 years of TV news.", outlet="BBC News")
+rs("tv_news", 8, "The official trailer for Recorder: The Marion Stokes Project, Matt Wolf's 2019 documentary.", key=True, outlet="Zeitgeist Films", title="Recorder: The Marion Stokes Project (trailer)")
+rs("tv_news", 6, "The Guardian on Marion Stokes and Matt Wolf's documentary Recorder.")
+rs("tv_news", 7, "The New York Times reviews Recorder, the documentary about Marion Stokes.")
+rs("tv_news", 15, "Here & Now talks with director Matt Wolf about Marion Stokes and her tapes.", outlet="Here & Now (WBUR/NPR)")
+
 # ---------------------------------------------------------------- YouTube (research/youtube.json, added 2026-11-28)
 Y = json.load(open(R / "youtube.json"))
 
@@ -310,9 +376,19 @@ for it in items:
         it["original_url"], it["url"] = it["url"], it["wayback_url"]
         it["note"] = "The original address no longer works; this link opens the copy saved in the Wayback Machine."
 
+# topic tags (searchable): which part of the Archive a piece is about
+TOPICS = [("Open Library", r"open library|openlibrary|book|lending|emergency library|hachette|scann|e-?book|print-disabled|swartz"),
+          ("TV News Archive", r"tv news|television|maddow|stokes|political tv ad|trump archive|chyron|recorder|9/11|captions")]
+for it in items:
+    text = " ".join(str(it.get(k) or "") for k in ("title", "summary", "outlet"))
+    tags = [t for t, pat in TOPICS if re.search(pat, text, re.I)]
+    if tags:
+        it["topics"] = tags
+
 # previews that are only cookie walls or error pages: show the outlet card instead
 NO_THUMB = {"2009-the-economist-the-internet-s-librarian", "2011-wnyc-on-the-media-an-internet-archivist-recommits-to-b",
-            "2013-the-guardian-brewster-s-trillions-internet-archiv", "2025-today-explained-breaking-the-internet"}
+            "2013-the-guardian-brewster-s-trillions-internet-archiv", "2025-today-explained-breaking-the-internet",
+            "2020-the-guardian-internet-archive-accused-of-using-co"}
 for it in items:
     if it["id"] in NO_THUMB:
         it["no_thumb"] = True

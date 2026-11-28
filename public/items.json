@@ -427,7 +427,10 @@
    "youtube": "N3ZGNT5S5IU"
   },
   "image": "https://i.ytimg.com/vi/N3ZGNT5S5IU/hqdefault.jpg",
-  "duration": "4:21"
+  "duration": "4:21",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2024-someordinarygamers-hackers-took-down-the-internet-archi",
@@ -496,6 +499,38 @@
   "itn_shot": "static/thumbs/10fec75f864367c0.webp"
  },
  {
+  "id": "2024-kqed-internet-archive-s-open-library-face",
+  "date": "2024-09-10",
+  "kind": "article",
+  "outlet": "KQED",
+  "title": "Internet Archive’s Open Library Faces Uncertain Future After Court Sides With Publishers",
+  "url": "https://www.kqed.org/news/12003819/internet-archives-open-library-faces-uncertain-future-after-court-sides-with-publishers",
+  "summary": "KQED on Open Library's uncertain future after the appeals court sided with the publishers.",
+  "key": true,
+  "author": "Sydney Johnson",
+  "itn_shot": "static/thumbs/86d9cf5e0e138a62.webp",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2024-techcrunch-why-publishers-are-against-the-inter",
+  "date": "2024-09-09",
+  "kind": "video",
+  "outlet": "TechCrunch",
+  "title": "Why publishers are against the Internet Archive's digital library | TechCrunch Minute",
+  "url": "https://www.youtube.com/watch?v=kS4-WWvIxbY",
+  "summary": "TechCrunch explains Open Library's one-copy, one-loan lending and the lost appeal.",
+  "key": false,
+  "embed": {
+   "youtube": "kS4-WWvIxbY"
+  },
+  "image": "https://i.ytimg.com/vi/kS4-WWvIxbY/hqdefault.jpg",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
   "id": "2024-decoder-how-the-wayback-machine-is-trying-to",
   "date": "2024-09-05",
   "kind": "audio",
@@ -507,6 +542,20 @@
   "author": "Nilay Patel",
   "duration": "40:01",
   "itn_shot": "static/thumbs/3cd7fb50b4026764.webp"
+ },
+ {
+  "id": "2024-the-new-york-times-internet-archive-loses-court-appeal",
+  "date": "2024-09-04",
+  "kind": "article",
+  "outlet": "The New York Times",
+  "title": "Internet Archive Loses Court Appeal in Fight Over Online Lending Library",
+  "url": "https://www.nytimes.com/2024/09/04/technology/internet-archive-appeals-court-ruling.html",
+  "summary": "The New York Times on the Internet Archive losing its appeal in the lending case.",
+  "key": false,
+  "author": "Eli Tan",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2024-marketplace-tech-more-website-links-are-expiring-is-i",
@@ -530,7 +579,10 @@
   "summary": "Chris Hayes talks with Brewster Kahle and Harvard's Kyle Courtney about digital lending and the future of libraries.",
   "key": true,
   "duration": "57:40",
-  "speakers": "Brewster Kahle; Kyle Courtney (Harvard Library)"
+  "speakers": "Brewster Kahle; Kyle Courtney (Harvard Library)",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2024-cbs-sunday-morning-the-wayback-machine-a-time-machine-f",
@@ -546,6 +598,20 @@
   },
   "image": "https://i.ytimg.com/vi/nQ6V9FkrO9U/hqdefault.jpg",
   "duration": "4:57"
+ },
+ {
+  "id": "2024-ars-technica-internet-archive-forced-to-remove-50",
+  "date": "2024-06-21",
+  "kind": "article",
+  "outlet": "Ars Technica",
+  "title": "Internet Archive forced to remove 500,000 books after publishers' court win",
+  "url": "https://arstechnica.com/tech-policy/2024/06/internet-archive-forced-to-remove-500000-books-after-publishers-court-win/",
+  "summary": "Ars Technica on about 500,000 books removed from Open Library lending after the publishers' court win.",
+  "key": false,
+  "author": "Ashley Belanger",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2024-techstuff-the-internet-archive",
@@ -622,7 +688,10 @@
    "youtube": "bp2aowF0jUw"
   },
   "image": "https://i.ytimg.com/vi/bp2aowF0jUw/hqdefault.jpg",
-  "duration": "16:45"
+  "duration": "16:45",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2023-abc7-news-bay-area-ca-free-digital-library-at-center-of",
@@ -649,7 +718,10 @@
   "summary": "Kate Knibbs on the split among writers and librarians over the Internet Archive's book lending.",
   "key": false,
   "author": "Kate Knibbs",
-  "itn_shot": "static/thumbs/c8f6c6d0d3fbf4a9.webp"
+  "itn_shot": "static/thumbs/c8f6c6d0d3fbf4a9.webp",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2023-marketplace-the-internet-archive-lawsuit-highlig",
@@ -661,7 +733,10 @@
   "summary": "Marketplace on what the Internet Archive lawsuit shows about the economics of e-books for libraries.",
   "key": false,
   "author": "Janet Nguyen",
-  "itn_shot": "static/thumbs/3ca5564c3fe2f651.webp"
+  "itn_shot": "static/thumbs/3ca5564c3fe2f651.webp",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2023-npr-a-judge-sided-with-publishers-in-a-l",
@@ -673,7 +748,25 @@
   "summary": "NPR on the March 2023 ruling for the publishers in Hachette v. Internet Archive.",
   "key": false,
   "author": "Joe Hernandez",
-  "itn_shot": "static/thumbs/cdcaa1dd4f4eb2ef.webp"
+  "itn_shot": "static/thumbs/cdcaa1dd4f4eb2ef.webp",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2023-the-verge-the-internet-archive-has-lost-its-fi",
+  "date": "2023-03-24",
+  "kind": "article",
+  "outlet": "The Verge",
+  "title": "The Internet Archive has lost its first fight to scan and lend e-books like a library",
+  "url": "https://www.theverge.com/2023/3/24/23655804/internet-archive-hatchette-publisher-ebook-library-lawsuit",
+  "summary": "The Verge on the March 2023 ruling against the Internet Archive's scanning and lending of e-books.",
+  "key": false,
+  "author": "Jay Peters, Sean Hollister",
+  "itn_shot": "static/thumbs/b2333a36b8b08a21.webp",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2023-npr-ted-radio-hour-how-do-you-create-an-internet-archiv",
@@ -693,7 +786,10 @@
   "title": "The Lawsuit Over E-Book Lending",
   "url": "https://www.wnycstudios.org/podcasts/otm/segments/internet-archive-on-the-media",
   "summary": "On the Media on Hachette v. Internet Archive and the future of e-book lending by libraries.",
-  "key": false
+  "key": false,
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2022-the-commonwealth-club-brewster-kahle-public-libraries-and",
@@ -708,7 +804,25 @@
    "youtube": "UkR64u2B_1Y"
   },
   "image": "https://i.ytimg.com/vi/UkR64u2B_1Y/hqdefault.jpg",
-  "duration": "57:25"
+  "duration": "57:25",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2022-the-conversation-publishers-vs-the-internet-archive-w",
+  "date": "2022-07-20",
+  "kind": "article",
+  "outlet": "The Conversation",
+  "title": "Publishers vs the Internet Archive: why the world’s biggest online library is in court over digital book lending",
+  "url": "https://theconversation.com/publishers-vs-the-internet-archive-why-the-worlds-biggest-online-library-is-in-court-over-digital-book-lending-187166",
+  "summary": "The Conversation explains why the world's biggest online library is in court over digital lending.",
+  "key": false,
+  "author": "Joanne Gray, Cheryl Foong",
+  "itn_shot": "static/thumbs/bd90061963691776.webp",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2022-maddow-russian-sites",
@@ -726,7 +840,10 @@
   },
   "image": "https://archive.org/services/img/MSNBCW_20220510_010000_The_Rachel_Maddow_Show",
   "quote": "…they were up for long enough that the great and good people at the Internet Archive, the Wayback Machine, they captured and saved all of it.",
-  "note": "Broadcast 9 May 2022, 6 pm Pacific; the TV News Archive files it under its UTC date."
+  "note": "Broadcast 9 May 2022, 6 pm Pacific; the TV News Archive files it under its UTC date.",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2022-the-new-york-public-library-brewster-kahle-and-tony-marx-the-int",
@@ -804,6 +921,20 @@
   "wayback_url": "https://web.archive.org/web/20260826024418/https://time.com/6108581/internet-archive-future-books/"
  },
  {
+  "id": "2021-open-culture-how-the-internet-archive-digitizes-3",
+  "date": "2021-02-22",
+  "kind": "article",
+  "outlet": "Open Culture",
+  "title": "How the Internet Archive Digitizes 3,500 Books a Day--the Hard Way, One Page at a Time",
+  "url": "https://www.openculture.com/2021/02/how-the-internet-archive-digitizes-3500-books-a-day.html",
+  "summary": "Open Culture on how the Internet Archive scans books page by page, around a widely shared video of a scanner operator.",
+  "key": false,
+  "author": "Josh Jones",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
   "id": "2020-tech-won-t-save-us-major-publishers-want-to-shut-down-d",
   "date": "2020-10-01",
   "kind": "audio",
@@ -813,7 +944,10 @@
   "summary": "Maria Bustillos on the publishers' lawsuit against the Internet Archive's digital lending.",
   "key": false,
   "duration": "45:22",
-  "speakers": "Maria Bustillos"
+  "speakers": "Maria Bustillos",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2020-this-week-in-startups-brewster-kahle-on-archiving-the-enti",
@@ -852,7 +986,24 @@
   "summary": "NPR on four major publishers suing the Internet Archive over its digital book lending.",
   "key": false,
   "author": "Colin Dwyer",
-  "itn_shot": "static/thumbs/9eb4c54cdb45974e.webp"
+  "itn_shot": "static/thumbs/9eb4c54cdb45974e.webp",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2020-the-new-york-times-publishers-sue-internet-archive-over",
+  "date": "2020-06-01",
+  "kind": "article",
+  "outlet": "The New York Times",
+  "title": "Publishers Sue Internet Archive Over Free E-Books",
+  "url": "https://www.nytimes.com/2020/06/01/books/internet-archive-emergency-library-coronavirus.html",
+  "summary": "The New York Times on four major publishers suing the Internet Archive over its e-book lending.",
+  "key": true,
+  "author": "Elizabeth A. Harris",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2020-michael-mjd-the-wayback-machine-view-old-website",
@@ -885,6 +1036,64 @@
   "duration": "11:36"
  },
  {
+  "id": "2020-lawbytes-the-lawbytes-podcast-episode-47-brew",
+  "date": "2020-04-20",
+  "kind": "audio",
+  "outlet": "LawBytes",
+  "title": "The LawBytes Podcast, Episode 47: Brewster Kahle, Chris Freeland and Kyle Courtney on the Internet Archive's National Emergency Library",
+  "url": "https://www.michaelgeist.ca/2020/04/lawbytes-podcast-episode-47/",
+  "summary": "Brewster Kahle, Chris Freeland and Kyle Courtney explain controlled digital lending on Michael Geist's LawBytes podcast.",
+  "key": false,
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2020-vox-why-authors-are-so-angry-about-the-i",
+  "date": "2020-04-02",
+  "kind": "article",
+  "outlet": "Vox",
+  "title": "Why authors are so angry about the Internet Archive’s Emergency Library",
+  "url": "https://www.vox.com/culture/2020/4/2/21201193/emergency-library-internet-archive-controversy-coronavirus-pandemic",
+  "summary": "Vox explains controlled digital lending and why authors objected when the National Emergency Library lifted waitlists.",
+  "key": false,
+  "author": "Constance Grady",
+  "itn_shot": "static/thumbs/5f1aa79c8caa9975.webp",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2020-the-guardian-internet-archive-accused-of-using-co",
+  "date": "2020-03-30",
+  "kind": "article",
+  "outlet": "The Guardian",
+  "title": "Internet Archive accused of using Covid-19 as 'an excuse for piracy'",
+  "url": "https://www.theguardian.com/books/2020/mar/30/internet-archive-accused-of-using-covid-19-as-an-excuse-for-piracy",
+  "summary": "The Guardian on writers' groups accusing the National Emergency Library of piracy.",
+  "key": false,
+  "author": "Alison Flood",
+  "wayback_url": "https://web.archive.org/web/20241202190242/https://www.theguardian.com/books/2020/mar/30/internet-archive-accused-of-using-covid-19-as-an-excuse-for-piracy",
+  "topics": [
+   "Open Library"
+  ],
+  "no_thumb": true
+ },
+ {
+  "id": "2020-npr-authors-publishers-condemn-the-natio",
+  "date": "2020-03-30",
+  "kind": "article",
+  "outlet": "NPR",
+  "title": "Authors, Publishers Condemn The 'National Emergency Library' As 'Piracy'",
+  "url": "https://www.npr.org/2020/03/30/823797545/authors-publishers-condemn-the-national-emergency-library-as-piracy",
+  "summary": "NPR on the authors' and publishers' case against the National Emergency Library, and the Archive's reply.",
+  "key": false,
+  "author": "Colin Dwyer",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
   "id": "2020-npr-national-emergency-library-lends-a-h",
   "date": "2020-03-26",
   "kind": "article",
@@ -894,7 +1103,25 @@
   "summary": "NPR on the National Emergency Library, opened while schools and libraries were closed in the pandemic.",
   "key": false,
   "author": "Colin Dwyer",
-  "itn_shot": "static/thumbs/64bc906f6d0d6d44.webp"
+  "itn_shot": "static/thumbs/64bc906f6d0d6d44.webp",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2020-cnet-internet-archive-s-national-emergenc",
+  "date": "2020-03-25",
+  "kind": "article",
+  "outlet": "CNET",
+  "title": "Internet Archive's 'national emergency library' has over a million books to read right now",
+  "url": "https://www.cnet.com/news/internet-archives-national-emergency-library-has-over-a-million-books-to-read-right-now/",
+  "summary": "CNET on the National Emergency Library and how to borrow from it.",
+  "key": false,
+  "author": "Erin Carson",
+  "itn_shot": "static/thumbs/dacb36d6323e0a0a.webp",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2020-brainstuff-how-does-the-wayback-machine-work",
@@ -907,6 +1134,82 @@
   "key": false
  },
  {
+  "id": "2019-the-new-york-times-recorder-the-marion-stokes-project-r",
+  "date": "2019-11-14",
+  "kind": "article",
+  "outlet": "The New York Times",
+  "title": "'Recorder: The Marion Stokes Project' Review: A VCR Obsession",
+  "url": "https://www.nytimes.com/2019/11/14/movies/recorder-the-marion-stokes-project-review.html",
+  "summary": "The New York Times reviews Recorder, the documentary about Marion Stokes.",
+  "key": false,
+  "author": "Glenn Kenny",
+  "wayback_url": "https://web.archive.org/web/20250202061633/https://www.nytimes.com/2019/11/14/movies/recorder-the-marion-stokes-project-review.html",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2019-here-now-recorder-meet-the-woman-who-recorded",
+  "date": "2019-11-14",
+  "kind": "audio",
+  "outlet": "Here & Now (WBUR/NPR)",
+  "title": "'Recorder': Meet The Woman Who Recorded 70,000 Tapes Of American News",
+  "url": "https://www.wbur.org/hereandnow/2019/11/14/recorder-the-marion-stokes-project",
+  "summary": "Here & Now talks with director Matt Wolf about Marion Stokes and her tapes.",
+  "key": false,
+  "author": "Tonya Mosley",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2019-wired-the-internet-archive-is-making-wikip",
+  "date": "2019-11-03",
+  "kind": "article",
+  "outlet": "Wired",
+  "title": "The Internet Archive Is Making Wikipedia More Reliable",
+  "url": "https://www.wired.com/story/internet-archive-wikipedia-more-reliable/",
+  "summary": "Wired on Wikipedia book citations that now link straight to the cited page in a book the Internet Archive lends.",
+  "key": false,
+  "author": "Klint Finley",
+  "wayback_url": "https://web.archive.org/web/20261031113122/https://www.wired.com/story/internet-archive-wikipedia-more-reliable/",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2019-the-guardian-ahead-of-her-time-the-woman-who-reco",
+  "date": "2019-10-04",
+  "kind": "article",
+  "outlet": "The Guardian",
+  "title": "'Ahead of her time': the woman who recorded the news for 30 years",
+  "url": "https://www.theguardian.com/film/2019/oct/04/giant-cookies-and-911-the-woman-who-recorded-the-news-24-hours-a-day",
+  "summary": "The Guardian on Marion Stokes and Matt Wolf's documentary Recorder.",
+  "key": false,
+  "author": "Ammar Kalia",
+  "wayback_url": "https://web.archive.org/web/20250114002607/https://www.theguardian.com/film/2019/oct/04/giant-cookies-and-911-the-woman-who-recorded-the-news-24-hours-a-day",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2019-zeitgeist-films-recorder-the-marion-stokes-project-t",
+  "date": "2019-10-02",
+  "kind": "video",
+  "outlet": "Zeitgeist Films",
+  "title": "Recorder: The Marion Stokes Project (trailer)",
+  "url": "https://www.youtube.com/watch?v=DJNUdz6wQ3w",
+  "summary": "The official trailer for Recorder: The Marion Stokes Project, Matt Wolf's 2019 documentary.",
+  "key": true,
+  "embed": {
+   "youtube": "DJNUdz6wQ3w"
+  },
+  "image": "https://i.ytimg.com/vi/DJNUdz6wQ3w/hqdefault.jpg",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
   "id": "2019-financial-times-how-the-internet-archive-is-waging-w",
   "date": "2019-09-16",
   "kind": "article",
@@ -917,6 +1220,36 @@
   "key": false,
   "author": "Camilla Hodgson",
   "itn_shot": "static/thumbs/a90b22a807fc8b0c.webp"
+ },
+ {
+  "id": "2019-bbc-news-marion-stokes-the-woman-who-taped-30",
+  "date": "2019-05-08",
+  "kind": "article",
+  "outlet": "BBC News",
+  "title": "Marion Stokes: The woman who taped 30 years of TV news",
+  "url": "https://www.bbc.com/news/av/world-us-canada-48190528/marion-stokes-the-woman-who-taped-30-years-of-tv-news",
+  "summary": "BBC News on Marion Stokes, the woman who taped 30 years of TV news.",
+  "key": false,
+  "author": "Tom Brook, Tristan Daley",
+  "itn_shot": "static/thumbs/118a4ec480c3076a.webp",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2019-atlas-obscura-the-remarkable-story-of-a-woman-who",
+  "date": "2019-04-29",
+  "kind": "article",
+  "outlet": "Atlas Obscura",
+  "title": "The Remarkable Story of a Woman Who Preserved Over 30 Years of TV History",
+  "url": "https://www.atlasobscura.com/articles/marion-stokes-television-news-archive",
+  "summary": "Atlas Obscura on Marion Stokes's decades of taping and the Internet Archive's work digitizing her tapes.",
+  "key": false,
+  "author": "Noor Al-Samarrai",
+  "wayback_url": "https://web.archive.org/web/20261019074855/https://www.atlasobscura.com/articles/marion-stokes-television-news-archive",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2019-team-human-the-library-of-everything",
@@ -970,6 +1303,21 @@
   "duration": "4:39"
  },
  {
+  "id": "2019-the-guardian-internet-archive-s-ebook-loans-face",
+  "date": "2019-01-22",
+  "kind": "article",
+  "outlet": "The Guardian",
+  "title": "Internet Archive's ebook loans face UK copyright challenge",
+  "url": "https://www.theguardian.com/books/2019/jan/22/internet-archives-ebook-loans-face-uk-copyright-challenge",
+  "summary": "The Guardian on Britain's Society of Authors objecting to Open Library lending scanned books.",
+  "key": false,
+  "author": "Alison Flood",
+  "wayback_url": "https://web.archive.org/web/20241202171751/https://www.theguardian.com/books/2019/jan/22/internet-archives-ebook-loans-face-uk-copyright-challenge",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
   "id": "2018-bbc-news-wikipedia-s-broken-links-fixed-by-th",
   "date": "2018-10-03",
   "kind": "article",
@@ -1016,6 +1364,20 @@
   "author": "Philip Bump"
  },
  {
+  "id": "2018-the-pudding-the-differences-in-how-cnn-msnbc-fox",
+  "date": "2018-01",
+  "kind": "article",
+  "outlet": "The Pudding",
+  "title": "The Differences in How CNN, MSNBC, & FOX Cover the News",
+  "url": "https://pudding.cool/2018/01/chyrons/",
+  "summary": "The Pudding compares the on-screen headlines of CNN, MSNBC and Fox News, using the TV News Archive's chyron data.",
+  "key": false,
+  "author": "Charlie Smart",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
   "id": "2017-recode-decode-brewster-kahle-the-internet-archive",
   "date": "2017-03-01",
   "kind": "audio",
@@ -1026,6 +1388,36 @@
   "key": true,
   "duration": "53:52",
   "speakers": "Brewster Kahle"
+ },
+ {
+  "id": "2017-the-new-yorker-immersion-therapy-in-the-trump-archi",
+  "date": "2017-01-16",
+  "kind": "article",
+  "outlet": "The New Yorker",
+  "title": "Immersion Therapy in the Trump Archive",
+  "url": "http://www.newyorker.com/culture/culture-desk/immersion-therapy-in-the-trump-archive",
+  "summary": "The New Yorker on spending time in the Internet Archive's Trump Archive of television footage.",
+  "key": false,
+  "author": "Anna Wiener",
+  "itn_shot": "static/thumbs/912b09b4186fd030.webp",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2017-business-insider-the-internet-archive-launched-a-trum",
+  "date": "2017-01-06",
+  "kind": "article",
+  "outlet": "Business Insider",
+  "title": "The Internet Archive launched a 'Trump Archive' of old TV footage to hold the president-elect to account",
+  "url": "http://www.businessinsider.com/internet-archive-launches-trump-archive-old-tv-footage-president-elect-2017-1",
+  "summary": "Business Insider on the Trump Archive, a collection of Donald Trump's televised statements.",
+  "key": false,
+  "author": "Rob Price",
+  "itn_shot": "static/thumbs/4e21d5396d278181.webp",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2017-pbs-newshour-internet-history-is-fragile-this-arc",
@@ -1085,7 +1477,10 @@
    "archive": "MSNBCTheRachelMaddowShow12162016"
   },
   "image": "https://archive.org/services/img/MSNBCTheRachelMaddowShow12162016",
-  "quote": "Thanks to the Wayback Machine, God bless you Internet Archive, God bless you Wayback Machine… nothing ever really disappears anymore."
+  "quote": "Thanks to the Wayback Machine, God bless you Internet Archive, God bless you Wayback Machine… nothing ever really disappears anymore.",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2016-maddow-national-treasure",
@@ -1101,7 +1496,10 @@
    "start": 267
   },
   "image": "https://archive.org/services/img/MSNBCRachelMaddow11292016WaybackMachine",
-  "quote": "The Wayback Machine, it is a national treasure, it's an international treasure, we have used it hundreds, probably thousands of times in the preparation of this show."
+  "quote": "The Wayback Machine, it is a national treasure, it's an international treasure, we have used it hundreds, probably thousands of times in the preparation of this show.",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2016-fortune-the-internet-archive-is-building-a-r",
@@ -1114,6 +1512,49 @@
   "key": false,
   "author": "Paul Sawers",
   "itn_shot": "static/thumbs/4cd85cb42bc06bba.webp"
+ },
+ {
+  "id": "2016-san-francisco-public-press-mining-the-internet-archive-s-tv-new",
+  "date": "2016-08-19",
+  "kind": "article",
+  "outlet": "San Francisco Public Press",
+  "title": "Mining the Internet Archive's TV News",
+  "url": "https://www.sfpublicpress.org/mining-the-internet-archives-tv-news/",
+  "summary": "Roger Macdonald, director of the TV News Archive, shows how to search television coverage of a topic.",
+  "key": false,
+  "author": "Noah Arroyo, Hyunha Kim",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2016-nieman-lab-the-political-tv-ad-archive-is-makin",
+  "date": "2016-03-09",
+  "kind": "article",
+  "outlet": "Nieman Lab",
+  "title": "The Political TV Ad Archive is making it easier for journalists to report on campaign spots",
+  "url": "https://www.niemanlab.org/2016/03/the-political-tv-ad-archive-is-making-it-easier-for-journalists-to-report-on-campaign-spots/",
+  "summary": "Nieman Lab on how newsrooms used the Political TV Ad Archive while covering the 2016 primaries.",
+  "key": false,
+  "author": "Joseph Lichterman",
+  "wayback_url": "https://web.archive.org/web/20260206060548/https://www.niemanlab.org/2016/03/the-political-tv-ad-archive-is-making-it-easier-for-journalists-to-report-on-campaign-spots/",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2016-pbs-newshour-a-new-free-tool-that-s-like-x-ray-gl",
+  "date": "2016-01-22",
+  "kind": "article",
+  "outlet": "PBS NewsHour",
+  "title": "A new, free tool that's like x-ray glasses for political ads",
+  "url": "https://www.pbs.org/newshour/politics/a-new-free-tool-thats-like-x-ray-glasses-for-political-ads",
+  "summary": "PBS NewsHour on the launch of the Political TV Ad Archive, tracking where and how often 2016 campaign ads aired.",
+  "key": false,
+  "author": "Joshua Barajas",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2016-forbes-the-internet-archive-turns-20-a-behi",
@@ -1149,6 +1590,21 @@
   "key": true,
   "author": "Adrienne LaFrance",
   "wayback_url": "https://web.archive.org/web/20151015230331/http://www.theatlantic.com/technology/archive/2015/10/raiders-of-the-lost-web/409210/"
+ },
+ {
+  "id": "2015-the-atlantic-the-2016-candidates-who-are-making-h",
+  "date": "2015-08-28",
+  "kind": "article",
+  "outlet": "The Atlantic",
+  "title": "The 2016 Candidates Who Are Making Headlines",
+  "url": "https://www.theatlantic.com/politics/archive/2015/08/graphic-whos-the-most-popular-candidate-mentioned-on-television/402451/",
+  "summary": "Kalev Leetaru charts how often each 2016 presidential candidate was mentioned on TV news, using the TV News Archive's captions.",
+  "key": false,
+  "author": "Kalev H. Leetaru",
+  "wayback_url": "https://web.archive.org/web/20260225092113/https://www.theatlantic.com/politics/archive/2015/08/graphic-whos-the-most-popular-candidate-mentioned-on-television/402451/",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2015-the-long-now-foundation-the-web-in-an-eye-blink",
@@ -1203,7 +1659,11 @@
   "summary": "The New York Times on the archive's reach beyond the web — television news, music, books, software — and Brewster Kahle's ambition.",
   "key": true,
   "author": "David Streitfeld",
-  "itn_shot": "static/thumbs/47f2bf78c33acf59.webp"
+  "itn_shot": "static/thumbs/47f2bf78c33acf59.webp",
+  "topics": [
+   "Open Library",
+   "TV News Archive"
+  ]
  },
  {
   "id": "2014-vpro-backlight-digital-amnesia",
@@ -1243,6 +1703,81 @@
   "key": false,
   "author": "Brett Brownell, Benjy Hansen-Bundy",
   "itn_shot": "static/thumbs/e68137cb0ec07913.webp"
+ },
+ {
+  "id": "2014-wnyc-on-the-media-the-internet-archive-has-started-upl",
+  "date": "2014-03-26",
+  "kind": "article",
+  "outlet": "WNYC On the Media",
+  "title": "The Internet Archive Has Started Uploading 40,000 Videotapes Worth of TV News",
+  "url": "https://www.wnyc.org/story/internet-archive-has-started-uploading-40000-videotapes-worth-tv-news/",
+  "summary": "On the Media on the first of Marion Stokes's tapes going online at the Internet Archive.",
+  "key": false,
+  "author": "PJ Vogt",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2013-wnyc-tldr-the-second-life-of-marion-stokes",
+  "date": "2013-12-12",
+  "kind": "audio",
+  "outlet": "WNYC TLDR",
+  "title": "The Second Life of Marion Stokes",
+  "url": "https://www.wnyc.org/story/9-second-life-marion-stokes/",
+  "summary": "WNYC's TLDR podcast on Marion Stokes and the second life of her tapes at the Internet Archive.",
+  "key": false,
+  "author": "PJ Vogt, Alex Goldman",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2013-cnn-news-junkie-puts-35-years-of-tv-news",
+  "date": "2013-12-10",
+  "kind": "video",
+  "outlet": "CNN",
+  "title": "News junkie puts 35 years of TV news on VHS and Beta",
+  "url": "https://www.youtube.com/watch?v=erDPFDn5inY",
+  "summary": "A CNN segment on Marion Stokes's tapes and their move to the Internet Archive.",
+  "key": false,
+  "embed": {
+   "youtube": "erDPFDn5inY"
+  },
+  "image": "https://i.ytimg.com/vi/erDPFDn5inY/hqdefault.jpg",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2013-cnn-tv-producer-marion-stokes-840-000-ho",
+  "date": "2013-12-09",
+  "kind": "article",
+  "outlet": "CNN",
+  "title": "TV producer Marion Stokes' 840,000 hours of news tapes to be archived",
+  "url": "https://www.cnn.com/2013/12/09/us/pennsylvania-tv-news-archive/index.html",
+  "summary": "CNN on Marion Stokes's collection of news tapes and the Internet Archive's plan to digitize it.",
+  "key": false,
+  "author": "Morgan Winsor",
+  "wayback_url": "https://web.archive.org/web/20231015161803/https://www.cnn.com/2013/12/09/us/pennsylvania-tv-news-archive/index.html",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2013-fast-company-the-incredible-story-of-marion-stoke",
+  "date": "2013-11-21",
+  "kind": "article",
+  "outlet": "Fast Company",
+  "title": "The Incredible Story Of Marion Stokes, Who Single-Handedly Taped 35 Years Of TV News",
+  "url": "https://www.fastcompany.com/3022022/the-incredible-story-of-marion-stokes-who-single-handedly-taped-35-years-of-tv-news",
+  "summary": "The story that brought Marion Stokes to a wide audience: she taped TV news around the clock for decades, and her tapes went to the Internet Archive.",
+  "key": true,
+  "author": "Sarah Kessler",
+  "wayback_url": "https://web.archive.org/web/20241229201904/https://www.fastcompany.com/3022022/the-incredible-story-of-marion-stokes-who-single-handedly-taped-35-years-of-tv-news",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2013-c-span-american-artifacts-preview-internet",
@@ -1307,7 +1842,10 @@
   "embed": {
    "archive": "BooksInBrowsers2012Videos"
   },
-  "image": "https://archive.org/services/img/BooksInBrowsers2012Videos"
+  "image": "https://archive.org/services/img/BooksInBrowsers2012Videos",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2012-san-francisco-chronicle-brewster-kahle-s-internet-archive",
@@ -1320,6 +1858,79 @@
   "key": false,
   "author": "Benny Evangelista",
   "wayback_url": "https://web.archive.org/web/20251122114716/https://www.sfgate.com/default/article/Brewster-Kahle-s-Internet-Archive-3946898.php"
+ },
+ {
+  "id": "2012-the-wall-street-journal-let-s-go-to-the-videotape-nonprofit",
+  "date": "2012-09-18",
+  "kind": "article",
+  "outlet": "The Wall Street Journal",
+  "title": "Let's Go to the Videotape: Nonprofit Offers News Clips",
+  "url": "https://www.wsj.com/articles/SB10000872396390443720204578002592487339454",
+  "summary": "The Wall Street Journal on the Internet Archive offering free, searchable clips of TV news.",
+  "key": false,
+  "author": "Geoffrey A. Fowler, Keach Hagey",
+  "itn_shot": "static/thumbs/ca70d471ad35a430.webp",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2012-columbia-journalism-review-internet-archive-launches-tv-news-da",
+  "date": "2012-09-18",
+  "kind": "article",
+  "outlet": "Columbia Journalism Review",
+  "title": "Internet Archive launches TV news database",
+  "url": "https://www.cjr.org/the_kicker/internet_archive_launches_tv_n.php",
+  "summary": "Columbia Journalism Review on the launch of TV news search, built on closed captions from 20 US channels.",
+  "key": false,
+  "author": "Sara Morrison",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2012-smithsonian-internet-library-archived-every-last",
+  "date": "2012-09-18",
+  "kind": "article",
+  "outlet": "Smithsonian",
+  "title": "Internet Library Archived Every Last Bit of News That 20 Channels Produced Over Three Years",
+  "url": "https://www.smithsonianmag.com/smart-news/internet-library-archived-every-last-bit-of-news-that-20-channels-produced-over-three-years-41443576/",
+  "summary": "Smithsonian on the Internet Archive's new searchable collection of TV news recorded since 2009.",
+  "key": false,
+  "author": "Colin Schultz",
+  "wayback_url": "https://web.archive.org/web/20250907140642/https://www.smithsonianmag.com/smart-news/internet-library-archived-every-last-bit-of-news-that-20-channels-produced-over-three-years-41443576/",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2012-the-new-york-times-all-the-tv-news-since-2009-on-one-we",
+  "date": "2012-09-17",
+  "kind": "article",
+  "outlet": "The New York Times",
+  "title": "All the TV News Since 2009, on One Web Site",
+  "url": "http://www.nytimes.com/2012/09/18/business/media/internet-archive-amasses-all-tv-news-since-2009.html",
+  "summary": "The New York Times on the launch of the TV News Archive: US television news since 2009, searchable by what was said.",
+  "key": true,
+  "author": "Bill Carter",
+  "topics": [
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2012-the-new-york-times-in-a-flood-tide-of-digital-data-an-a",
+  "date": "2012-03-03",
+  "kind": "article",
+  "outlet": "The New York Times",
+  "title": "In a Flood Tide of Digital Data, an Ark Full of Books",
+  "url": "https://www.nytimes.com/2012/03/04/technology/internet-archives-repository-collects-thousands-of-books.html",
+  "summary": "David Streitfeld on the Internet Archive's physical book archive in shipping containers, and its goal of keeping one copy of every book.",
+  "key": true,
+  "author": "David Streitfeld",
+  "wayback_url": "https://web.archive.org/web/20120304124122/http://www.nytimes.com/2012/03/04/technology/internet-archives-repository-collects-thousands-of-books.html",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2011-the-long-now-foundation-universal-access-to-all-knowledge",
@@ -1335,7 +1946,10 @@
   },
   "image": "https://i.ytimg.com/vi/RV_ALlJGU_c/hqdefault.jpg",
   "duration": "1:34:50",
-  "note": "Given 30 November 2011; posted to YouTube in May 2020."
+  "note": "Given 30 November 2011; posted to YouTube in May 2020.",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2011-internet-archive-books-in-browsers-2011",
@@ -1349,7 +1963,25 @@
   "embed": {
    "archive": "BooksInBrowsers2011Videos"
   },
-  "image": "https://archive.org/services/img/BooksInBrowsers2011Videos"
+  "image": "https://archive.org/services/img/BooksInBrowsers2011Videos",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2011-dnainfo-new-york-redesigned-9-11-tv-news-archive-laun",
+  "date": "2011-08-25",
+  "kind": "article",
+  "outlet": "DNAinfo New York",
+  "title": "Redesigned 9/11 TV News Archive Launches at NYU",
+  "url": "https://www.dnainfo.com/new-york/20110825/greenwich-village-soho/redesigned-911-tv-news-archive-launches-at-nyu/",
+  "summary": "DNAinfo on the launch of Understanding 9/11, a week of television coverage from 20 channels, at NYU.",
+  "key": false,
+  "author": "Andrea Swalec",
+  "wayback_url": "https://web.archive.org/web/20171118010051/https://www.dnainfo.com/new-york/20110825/greenwich-village-soho/redesigned-911-tv-news-archive-launches-at-nyu/",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2011-democracy-now-brewster-kahle-and-rick-prelinger-on",
@@ -1364,7 +1996,25 @@
    "youtube": "_dR8f3SFKvM"
   },
   "image": "https://i.ytimg.com/vi/_dR8f3SFKvM/hqdefault.jpg",
-  "duration": "8:05"
+  "duration": "8:05",
+  "topics": [
+   "Open Library",
+   "TV News Archive"
+  ]
+ },
+ {
+  "id": "2011-cbc-news-associated-press-every-book-wanted-by-internet-pionee",
+  "date": "2011-08-01",
+  "kind": "article",
+  "outlet": "CBC News / Associated Press",
+  "title": "Every book wanted by internet pioneer",
+  "url": "http://www.cbc.ca/news/arts/story/2011/08/01/kahle-books-archive.html",
+  "summary": "The Associated Press at the Richmond, California, warehouse where the Internet Archive keeps a physical copy of the books it scans.",
+  "key": false,
+  "wayback_url": "https://web.archive.org/web/20130410000959/http://www.cbc.ca:80/news/arts/story/2011/08/01/kahle-books-archive.html",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2011-ap-archive-the-plan-to-scan-every-book-ever-pub",
@@ -1380,7 +2030,10 @@
   },
   "image": "https://i.ytimg.com/vi/lPAY7gyXh84/hqdefault.jpg",
   "duration": "4:30",
-  "note": "Filmed 21 July 2011; posted to YouTube in July 2015."
+  "note": "Filmed 21 July 2011; posted to YouTube in July 2015.",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2011-wnyc-on-the-media-an-internet-archivist-recommits-to-b",
@@ -1391,7 +2044,28 @@
   "url": "https://www.wnycstudios.org/podcasts/otm/segments/140907-internet-archivist-recommits-books",
   "summary": "On the Media on the Internet Archive's plan to collect a physical copy of every book.",
   "key": false,
+  "topics": [
+   "Open Library"
+  ],
   "no_thumb": true
+ },
+ {
+  "id": "2011-david-weinberger-how-to-digitize-a-million-books",
+  "date": "2011-06-04",
+  "kind": "video",
+  "outlet": "David Weinberger",
+  "title": "How to digitize a million books",
+  "url": "https://www.youtube.com/watch?v=OlKhKyTS23E",
+  "summary": "Brewster Kahle shows how a Scribe book-scanning station works.",
+  "key": false,
+  "author": "David Weinberger",
+  "embed": {
+   "youtube": "OlKhKyTS23E"
+  },
+  "image": "https://i.ytimg.com/vi/OlKhKyTS23E/hqdefault.jpg",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2011-ieee-spectrum-a-memory-of-webs-past",
@@ -1419,7 +2093,24 @@
   },
   "image": "https://archive.org/services/img/booksinbrowserspresentation",
   "duration": "43:47",
-  "speakers": "Brewster Kahle"
+  "speakers": "Brewster Kahle",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2010-education-week-online-books-for-students-with-disab",
+  "date": "2010-05-06",
+  "kind": "article",
+  "outlet": "Education Week",
+  "title": "Online Books for Students with Disabilities",
+  "url": "https://www.edweek.org/education/online-books-for-students-with-disabilities/2010/05",
+  "summary": "Education Week on the Internet Archive making about a million books available in accessible formats to print-disabled readers.",
+  "key": false,
+  "author": "Katie Ash",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2009-the-economist-the-internet-s-librarian",
@@ -1446,7 +2137,56 @@
    "youtube": "pXoHC2D15hM"
   },
   "image": "https://i.ytimg.com/vi/pXoHC2D15hM/hqdefault.jpg",
-  "duration": "19:44"
+  "duration": "19:44",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2007-berkman-center-harvard-aaron-swartz-on-the-open-library",
+  "date": "2007-10-23",
+  "kind": "video",
+  "outlet": "Berkman Center, Harvard",
+  "title": "Aaron Swartz on the Open Library",
+  "url": "https://www.youtube.com/watch?v=zQuIjwcEPv8",
+  "summary": "Aaron Swartz explains Open Library and its aim of a web page for every book, in a talk at Harvard's Berkman Center.",
+  "key": true,
+  "embed": {
+   "youtube": "zQuIjwcEPv8"
+  },
+  "image": "https://i.ytimg.com/vi/zQuIjwcEPv8/hqdefault.jpg",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2007-inside-higher-ed-open-library",
+  "date": "2007-08-08",
+  "kind": "article",
+  "outlet": "Inside Higher Ed",
+  "title": "Open Library",
+  "url": "https://www.insidehighered.com/views/2007/08/08/open-library",
+  "summary": "Scott McLemee interviews Aaron Swartz about building Open Library, a catalog with a page for every book.",
+  "key": false,
+  "author": "Scott McLemee",
+  "topics": [
+   "Open Library"
+  ]
+ },
+ {
+  "id": "2007-bbc-news-a-library-bigger-than-any-building",
+  "date": "2007-07-31",
+  "kind": "article",
+  "outlet": "BBC News",
+  "title": "A library bigger than any building",
+  "url": "http://news.bbc.co.uk/1/hi/magazine/6924022.stm",
+  "summary": "BBC News on the launch of Open Library and its plan for a web page for every book ever published, quoting Aaron Swartz.",
+  "key": true,
+  "author": "Giles Turnbull",
+  "wayback_url": "https://web.archive.org/web/20250207104653/http://news.bbc.co.uk/1/hi/magazine/6924022.stm",
+  "topics": [
+   "Open Library"
+  ]
  },
  {
   "id": "2007-kron-4-brewster-kahle-on-kron-4-s-bay-area",
@@ -1461,7 +2201,10 @@
    "youtube": "LgHY1enEgbk"
   },
   "image": "https://i.ytimg.com/vi/LgHY1enEgbk/hqdefault.jpg",
-  "duration": "8:26"
+  "duration": "8:26",
+  "topics": [
+   "TV News Archive"
+  ]
  },
  {
   "id": "2007-npr-science-friday-libraries-enter-the-digital-age",
