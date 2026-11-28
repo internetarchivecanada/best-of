@@ -25,7 +25,10 @@
   "summary": "Fast Company on the Internet Archive at 30, and whether the web's memory bank can withstand the AI era.",
   "key": true,
   "author": "Jared Newman",
-  "wayback_url": "https://web.archive.org/web/20260516140014/https://www.fastcompany.com/91539598/internet-archive-at-30-ai-scraping"
+  "wayback_url": "https://web.archive.org/web/20260516140014/https://www.fastcompany.com/91539598/internet-archive-at-30-ai-scraping",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2026-le-monde-internet-archive-a-30-ans-pourquoi-c",
@@ -52,7 +55,10 @@
    "youtube": "gKROdqyUNxg"
   },
   "image": "https://i.ytimg.com/vi/gKROdqyUNxg/hqdefault.jpg",
-  "duration": "1:50"
+  "duration": "1:50",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2026-marketplace-tech-news-sites-are-blocking-access-to-in",
@@ -62,7 +68,10 @@
   "title": "News sites are blocking access to Internet Archive's Wayback Machine",
   "url": "https://www.marketplace.org/episode/2026/04/21/why-news-sites-are-blocking-the-wayback-machine",
   "summary": "Marketplace Tech on news sites blocking the Wayback Machine.",
-  "key": false
+  "key": false,
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2026-the-verge-media-organizations-are-increasingly",
@@ -74,7 +83,10 @@
   "summary": "The Verge on news organizations blocking the Wayback Machine from saving their pages.",
   "key": false,
   "author": "Jay Peters",
-  "itn_shot": "static/thumbs/e7ea204f200d33d6.webp"
+  "itn_shot": "static/thumbs/e7ea204f200d33d6.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2026-wired-the-internet-s-most-powerful-archivi",
@@ -86,7 +98,10 @@
   "summary": "Kate Knibbs on the pressures on the Wayback Machine as publishers block it.",
   "key": true,
   "author": "Kate Knibbs",
-  "wayback_url": "https://web.archive.org/web/20261115070548/https://www.wired.com/story/the-internets-most-powerful-archiving-tool-is-in-mortal-peril/"
+  "wayback_url": "https://web.archive.org/web/20261115070548/https://www.wired.com/story/the-internets-most-powerful-archiving-tool-is-in-mortal-peril/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-cnn-inside-the-old-church-where-one-tril",
@@ -97,7 +112,10 @@
   "url": "https://www.cnn.com/2025/11/16/business/video/internet-archive-wayback-machine-church-digvid",
   "summary": "CNN's Hadas Gold inside the former church where the Wayback Machine passed one trillion saved web pages.",
   "key": true,
-  "duration": "4:03"
+  "duration": "4:03",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-ars-technica-internet-archive-s-legal-fights-are",
@@ -109,7 +127,10 @@
   "summary": "Ars Technica on the end of the archive's legal fights, its trillionth web page, and what Brewster Kahle says was lost.",
   "key": true,
   "author": "Ashley Belanger",
-  "itn_shot": "static/thumbs/88d4dc3f8c51f028.webp"
+  "itn_shot": "static/thumbs/88d4dc3f8c51f028.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-internet-archive-the-web-we-ve-built-celebrating-one",
@@ -124,7 +145,10 @@
    "archive": "the-web-weve-built-2025"
   },
   "image": "https://archive.org/services/img/the-web-weve-built-2025",
-  "duration": "1:20:29"
+  "duration": "1:20:29",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-internet-archive-the-web-we-ve-built-documentary",
@@ -139,7 +163,10 @@
    "archive": "the-web-weve-built-documentary"
   },
   "image": "https://archive.org/services/img/the-web-weve-built-documentary",
-  "duration": "2:31"
+  "duration": "2:31",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-the-commonwealth-club-building-and-preserving-the-web-tim",
@@ -155,7 +182,10 @@
   },
   "image": "https://i.ytimg.com/vi/mM5WFHtdgQE/hqdefault.jpg",
   "duration": "46:18",
-  "speakers": "Tim Berners-Lee, Brewster Kahle"
+  "speakers": "Tim Berners-Lee, Brewster Kahle",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-internet-archive-the-vast-blue-we-del-sol-quartet-at",
@@ -221,7 +251,10 @@
   "summary": "BBC Reel goes inside the Internet Archive to see how it saves the web.",
   "key": false,
   "author": "Lily Jamali",
-  "itn_shot": "static/thumbs/7932beb9ae826509.webp"
+  "itn_shot": "static/thumbs/7932beb9ae826509.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-bbc-news-can-the-internet-archive-save-our-di",
@@ -248,7 +281,10 @@
   "summary": "Brian Lehrer talks with Mark Graham about preserving the internet.",
   "key": false,
   "duration": "26:18",
-  "speakers": "Mark Graham; Annie Rauwerda (Depths of Wikipedia)"
+  "speakers": "Mark Graham; Annie Rauwerda (Depths of Wikipedia)",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-npr-all-things-considered-as-the-trump-administration-purges-w",
@@ -258,7 +294,10 @@
   "title": "As the Trump administration purges web pages, this group is rushing to save them",
   "url": "https://www.npr.org/2025/03/23/nx-s1-5326573/internet-archive-wayback-machine-trump",
   "summary": "NPR on the Internet Archive's race to save federal web pages before they are taken down.",
-  "key": true
+  "key": true,
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-kqed-close-all-tabs-what-happens-if-the-internet-archive",
@@ -294,7 +333,10 @@
    "youtube": "U38hSOZgQAk"
   },
   "image": "https://i.ytimg.com/vi/U38hSOZgQAk/hqdefault.jpg",
-  "duration": "5:44"
+  "duration": "5:44",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-cbs-news-how-the-wayback-machine-is-preservin",
@@ -309,7 +351,10 @@
    "youtube": "xX5Hz7luELk"
   },
   "image": "https://i.ytimg.com/vi/xX5Hz7luELk/hqdefault.jpg",
-  "duration": "3:46"
+  "duration": "3:46",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-vox-the-man-trying-to-capture-the-intern",
@@ -321,7 +366,10 @@
   "summary": "Vox on Mark Graham and the work to capture the web before it disappears.",
   "key": true,
   "author": "Amanda Lewellyn",
-  "itn_shot": "static/thumbs/42894a638204aa6e.webp"
+  "itn_shot": "static/thumbs/42894a638204aa6e.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-today-explained-breaking-the-internet",
@@ -334,6 +382,9 @@
   "key": false,
   "duration": "26:05",
   "speakers": "Adi Robertson (The Verge); Mark Graham (Wayback Machine)",
+  "topics": [
+   "Wayback Machine"
+  ],
   "no_thumb": true
  },
  {
@@ -346,7 +397,10 @@
   "summary": "CNN on the Wayback Machine preserving government websites that were taken down in 2025.",
   "key": true,
   "author": "Matthew Kaufman",
-  "itn_shot": "static/thumbs/5d7ad2725d2546d5.webp"
+  "itn_shot": "static/thumbs/5d7ad2725d2546d5.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-ars-technica-internet-archive-played-crucial-role",
@@ -358,7 +412,10 @@
   "summary": "Ars Technica on how Wayback Machine captures were used to track removals of CDC data.",
   "key": false,
   "author": "Ashley Belanger",
-  "itn_shot": "static/thumbs/97a0e81747aecf37.webp"
+  "itn_shot": "static/thumbs/97a0e81747aecf37.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2025-wbur-on-point-the-internet-archive-is-in-danger",
@@ -369,7 +426,10 @@
   "url": "https://www.wbur.org/onpoint/2025/01/07/internet-archive-wayback-machine-copyright-lawsuit",
   "summary": "WBUR's On Point on lawsuits and attacks facing the Internet Archive and its Wayback Machine.",
   "key": false,
-  "duration": "47 min"
+  "duration": "47 min",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2024-npr-all-things-considered-what-would-be-lost-if-the-internet-a",
@@ -429,6 +489,7 @@
   "image": "https://i.ytimg.com/vi/N3ZGNT5S5IU/hqdefault.jpg",
   "duration": "4:21",
   "topics": [
+   "Wayback Machine",
    "Open Library"
   ]
  },
@@ -484,7 +545,10 @@
   "summary": "BBC Future on the archivists battling to save the web, and the scale of what is being lost.",
   "key": true,
   "author": "Chris Stokel-Walker",
-  "itn_shot": "static/thumbs/b2223537e5746d74.webp"
+  "itn_shot": "static/thumbs/b2223537e5746d74.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2024-mit-technology-review-why-a-ruling-against-the-internet-ar",
@@ -541,7 +605,10 @@
   "key": true,
   "author": "Nilay Patel",
   "duration": "40:01",
-  "itn_shot": "static/thumbs/3cd7fb50b4026764.webp"
+  "itn_shot": "static/thumbs/3cd7fb50b4026764.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2024-the-new-york-times-internet-archive-loses-court-appeal",
@@ -567,7 +634,10 @@
   "summary": "Marketplace Tech on expiring web links, link rot, and what archiving can save.",
   "key": false,
   "author": "Lily Jamali, Meghan McCarty Carino, Daniel Shin",
-  "itn_shot": "static/thumbs/8ad0038896768c5e.webp"
+  "itn_shot": "static/thumbs/8ad0038896768c5e.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2024-why-is-this-happening-the-end-of-libraries-as-we-know-them",
@@ -597,7 +667,10 @@
    "youtube": "nQ6V9FkrO9U"
   },
   "image": "https://i.ytimg.com/vi/nQ6V9FkrO9U/hqdefault.jpg",
-  "duration": "4:57"
+  "duration": "4:57",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2024-ars-technica-internet-archive-forced-to-remove-50",
@@ -673,7 +746,10 @@
   "summary": "Marketplace Tech on the challenges of archiving a web that changes every minute.",
   "key": false,
   "author": "Mike Powell",
-  "itn_shot": "static/thumbs/35efd8b41e076dad.webp"
+  "itn_shot": "static/thumbs/35efd8b41e076dad.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2023-all-things-lost-what-is-happening-to-the-internet-ar",
@@ -842,6 +918,7 @@
   "quote": "…they were up for long enough that the great and good people at the Internet Archive, the Wayback Machine, they captured and saved all of it.",
   "note": "Broadcast 9 May 2022, 6 pm Pacific; the TV News Archive files it under its UTC date.",
   "topics": [
+   "Wayback Machine",
    "TV News Archive"
   ]
  },
@@ -962,7 +1039,10 @@
    "youtube": "hbavuvSxsm0"
   },
   "image": "https://i.ytimg.com/vi/hbavuvSxsm0/hqdefault.jpg",
-  "speakers": "Brewster Kahle (host Jason Calacanis)"
+  "speakers": "Brewster Kahle (host Jason Calacanis)",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2020-a16z-podcast-preserving-digital-history-how-to-cl",
@@ -974,7 +1054,10 @@
   "summary": "Brewster Kahle and Sam Williams on closing the web's memory hole.",
   "key": false,
   "duration": "47:32",
-  "speakers": "Brewster Kahle; Sam Williams (Arweave)"
+  "speakers": "Brewster Kahle; Sam Williams (Arweave)",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2020-npr-publishers-sue-internet-archive-for",
@@ -1018,7 +1101,10 @@
    "youtube": "q47UQ2LR7nE"
   },
   "image": "https://i.ytimg.com/vi/q47UQ2LR7nE/hqdefault.jpg",
-  "duration": "10:20"
+  "duration": "10:20",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2020-joey-yee-the-internet-archive-is-way-more-imp",
@@ -1131,7 +1217,10 @@
   "title": "How does the Wayback Machine work?",
   "url": "https://www.iheart.com/podcast/105-brainstuff-20922291/episode/how-does-the-wayback-machine-work-55411455/",
   "summary": "A short explainer on how the Wayback Machine works.",
-  "key": false
+  "key": false,
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2019-the-new-york-times-recorder-the-marion-stokes-project-r",
@@ -1219,7 +1308,10 @@
   "summary": "The Financial Times on the Wayback Machine as a tool against misinformation.",
   "key": false,
   "author": "Camilla Hodgson",
-  "itn_shot": "static/thumbs/a90b22a807fc8b0c.webp"
+  "itn_shot": "static/thumbs/a90b22a807fc8b0c.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2019-bbc-news-marion-stokes-the-woman-who-taped-30",
@@ -1273,7 +1365,10 @@
   "summary": "Marketplace Tech's Molly Wood on why what is online is not permanent, and who keeps it.",
   "key": false,
   "author": "Molly Wood",
-  "itn_shot": "static/thumbs/81a11701514b7869.webp"
+  "itn_shot": "static/thumbs/81a11701514b7869.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2019-bbc-future-why-there-s-so-little-left-of-the-ea",
@@ -1285,7 +1380,10 @@
   "summary": "BBC Future on why so little of the early web survives, and the Internet Archive's role in keeping what does.",
   "key": false,
   "author": "Stephen Dowling",
-  "itn_shot": "static/thumbs/a3d0d6cf257eeed5.webp"
+  "itn_shot": "static/thumbs/a3d0d6cf257eeed5.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2019-nbc-sunday-today-the-internet-archive-wants-to-be-a-d",
@@ -1326,7 +1424,10 @@
   "url": "https://www.bbc.com/news/technology-45730363",
   "summary": "BBC News on how Wayback Machine copies were used to fix nine million broken links on Wikipedia.",
   "key": false,
-  "itn_shot": "static/thumbs/23d8e0ca8c1caddd.webp"
+  "itn_shot": "static/thumbs/23d8e0ca8c1caddd.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2018-the-hustle-inside-wayback-machine-the-internet",
@@ -1338,7 +1439,10 @@
   "summary": "The Hustle goes inside the Wayback Machine, the internet's time capsule.",
   "key": false,
   "author": "Zachary Crockett",
-  "wayback_url": "https://web.archive.org/web/20261118025256/https://thehustle.co/inside-wayback-machine-internet-archive"
+  "wayback_url": "https://web.archive.org/web/20261118025256/https://thehustle.co/inside-wayback-machine-internet-archive",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2018-wired-things-break-and-decay-on-the-intern",
@@ -1350,7 +1454,10 @@
   "summary": "Virginia Heffernan on decay, memory and the Wayback Machine, for Wired's 25th anniversary.",
   "key": false,
   "author": "Virginia Heffernan",
-  "wayback_url": "https://web.archive.org/web/20260810194651/https://www.wired.com/story/wired25-virginia-heffernan-internet-archive-wayback-machine/"
+  "wayback_url": "https://web.archive.org/web/20260810194651/https://www.wired.com/story/wired25-virginia-heffernan-internet-archive-wayback-machine/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2018-the-washington-post-the-joy-reid-fight-reinforces-how-cr",
@@ -1361,7 +1468,10 @@
   "url": "https://www.washingtonpost.com/news/politics/wp/2018/04/25/the-joy-reid-fight-reinforces-how-critical-the-internet-archive-is-to-modern-politics/?utm_term=.7bebdb985c97",
   "summary": "Philip Bump on how the Joy Reid blog dispute showed the Wayback Machine's place in modern politics.",
   "key": false,
-  "author": "Philip Bump"
+  "author": "Philip Bump",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2018-the-pudding-the-differences-in-how-cnn-msnbc-fox",
@@ -1387,7 +1497,10 @@
   "summary": "Kara Swisher interviews Brewster Kahle about the Internet Archive, the Wayback Machine and the copy in Canada.",
   "key": true,
   "duration": "53:52",
-  "speakers": "Brewster Kahle"
+  "speakers": "Brewster Kahle",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2017-the-new-yorker-immersion-therapy-in-the-trump-archi",
@@ -1432,7 +1545,10 @@
    "youtube": "K8I28erYFLc"
   },
   "image": "https://i.ytimg.com/vi/K8I28erYFLc/hqdefault.jpg",
-  "duration": "9:12"
+  "duration": "9:12",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2016-democracy-now-facing-possible-threats-under-trump",
@@ -1479,6 +1595,7 @@
   "image": "https://archive.org/services/img/MSNBCTheRachelMaddowShow12162016",
   "quote": "Thanks to the Wayback Machine, God bless you Internet Archive, God bless you Wayback Machine… nothing ever really disappears anymore.",
   "topics": [
+   "Wayback Machine",
    "TV News Archive"
   ]
  },
@@ -1498,6 +1615,7 @@
   "image": "https://archive.org/services/img/MSNBCRachelMaddow11292016WaybackMachine",
   "quote": "The Wayback Machine, it is a national treasure, it's an international treasure, we have used it hundreds, probably thousands of times in the preparation of this show.",
   "topics": [
+   "Wayback Machine",
    "TV News Archive"
   ]
  },
@@ -1566,7 +1684,10 @@
   "summary": "Kalev Leetaru goes behind the scenes as the Internet Archive turns 20.",
   "key": false,
   "author": "Kalev Leetaru",
-  "wayback_url": "https://web.archive.org/web/20261115030722/https://www.forbes.com/sites/kalevleetaru/2016/01/18/the-internet-archive-turns-20-a-behind-the-scenes-look-at-archiving-the-web/"
+  "wayback_url": "https://web.archive.org/web/20261115030722/https://www.forbes.com/sites/kalevleetaru/2016/01/18/the-internet-archive-turns-20-a-behind-the-scenes-look-at-archiving-the-web/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2015-science-friday-backing-up-the-world-wide-web",
@@ -1577,7 +1698,10 @@
   "url": "https://www.sciencefriday.com/segments/backing-up-the-world-wide-web",
   "summary": "Science Friday on how — and why — the Internet Archive backs up the World Wide Web.",
   "key": false,
-  "duration": "22 min"
+  "duration": "22 min",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2015-the-atlantic-raiders-of-the-lost-web",
@@ -1589,7 +1713,10 @@
   "summary": "The Atlantic on the people trying to save the web's past, and why links break.",
   "key": true,
   "author": "Adrienne LaFrance",
-  "wayback_url": "https://web.archive.org/web/20151015230331/http://www.theatlantic.com/technology/archive/2015/10/raiders-of-the-lost-web/409210/"
+  "wayback_url": "https://web.archive.org/web/20151015230331/http://www.theatlantic.com/technology/archive/2015/10/raiders-of-the-lost-web/409210/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2015-the-atlantic-the-2016-candidates-who-are-making-h",
@@ -1620,7 +1747,10 @@
   },
   "image": "https://i.ytimg.com/vi/kugg_fewUgQ/hqdefault.jpg",
   "duration": "1:00:48",
-  "note": "Given 24 February 2015; posted to YouTube in February 2020."
+  "note": "Given 24 February 2015; posted to YouTube in February 2020.",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2015-cbs-this-morning-an-inside-look-at-the-internet-archi",
@@ -1635,7 +1765,10 @@
    "youtube": "6wz90mBFwBk"
   },
   "image": "https://i.ytimg.com/vi/6wz90mBFwBk/hqdefault.jpg",
-  "duration": "4:03"
+  "duration": "4:03",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2015-the-new-yorker-the-cobweb-can-the-internet-be-archi",
@@ -1647,7 +1780,10 @@
   "summary": "Jill Lepore's New Yorker essay on whether the web can be archived, and the Wayback Machine's role in keeping it.",
   "key": true,
   "author": "Jill Lepore",
-  "wayback_url": "https://web.archive.org/web/20261116035248/https://www.newyorker.com/magazine/2015/01/26/cobweb"
+  "wayback_url": "https://web.archive.org/web/20261116035248/https://www.newyorker.com/magazine/2015/01/26/cobweb",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2014-the-new-york-times-the-internet-archive-trying-to-encom",
@@ -1661,6 +1797,7 @@
   "author": "David Streitfeld",
   "itn_shot": "static/thumbs/47f2bf78c33acf59.webp",
   "topics": [
+   "Wayback Machine",
    "Open Library",
    "TV News Archive"
   ]
@@ -1690,7 +1827,10 @@
   "summary": "Motherboard profiles Brewster Kahle, the librarian of 404 billion web pages.",
   "key": false,
   "author": "Nadja Sayej",
-  "wayback_url": "https://web.archive.org/web/20260415020200/https://www.vice.com/en/article/brewster-kahle-the-librarian-of-404-billion-websites/"
+  "wayback_url": "https://web.archive.org/web/20260415020200/https://www.vice.com/en/article/brewster-kahle-the-librarian-of-404-billion-websites/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2014-mother-jones-meet-the-people-behind-the-wayback-m",
@@ -1702,7 +1842,10 @@
   "summary": "Mother Jones meets the people behind the Wayback Machine, with a short film of the archive at work.",
   "key": false,
   "author": "Brett Brownell, Benjy Hansen-Bundy",
-  "itn_shot": "static/thumbs/e68137cb0ec07913.webp"
+  "itn_shot": "static/thumbs/e68137cb0ec07913.webp",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2014-wnyc-on-the-media-the-internet-archive-has-started-upl",
@@ -1802,7 +1945,10 @@
   "title": "The First Web Page, Amazingly, Is Lost",
   "url": "https://www.npr.org/2013/05/22/185788651/the-first-web-page-amazingly-is-lost",
   "summary": "NPR on the lost first web page, and why so much early web history is gone.",
-  "key": false
+  "key": false,
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2013-the-guardian-brewster-s-trillions-internet-archiv",
@@ -1813,6 +1959,9 @@
   "url": "https://www.theguardian.com/technology/2013/apr/26/brewster-kahle-internet-archive",
   "summary": "The Guardian on the Internet Archive's work to keep web history alive as it passes hundreds of billions of saved pages.",
   "key": false,
+  "topics": [
+   "Wayback Machine"
+  ],
   "no_thumb": true
  },
  {
@@ -1948,6 +2097,7 @@
   "duration": "1:34:50",
   "note": "Given 30 November 2011; posted to YouTube in May 2020.",
   "topics": [
+   "Wayback Machine",
    "Open Library"
   ]
  },
@@ -1965,6 +2115,7 @@
   },
   "image": "https://archive.org/services/img/BooksInBrowsers2011Videos",
   "topics": [
+   "Wayback Machine",
    "Open Library"
   ]
  },
@@ -2077,7 +2228,10 @@
   "summary": "IEEE Spectrum on how the Wayback Machine works and what it takes to keep 150 billion web pages.",
   "key": false,
   "author": "Ariel Bleicher",
-  "wayback_url": "https://web.archive.org/web/20250705083545/https://spectrum.ieee.org/a-memory-of-webs-past"
+  "wayback_url": "https://web.archive.org/web/20250705083545/https://spectrum.ieee.org/a-memory-of-webs-past",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2010-internet-archive-books-in-browsers-2010-brewster-kahl",
@@ -2095,6 +2249,7 @@
   "duration": "43:47",
   "speakers": "Brewster Kahle",
   "topics": [
+   "Wayback Machine",
    "Open Library"
   ]
  },
@@ -2139,6 +2294,7 @@
   "image": "https://i.ytimg.com/vi/pXoHC2D15hM/hqdefault.jpg",
   "duration": "19:44",
   "topics": [
+   "Wayback Machine",
    "Open Library"
   ]
  },
@@ -2156,6 +2312,7 @@
   },
   "image": "https://i.ytimg.com/vi/zQuIjwcEPv8/hqdefault.jpg",
   "topics": [
+   "Wayback Machine",
    "Open Library"
   ]
  },
@@ -2185,6 +2342,7 @@
   "author": "Giles Turnbull",
   "wayback_url": "https://web.archive.org/web/20250207104653/http://news.bbc.co.uk/1/hi/magazine/6924022.stm",
   "topics": [
+   "Wayback Machine",
    "Open Library"
   ]
  },
@@ -2226,7 +2384,10 @@
   "summary": "Slate profiles Brewster Kahle as the archive expands from web pages to everyone's files.",
   "key": false,
   "author": "Paul Boutin",
-  "wayback_url": "https://web.archive.org/web/20110805122015/http://www.slate.com/id/2116329/"
+  "wayback_url": "https://web.archive.org/web/20110805122015/http://www.slate.com/id/2116329/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2003-cabinet-who-owns-history-brewster-kahle-s-in",
@@ -2250,7 +2411,10 @@
   "summary": "Wired on the launch of the Wayback Machine, which let anyone browse old versions of web sites for the first time.",
   "key": true,
   "author": "Kendra Mayfield",
-  "wayback_url": "https://web.archive.org/web/20261114163616/https://www.wired.com/2001/10/wayback-goes-way-back-on-web/"
+  "wayback_url": "https://web.archive.org/web/20261114163616/https://www.wired.com/2001/10/wayback-goes-way-back-on-web/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2001-the-new-york-times-a-library-of-web-pages-that-warms-th",
@@ -2262,7 +2426,10 @@
   "summary": "The New York Times on the newly opened Wayback Machine, the library of web pages from 1996 on.",
   "key": false,
   "author": "John Schwartz",
-  "wayback_url": "https://web.archive.org/web/20250916155704/https://www.nytimes.com/2001/10/29/business/new-economy-library-web-pages-that-warms-cockles-wired-heart-beats-library.html"
+  "wayback_url": "https://web.archive.org/web/20250916155704/https://www.nytimes.com/2001/10/29/business/new-economy-library-web-pages-that-warms-cockles-wired-heart-beats-library.html",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2001-los-angeles-times-net-archive-turns-back-10-billion-pa",
@@ -2274,7 +2441,10 @@
   "summary": "The Wayback Machine opens to the public: 10 billion pages of web history, searchable by address.",
   "key": false,
   "author": "Joseph Menn",
-  "wayback_url": "https://web.archive.org/web/20261114155525/https://www.latimes.com/archives/la-xpm-2001-oct-25-mn-61513-story.html"
+  "wayback_url": "https://web.archive.org/web/20261114155525/https://www.latimes.com/archives/la-xpm-2001-oct-25-mn-61513-story.html",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2001-npr-talk-of-the-nation-digital-preservation",
@@ -2284,7 +2454,10 @@
   "title": "Digital Preservation",
   "url": "https://www.npr.org/2001/04/27/1122143/digital-preservation",
   "summary": "NPR's Talk of the Nation on digital preservation, months before the Wayback Machine opened to the public.",
-  "key": false
+  "key": false,
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "2000-mit-technology-review-in-search-of-webs-past",
@@ -2296,7 +2469,10 @@
   "summary": "MIT Technology Review on the young Internet Archive and the problem of keeping web history.",
   "key": false,
   "author": "Nick Montfort",
-  "wayback_url": "https://web.archive.org/web/20240524033959/https://www.technologyreview.com/2000/07/01/102143/in-search-of-webs-past/"
+  "wayback_url": "https://web.archive.org/web/20240524033959/https://www.technologyreview.com/2000/07/01/102143/in-search-of-webs-past/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "1998-san-francisco-chronicle-archiving-the-internet-brewster-kahl",
@@ -2308,7 +2484,10 @@
   "summary": "The Chronicle on Kahle's digital snapshots of the web, two years into the archive.",
   "key": false,
   "author": "Carolyn Said",
-  "wayback_url": "https://web.archive.org/web/20261012101945/https://www.sfgate.com/business/article/Archiving-the-Internet-Brewster-Kahle-makes-3006888.php"
+  "wayback_url": "https://web.archive.org/web/20261012101945/https://www.sfgate.com/business/article/Archiving-the-Internet-Brewster-Kahle-makes-3006888.php",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "1997-the-new-york-times-when-big-brother-is-a-librarian",
@@ -2320,7 +2499,10 @@
   "summary": "John Markoff on the privacy questions raised by a library that saves everything published on the web.",
   "key": true,
   "author": "John Markoff",
-  "wayback_url": "https://web.archive.org/web/20171227184000/http://www.nytimes.com/1997/03/09/weekinreview/when-big-brother-is-a-librarian.html"
+  "wayback_url": "https://web.archive.org/web/20171227184000/http://www.nytimes.com/1997/03/09/weekinreview/when-big-brother-is-a-librarian.html",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "1997-scientific-american-preserving-the-internet",
@@ -2332,7 +2514,10 @@
   "summary": "Brewster Kahle's own case, in Scientific American, for why the web needs a library — and how to build one.",
   "key": true,
   "author": "Brewster Kahle",
-  "wayback_url": "https://web.archive.org/web/20260415091848/https://www.scientificamerican.com/article/preserving-the-internet/"
+  "wayback_url": "https://web.archive.org/web/20260415091848/https://www.scientificamerican.com/article/preserving-the-internet/",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "1996-computer-history-museum-brewster-kahle-and-tim-pozar-intervi",
@@ -2362,7 +2547,10 @@
   "author": "Spencer Reiss",
   "wayback_url": "https://web.archive.org/web/20111217061101/http://www.wired.com:80/wired/archive/4.10/scans.html",
   "original_url": "https://www.wired.com/wired/archive/4.10/scans.html",
-  "note": "The original address no longer works; this link opens the copy saved in the Wayback Machine."
+  "note": "The original address no longer works; this link opens the copy saved in the Wayback Machine.",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "1996-the-washington-post-in-california-creating-a-web-of-the",
@@ -2373,7 +2561,10 @@
   "url": "https://www.spokesman.com/stories/1996/sep/29/california-entrepreneur-creates-an-internet-web/",
   "summary": "Profile of Brewster Kahle's San Francisco effort to capture the web as it was in 1996; read here in a syndicated reprint.",
   "key": false,
-  "author": "Rajiv Chandrasekaran"
+  "author": "Rajiv Chandrasekaran",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "1996-slate-the-art-of-losing-why-forgetting-eve",
@@ -2387,7 +2578,10 @@
   "author": "David Berreby",
   "wayback_url": "https://web.archive.org/web/20000312120056/http://slate.com:80/Concept/96-07-15/Concept.asp",
   "original_url": "http://www.slate.com/Concept/96-07-15/Concept.asp",
-  "note": "The original address no longer works; this link opens the copy saved in the Wayback Machine."
+  "note": "The original address no longer works; this link opens the copy saved in the Wayback Machine.",
+  "topics": [
+   "Wayback Machine"
+  ]
  },
  {
   "id": "1996-the-new-york-times-project-aims-to-archive-the-entire-i",
@@ -2399,6 +2593,9 @@
   "summary": "The New York Times reports on Brewster Kahle's new project to save a copy of the entire public web — the start of the Internet Archive.",
   "key": true,
   "author": "Laurie J. Flynn",
-  "wayback_url": "https://web.archive.org/web/19990203043146/http://www.nytimes.com:80/library/cyber/week/0614archives.html"
+  "wayback_url": "https://web.archive.org/web/19990203043146/http://www.nytimes.com:80/library/cyber/week/0614archives.html",
+  "topics": [
+   "Wayback Machine"
+  ]
  }
 ]

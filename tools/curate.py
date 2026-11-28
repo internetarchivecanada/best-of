@@ -377,7 +377,8 @@ for it in items:
         it["note"] = "The original address no longer works; this link opens the copy saved in the Wayback Machine."
 
 # topic tags (searchable): which part of the Archive a piece is about
-TOPICS = [("Open Library", r"open library|openlibrary|book|lending|emergency library|hachette|scann|e-?book|print-disabled|swartz"),
+TOPICS = [("Wayback Machine", r"wayback|web ?pages?|websites?|link ?rot|links|the web\b|web's|early web|web history|world wide web|deleted|disappear|trillion|crawl|404|first web|government (web)?sites|federal web|purge|save the web|archiving the (entire )?(web|internet)|archive the (entire )?(web|internet)|preserving the internet|backstop|web archiv|copy of the (entire )?(web|internet)|internet in a box|cobweb|lost web"),
+          ("Open Library", r"open library|openlibrary|book|lending|emergency library|hachette|scann|e-?book|print-disabled|swartz"),
           ("TV News Archive", r"tv news|television|maddow|stokes|political tv ad|trump archive|chyron|recorder|9/11|captions")]
 for it in items:
     text = " ".join(str(it.get(k) or "") for k in ("title", "summary", "outlet"))

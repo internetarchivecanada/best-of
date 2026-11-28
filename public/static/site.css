@@ -28,6 +28,9 @@ header.top nav a{margin-left:16px;color:var(--soft)}
 .years a{font-size:.8rem;color:var(--soft);text-decoration:none;padding:3px 6px;border-radius:5px;white-space:nowrap}
 .years a:hover{background:var(--card);color:var(--ink)}
 .count{font-size:.85rem;color:var(--faint);margin-left:auto}
+header.top p.sub a.tl{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:2px;text-underline-offset:3px;border-radius:4px;padding:0 2px}
+header.top p.sub a.tl:hover{text-decoration-color:var(--accent)}
+header.top p.sub a.tl[aria-current=true]{background:var(--ink);color:var(--paper);text-decoration:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .search{flex:0 1 260px;min-width:180px}
 .search input{width:100%;font:inherit;font-size:.9rem;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink)}

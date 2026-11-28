@@ -15,6 +15,17 @@ TITLE = "Best of the Press"
 SUB = "The Internet Archive, its Wayback Machine, Open Library and TV News Archive in the news, 1996–2026"
 FEEDBACK = "mailto:info@archive.org?subject=Best%20of%20the%20Press"
 
+TOPIC_KEYS = {"Wayback Machine": "wayback", "Open Library": "openlibrary", "TV News Archive": "tvnews"}
+
+
+def subtitle(up=""):
+    def a(label, key):
+        href = f"{up}./" + (f"?topic={key}" if key else "")
+        return f'<a class="tl" href="{href}" data-topic="{key}">{label}</a>'
+    return (f"The {a('Internet Archive', '')}, its {a('Wayback Machine', 'wayback')}, "
+            f"{a('Open Library', 'openlibrary')} and {a('TV News Archive', 'tvnews')} in the news, 1996–2026")
+
+
 KINDS = {
     "video": ("Watch", "▶"),
     "audio": ("Listen", "♪"),
@@ -87,6 +98,9 @@ header.top nav a{margin-left:16px;color:var(--soft)}
 .years a{font-size:.8rem;color:var(--soft);text-decoration:none;padding:3px 6px;border-radius:5px;white-space:nowrap}
 .years a:hover{background:var(--card);color:var(--ink)}
 .count{font-size:.85rem;color:var(--faint);margin-left:auto}
+header.top p.sub a.tl{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:2px;text-underline-offset:3px;border-radius:4px;padding:0 2px}
+header.top p.sub a.tl:hover{text-decoration-color:var(--accent)}
+header.top p.sub a.tl[aria-current=true]{background:var(--ink);color:var(--paper);text-decoration:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .search{flex:0 1 260px;min-width:180px}
 .search input{width:100%;font:inherit;font-size:.9rem;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink)}
@@ -178,7 +192,7 @@ def head(title, desc, canon, depth=0):
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a href="https://archive.org/"><img src="{up}static/ia-logo.png" alt="Internet Archive"></a>
-  <div><h1><a href="{up}./">{TITLE}</a></h1><p>{SUB}</p></div>
+  <div><h1><a href="{up}./">{TITLE}</a></h1><p class="sub">{subtitle(up)}</p></div>
   <nav aria-label="Site"><a href="{up}./">All picks</a><a href="{up}about/">About</a><a href="https://web.archive.org/">Wayback Machine</a></nav>
 </header>"""
 
@@ -205,7 +219,7 @@ def tile(it, up=""):
     href = f"{up}item/{e(it['id'])}/"
     hay = " ".join(str(it.get(f) or "") for f in ("title", "outlet", "author", "summary", "quote", "speakers", "date"))
     hay += " " + fmt_date(it["date"]) + " " + KINDS[it["kind"]][0] + " " + " ".join(it.get("topics", []))
-    data = f'data-kind="{it["kind"]}" data-key="{1 if it.get("key") else 0}" data-id="{e(it["id"])}" data-s="{e(fold(hay))}"'
+    data = f'data-kind="{it["kind"]}" data-key="{1 if it.get("key") else 0}" data-id="{e(it["id"])}" data-s="{e(fold(hay))}" data-t="{' '.join(TOPIC_KEYS[x] for x in it.get('topics', []))}"'
     if playable:
         data += f' data-embed="{e(embed_src(it))}"'
     return f"""<a class="tile{' key' if it.get('key') else ''}" href="{href}" {data}>
@@ -225,21 +239,25 @@ const qi=document.getElementById('q');
 const fold=t=>t.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let qt;qi.addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(()=>{const p=new URLSearchParams(location.search);
   qi.value.trim()?p.set('q',qi.value.trim()):p.delete('q');history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()},120)});
+document.querySelectorAll('a.tl').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();const p=new URLSearchParams(location.search);
+  const k=a.dataset.topic;k&&p.get('topic')!==k?p.set('topic',k):p.delete('topic');
+  history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply();document.getElementById('main').scrollIntoView({behavior:'smooth'})}));
 qi.form.addEventListener('submit',ev=>{ev.preventDefault();qi.blur()});
 function apply(){
   const p=new URLSearchParams(location.search);const k=p.get('kind')||'';const key=p.get('key')==='1';
-  const q=fold(p.get('q')||'');const words=q.split(/\s+/).filter(Boolean);
+  const q=fold(p.get('q')||'');const tp=p.get('topic')||'';
+  document.querySelectorAll('a.tl').forEach(a=>a.setAttribute('aria-current',String(a.dataset.topic===tp)));const words=q.split(/\s+/).filter(Boolean);
   if(document.activeElement!==qi)qi.value=p.get('q')||'';
-  chips.forEach(c=>{const f=c.dataset.f;c.setAttribute('aria-pressed',String(f==='key'?key:(f===k)||(f==='all'&&!k&&!key)))});
-  let n=0;tiles.forEach(t=>{const ok=(!k||t.dataset.kind===k)&&(!key||t.dataset.key==='1')&&words.every(w=>t.dataset.s.includes(w));t.hidden=!ok;if(ok)n++});
+  chips.forEach(c=>{const f=c.dataset.f;c.setAttribute('aria-pressed',String(f==='key'?key:(f===k)||(f==='all'&&!k&&!key&&!tp&&!words.length)))});
+  let n=0;tiles.forEach(t=>{const ok=(!k||t.dataset.kind===k)&&(!key||t.dataset.key==='1')&&words.every(w=>t.dataset.s.includes(w))&&(!tp||t.dataset.t.split(' ').includes(tp));t.hidden=!ok;if(ok)n++});
   secs.forEach(s=>{s.hidden=![...s.querySelectorAll('.tile')].some(t=>!t.hidden)});
   document.querySelectorAll('.years a').forEach(a=>{const s=document.getElementById(a.getAttribute('href').slice(1));a.hidden=s&&s.hidden});
   count.textContent=n+(n===1?' pick':' picks');
   document.getElementById('none').hidden=n>0;
-  document.querySelector('.intro').hidden=!!(words.length);
+  document.querySelector('.intro').hidden=!!(words.length||tp);
 }
 chips.forEach(c=>c.addEventListener('click',ev=>{ev.preventDefault();const f=c.dataset.f;const p=new URLSearchParams(location.search);
-  if(f==='all'){p.delete('kind');p.delete('key');p.delete('q');qi.value=''}else if(f==='key'){p.get('key')==='1'?p.delete('key'):p.set('key','1')}else{p.get('kind')===f?p.delete('kind'):p.set('kind',f)}
+  if(f==='all'){p.delete('kind');p.delete('key');p.delete('q');p.delete('topic');qi.value=''}else if(f==='key'){p.get('key')==='1'?p.delete('key'):p.set('key','1')}else{p.get('kind')===f?p.delete('kind'):p.set('kind',f)}
   history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()}));
 apply();
 const dlg=document.getElementById('player');const fr=dlg.querySelector('iframe');
@@ -391,7 +409,7 @@ If something does not work for you, please <a href="{FEEDBACK}">tell us</a>.</p>
     (PUB / "about").mkdir(exist_ok=True)
     (PUB / "about" / "index.html").write_text(about)
 
-    nf = head(f"Not found — {TITLE}", "Page not found.", SITE, 0).replace('href="static/', f'href="{BASE}static/').replace('src="static/', f'src="{BASE}static/').replace('href="./"', f'href="{BASE}"').replace('href="about/"', f'href="{BASE}about/"')
+    nf = head(f"Not found — {TITLE}", "Page not found.", SITE, 0).replace('href="static/', f'href="{BASE}static/').replace('src="static/', f'src="{BASE}static/').replace('href="./"', f'href="{BASE}"').replace('href="about/"', f'href="{BASE}about/"').replace('href="./?topic=', f'href="{BASE}?topic=')
     (PUB / "404.html").write_text(nf + f"""
 <main id="main" class="page"><h1>Page not found</h1><p>There is nothing at this address. <a href="{BASE}">See all the picks</a>.</p></main>
 {FOOT}
