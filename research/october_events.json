@@ -1,0 +1,531 @@
+{
+  "generated": "2026-11-28",
+  "recordings": [
+    {
+      "title": "Democracy's Library: Tools for Participation (Internet Archive annual celebration 2026)",
+      "date": "2026-10-21",
+      "url": "https://archive.org/details/democracys-library-tools-for-participation",
+      "archive_id": "democracys-library-tools-for-participation",
+      "youtube_id": null,
+      "duration": "1:30:49",
+      "speakers": [
+        "Jonathan Dimmock",
+        "Jason Scott",
+        "Eric Hryniewicz",
+        "Andrea Mills",
+        "Merrilee Proffitt",
+        "Kris Kasianovitz",
+        "Daniel Shavit",
+        "Joy Chesbrough",
+        "Brewster Kahle",
+        "Nancy Pelosi",
+        "Jefferson Bailey",
+        "Anna Trammell",
+        "Kristen Hare (Poynter)",
+        "Jonathan Kealing (IRE)",
+        "Simon Close",
+        "Miirage"
+      ],
+      "summary": "Full stage program of the Internet Archive's 2026 annual celebration, including Brewster Kahle's keynote, a talk by Speaker Emerita Nancy Pelosi, and the 2026 Hero Award to the Poynter Institute and Investigative Reporters and Editors.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco (in person and livestream)",
+      "event": "2026 annual celebration"
+    },
+    {
+      "title": "The Falmouth Story",
+      "date": "2026-10-21",
+      "url": "https://archive.org/details/the-falmouth-story",
+      "archive_id": "the-falmouth-story",
+      "youtube_id": null,
+      "duration": "4:10",
+      "speakers": [
+        "Eric Hryniewicz",
+        "Andy Robinson (creator)"
+      ],
+      "summary": "Short documentary shown on stage at the 2026 celebration about a Falmouth, Massachusetts resident who used government records on the Internet Archive to stop development on conservation land.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2026 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "Robert Reich on Internet Archive",
+      "date": "2026-10-21",
+      "url": "https://archive.org/details/robert-reich-tools-for-participation",
+      "archive_id": "robert-reich-tools-for-participation",
+      "youtube_id": null,
+      "duration": "1:31",
+      "speakers": [
+        "Robert Reich"
+      ],
+      "summary": "Video message from former U.S. Secretary of Labor Robert Reich about libraries and democracy, shown on stage at the 2026 celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2026 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "Ben Hope, NOAA Library Director on Internet Archive",
+      "date": "2026-10-21",
+      "url": "https://archive.org/details/ben-hope-noaa",
+      "archive_id": "ben-hope-noaa",
+      "youtube_id": null,
+      "duration": "1:14",
+      "speakers": [
+        "Ben Hope"
+      ],
+      "summary": "Video message from NOAA Library Director Ben Hope about libraries and partnerships, shown on stage at the 2026 celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2026 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "Internet Archive at 30: San Francisco through time, by Qipu",
+      "date": "2026-10",
+      "url": "https://archive.org/details/qipu_IA_30_years_map_sf_democracys_library",
+      "archive_id": "qipu_IA_30_years_map_sf_democracys_library",
+      "youtube_id": null,
+      "duration": "2:24",
+      "speakers": [
+        "Daniel Shavit (creator)"
+      ],
+      "summary": "Data visualization of San Francisco through time made for the Internet Archive's 30th anniversary; the item says it was shown there in October 2026.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2026 annual celebration (probable)",
+      "note": "Item gives no exact date; description says only 'shown there in October 2026'. Not confirmed it was shown on 2026-10-21."
+    },
+    {
+      "title": "The Future of the Library of Congress (Future Knowledge webinar)",
+      "date": "2026-10-29",
+      "url": "https://archive.org/details/the-future-of-the-library-of-congress",
+      "archive_id": "the-future-of-the-library-of-congress",
+      "youtube_id": null,
+      "duration": "59:33",
+      "speakers": [
+        "Blake Reid",
+        "Kate Zwaard"
+      ],
+      "summary": "Online Future Knowledge conversation from the Internet Archive and Authors Alliance on proposed changes to the Library of Congress and the Copyright Office.",
+      "verified": true,
+      "location": "Online webinar (not at Funston)",
+      "event": "Internet Archive book talk / webinar series"
+    },
+    {
+      "title": "DWeb Virtual Meetup: Latest in the DWeb Ecosystem (October 2026)",
+      "date": "2026-10-28",
+      "url": "https://archive.org/details/dweb-virtual-meetup-oct-2026-latest-in-dweb",
+      "archive_id": "dweb-virtual-meetup-oct-2026-latest-in-dweb",
+      "youtube_id": null,
+      "duration": "1:02:46",
+      "speakers": [
+        "Ira Nezhynska",
+        "Guo Liu",
+        "Dario Presutti",
+        "Wesley Finck",
+        "Marta Andreoli (host)"
+      ],
+      "summary": "Online DWeb meetup with short presentations on project reputation, the moss publishing app, FSFE's Device Neutrality policy, and the Semble social network.",
+      "verified": true,
+      "location": "Online (not at Funston)",
+      "event": "DWeb virtual meetup",
+      "note": "A near-duplicate item exists: dweb-meetup-oct-2026-latest-in-dweb (same title, 1:02:41)."
+    },
+    {
+      "title": "The Vast Blue We: Del Sol Quartet at the Internet Archive",
+      "date": "2025-10-07",
+      "url": "https://archive.org/details/the-vast-blue-we-del-sol-quartet-at-the-internet-archive",
+      "archive_id": "the-vast-blue-we-del-sol-quartet-at-the-internet-archive",
+      "youtube_id": null,
+      "duration": "1:51:54",
+      "speakers": [
+        "Del Sol Quartet",
+        "Erika Oba (composer)",
+        "Sam Reider (composer)"
+      ],
+      "summary": "Concert by the Del Sol Quartet of new works by Erika Oba and Sam Reider, held to mark one trillion web pages archived in the Wayback Machine.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco (in person and virtual)",
+      "event": "1 trillion web pages celebrations"
+    },
+    {
+      "title": "Library Leaders Forum 2025",
+      "date": "2025-10-16",
+      "url": "https://archive.org/details/library-leaders-forum-2025",
+      "archive_id": "library-leaders-forum-2025",
+      "youtube_id": null,
+      "duration": "1:40:43",
+      "speakers": [
+        "Internet Archive staff and partners (names not listed in item)"
+      ],
+      "summary": "Virtual forum in which Internet Archive staff and partners presented new and existing library services.",
+      "verified": true,
+      "location": "Online (event page lists 300 Funston Avenue as venue, but registration was for a free virtual session)",
+      "event": "Library Leaders Forum"
+    },
+    {
+      "title": "Rally for Internet Archive Day on the steps of San Francisco City Hall",
+      "date": "2025-10-21",
+      "url": "https://archive.org/details/rally-for-internet-archive-day",
+      "archive_id": "rally-for-internet-archive-day",
+      "youtube_id": null,
+      "duration": "9:34",
+      "speakers": [
+        "Connie Chan",
+        "Brewster Kahle",
+        "Michael Lambert",
+        "Swilk"
+      ],
+      "summary": "Rally of Internet Archive supporters at San Francisco City Hall before the Board of Supervisors declared October 22, 2025 Internet Archive Day.",
+      "verified": true,
+      "location": "San Francisco City Hall (not at Funston)",
+      "event": "1 trillion web pages celebrations"
+    },
+    {
+      "title": "Establishing Internet Archive Day In San Francisco",
+      "date": "2025-10-21",
+      "url": "https://archive.org/details/establishing-internet-archive-day-in-san-francisco",
+      "archive_id": "establishing-internet-archive-day-in-san-francisco",
+      "youtube_id": null,
+      "duration": "7:12",
+      "speakers": [
+        "San Francisco Board of Supervisors",
+        "Connie Chan"
+      ],
+      "summary": "Recording of the San Francisco Board of Supervisors passing a resolution declaring October 22, 2025 Internet Archive Day.",
+      "verified": true,
+      "location": "San Francisco City Hall (not at Funston)",
+      "event": "1 trillion web pages celebrations"
+    },
+    {
+      "title": "The Web We've Built: Celebrating 1 Trillion Web Pages Archived (Internet Archive annual celebration 2025)",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/the-web-weve-built-2025",
+      "archive_id": "the-web-weve-built-2025",
+      "youtube_id": null,
+      "duration": "1:20:29",
+      "speakers": [
+        "Jason Scott",
+        "Scott Wiener",
+        "Brewster Kahle",
+        "Audrey Witters",
+        "Annie Rauwerda",
+        "Mark Graham",
+        "Lily Jamali",
+        "Joy Chesbrough",
+        "Luca Messarra",
+        "Erika Oba",
+        "Brenton Cheng",
+        "Tracey Jaquith"
+      ],
+      "summary": "Full stage program of the 2025 annual celebration at headquarters marking 1 trillion web pages archived in the Wayback Machine, ending with the 1 trillion unveiling countdown.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco (in person and livestream)",
+      "event": "2025 annual celebration",
+      "note": "Item 'date' metadata is 2025-10-23; the description and event page give the event date as 2025-10-22."
+    },
+    {
+      "title": "Sir Tim Berners-Lee: Internet Archive Hero Award 2025",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/sir-tim-berners-lee-internet-archive-hero-award-2025",
+      "archive_id": "sir-tim-berners-lee-internet-archive-hero-award-2025",
+      "youtube_id": null,
+      "duration": "0:59",
+      "speakers": [
+        "Tim Berners-Lee"
+      ],
+      "summary": "Short video on the 2025 Internet Archive Hero Award to Sir Tim Berners-Lee, played during the 1 trillion pages celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2025 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "1 Trillion Web Pages Archived Countdown",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/1-trillion-web-pages-archived-countdown",
+      "archive_id": "1-trillion-web-pages-archived-countdown",
+      "youtube_id": null,
+      "duration": "0:50",
+      "speakers": [],
+      "summary": "Countdown video used to unveil the 1 trillionth archived web page at the October 22, 2025 celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2025 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "The Web We've Built: Documentary",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/the-web-weve-built-documentary",
+      "archive_id": "the-web-weve-built-documentary",
+      "youtube_id": null,
+      "duration": "2:31",
+      "speakers": [
+        "Chris Freeland (writer)",
+        "Freya Morgan (animation/editing)",
+        "Sterling Dudley (research)"
+      ],
+      "summary": "Short film about the web as a shared creation, shown at the 2025 celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2025 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "Vint Cerf On 1 Trillion Archived Web Pages",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/vint-cerf-on-1-trillion-archived-web-pages",
+      "archive_id": "vint-cerf-on-1-trillion-archived-web-pages",
+      "youtube_id": null,
+      "duration": "0:59",
+      "speakers": [
+        "Vint Cerf"
+      ],
+      "summary": "Video remarks by Vint Cerf on the 1 trillion pages milestone, played during the 2025 celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2025 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "Katherine Maher On 1 Trillion Archived Web Pages",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/katherine-maher-on-1-trillion-archived-web-pages",
+      "archive_id": "katherine-maher-on-1-trillion-archived-web-pages",
+      "youtube_id": null,
+      "duration": "2:19",
+      "speakers": [
+        "Katherine Maher"
+      ],
+      "summary": "Video remarks by NPR CEO Katherine Maher on the 1 trillion pages milestone, played during the 2025 celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2025 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "Jean Armour Polly On 1 Trillion Archived Web Pages",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/jean-armour-polly-on-1-trillion-archived-web-pages",
+      "archive_id": "jean-armour-polly-on-1-trillion-archived-web-pages",
+      "youtube_id": null,
+      "duration": "3:17",
+      "speakers": [
+        "Jean Armour Polly"
+      ],
+      "summary": "Video remarks by Jean Armour Polly on the 1 trillion pages milestone; the item says it played during the 2025 celebration.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "2025 annual celebration (video shown on stage)"
+    },
+    {
+      "title": "Peter Gabriel On 1 Trillion Archived Web Pages",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/peter-gabriel-on-1-trillion-archived-web-pages",
+      "archive_id": "peter-gabriel-on-1-trillion-archived-web-pages",
+      "youtube_id": null,
+      "duration": "0:41",
+      "speakers": [
+        "Peter Gabriel"
+      ],
+      "summary": "Video testimonial by musician Peter Gabriel about 1 trillion archived web pages.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "1 trillion web pages celebrations",
+      "note": "Item is dated 2025-10-22 but does not say it was shown at the event."
+    },
+    {
+      "title": "Erin Malone On Creating Kodak's First Web Site In 1994",
+      "date": "2025-10-22",
+      "url": "https://archive.org/details/erin-malone-on-creating-kodaks-first-web-site-in-1994",
+      "archive_id": "erin-malone-on-creating-kodaks-first-web-site-in-1994",
+      "youtube_id": null,
+      "duration": "1:06",
+      "speakers": [
+        "Erin Malone"
+      ],
+      "summary": "Video in which Erin Malone describes designing Kodak's first website in 1994, part of the 1 trillion pages series.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "1 trillion web pages celebrations",
+      "note": "Item is dated 2025-10-22 but does not say it was shown at the event."
+    },
+    {
+      "title": "Wayback To The Future: Celebrating The Open Web",
+      "date": "2025-10-27",
+      "url": "https://archive.org/details/wayback-to-the-future-celebrating-the-open-web",
+      "archive_id": "wayback-to-the-future-celebrating-the-open-web",
+      "youtube_id": null,
+      "duration": "1:17:07",
+      "speakers": [
+        "Brewster Kahle",
+        "Vint Cerf",
+        "Cindy Cohn",
+        "Jon Stokes",
+        "Luke Hogg (moderator)"
+      ],
+      "summary": "Panel on keeping the web open, co-hosted by the Foundation for American Innovation, the Massive Data Institute and the Internet Archive.",
+      "verified": true,
+      "location": "Riggs Library, Georgetown University, Washington DC (not at Funston)",
+      "event": "1 trillion web pages celebrations"
+    },
+    {
+      "title": "Building and Preserving the Web: A Conversation with Sir Tim Berners-Lee and Brewster Kahle",
+      "date": "2025-10-09",
+      "url": "https://archive.org/details/youtube-mM5WFHtdgQE",
+      "archive_id": "youtube-mM5WFHtdgQE",
+      "youtube_id": "mM5WFHtdgQE",
+      "duration": "46:18",
+      "speakers": [
+        "Tim Berners-Lee",
+        "Brewster Kahle",
+        "Lauren Goode (moderator)"
+      ],
+      "summary": "Conversation about the rise of the web and the importance of preserving it, hosted at The Commonwealth Club of California.",
+      "verified": true,
+      "location": "The Commonwealth Club, 110 The Embarcadero, San Francisco (not at Funston)",
+      "event": "1 trillion web pages celebrations",
+      "note": "archive.org item is a mirror of YouTube video mM5WFHtdgQE; an audio version is future-knowledge-episode-13."
+    }
+  ],
+  "books_in_browsers_historical": [
+    {
+      "title": "Books In Browsers 2010 Presentation (Brewster Kahle keynote)",
+      "date": "2010-10-21",
+      "url": "https://archive.org/details/booksinbrowserspresentation",
+      "archive_id": "booksinbrowserspresentation",
+      "youtube_id": null,
+      "duration": "43:47",
+      "speakers": [
+        "Brewster Kahle"
+      ],
+      "summary": "Brewster Kahle's presentation at the Books in Browsers 2010 evening showcase at Internet Archive headquarters.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "Books in Browsers 2010"
+    },
+    {
+      "title": "Books in Browsers 2011 Videos",
+      "date": "2011-10-27",
+      "url": "https://archive.org/details/BooksInBrowsers2011Videos",
+      "archive_id": "BooksInBrowsers2011Videos",
+      "youtube_id": null,
+      "duration": null,
+      "speakers": [
+        "Peter Brantley",
+        "Kat Meyer",
+        "Bill McCoy",
+        "Blaine Cook",
+        "Eric Hellman",
+        "Joseph Pearson",
+        "Michael Jensen",
+        "Bob Stein",
+        "Corey Pressman",
+        "Brewster Kahle",
+        "Liza Daly",
+        "Craig Mod",
+        "James Bridle",
+        "Hugh McGuire",
+        "Richard Nash"
+      ],
+      "summary": "Item with 65 video files of talks from the Books in Browsers 2011 conference.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "Books in Browsers 2011",
+      "note": "Item has no date field; a companion item (BooksInBrowsers2011) gives the conference dates as October 27-28, 2011 (written 'October 27-38'). Multi-file item, no single duration."
+    },
+    {
+      "title": "Books In Browsers 2012 Videos",
+      "date": "2012-10-24",
+      "url": "https://archive.org/details/BooksInBrowsers2012Videos",
+      "archive_id": "BooksInBrowsers2012Videos",
+      "youtube_id": null,
+      "duration": null,
+      "speakers": [
+        "Various (O'Reilly Media Video Department)"
+      ],
+      "summary": "Videos of presentations from Books in Browsers 2012, held at the Internet Archive October 24-26, 2012.",
+      "verified": true,
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "event": "Books in Browsers 2012",
+      "note": "Multi-file item, no single duration."
+    }
+  ],
+  "events_without_recordings": [
+    {
+      "title": "Money in San Francisco Politics: Who's Spending Big on the Election? (League of Women Voters and SF Public Press)",
+      "date": "2026-10-08",
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "url": "https://blog.archive.org/event/money-in-san-francisco-politics-whos-spending-big-on-the-election-hosted-by-the-league-of-women-voters-and-san-francisco-public-press/",
+      "speakers": [
+        "Joe Rivano Barros",
+        "Lila LaHood",
+        "Darius Kemp",
+        "Patrick Ford"
+      ],
+      "note": "No recording found on archive.org or the web."
+    },
+    {
+      "title": "Uniqlo Street Festival (Internet Archive Wayback Machine demo booth)",
+      "date": "2026-10-09",
+      "location": "Uniqlo, Market Street, San Francisco (not at Funston)",
+      "url": "https://blog.archive.org/2026/10/08/internet-archive-to-demo-wayback-machine-at-fridays-uniqlo-street-festival/",
+      "speakers": [
+        "Merrilee Proffitt"
+      ],
+      "note": "Booth, not a recorded talk."
+    },
+    {
+      "title": "Book talk: D: Heavy Water with Neal Stephenson",
+      "date": "2026-10-15",
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "url": "https://blog.archive.org/event/book-talk-ld-heavy-water-with-neal-stephenson/",
+      "speakers": [
+        "Neal Stephenson"
+      ],
+      "note": "Ticketed event; no recording found on archive.org or the web."
+    },
+    {
+      "title": "Doors Open 2026: Go Behind the Scenes at the Physical Archive",
+      "date": "2026-10-20",
+      "location": "Physical Archive, 2512 Florida Avenue, Richmond CA (not at Funston)",
+      "url": "https://blog.archive.org/2026/10/27/behind-the-scenes-physical-archive/",
+      "speakers": [
+        "Brewster Kahle",
+        "Liz Rosenberg"
+      ],
+      "note": "Photos: archive.org/details/2026-10-20-internet-archive-richmond-facility-images. Raw untitled 'Airstream interview' camera files from 2026-10-20 and 2026-10-21 are in collection 2026airstreaminterviews, not edited event recordings."
+    },
+    {
+      "title": "2026 celebration street fair and Tapestries launch (before the stage program)",
+      "date": "2026-10-21",
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "url": "https://blog.archive.org/2026/11/12/annual-celebration-2026-internet-archive-staff-and-friends-showcase-latest-developments/",
+      "speakers": [],
+      "note": "Street-fair demos before the stage program; covered only by photos (2026-10-21-internet-archive-democracys-library-images). The stage program is recorded (democracys-library-tools-for-participation)."
+    },
+    {
+      "title": "Doors Open 2025: Go Behind the Scenes at the Physical Archive",
+      "date": "2025-10-21",
+      "location": "Physical Archive, 2512 Florida Avenue, Richmond CA (not at Funston)",
+      "url": "https://blog.archive.org/event/doors-open-2025-go-behind-the-scenes-at-the-physical-archive/",
+      "speakers": [],
+      "note": "No recording found."
+    },
+    {
+      "title": "Robot Monster (1953) in 3-D: screening with the Golden Gate Stereoscopic Society",
+      "date": "2025-10-30",
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "url": "https://blog.archive.org/event/robotmoster/",
+      "speakers": [],
+      "note": "Film screening; no recording found."
+    },
+    {
+      "title": "Internet Archive x Gray Area: Trillionth Webpage Net Art Commissions",
+      "date": "2025-11-01",
+      "location": "Internet Archive, 300 Funston Avenue, San Francisco",
+      "url": "https://blog.archive.org/event/internet-archive-x-gray-area-trillionth-webpage-net-art-commissions/",
+      "speakers": [],
+      "note": "November, not October; listed because it is part of the 1 trillion celebrations. No recording found."
+    }
+  ],
+  "doubts": [
+    "No Books in Browsers event was found for October 2026 or October 2025 (blog.archive.org Sept-Nov posts and event calendars, archive.org search, web search). The last edition held at 300 Funston found is 2013 (bib2013, slides only, dated 2013-10-24); historical video items are listed under books_in_browsers_historical.",
+    "No YouTube channel listing could be fetched (youtube.com/@internetarchive returned 404 to automated fetches); archive.org copies were used throughout.",
+    "Recordings marked 'not at Funston' are Internet Archive October events held elsewhere or online; filter on 'location' if only Funston events are wanted."
+  ]
+}

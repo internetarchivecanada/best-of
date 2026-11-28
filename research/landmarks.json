@@ -1,0 +1,442 @@
+[
+  {
+    "title": "Project Aims to Archive the Entire Internet",
+    "outlet": "The New York Times (CyberTimes)",
+    "author": "Laurie J. Flynn",
+    "date": "1996-06-14",
+    "url": "https://archive.nytimes.com/www.nytimes.com/library/cyber/week/0614archives.html",
+    "wayback_url": "https://web.archive.org/web/19990203043146/http://www.nytimes.com:80/library/cyber/week/0614archives.html",
+    "summary": "Reports that Brewster Kahle had just launched the Internet Archive to collect and preserve the public Internet for future historians.",
+    "verified": "verified"
+  },
+  {
+    "title": "The Art of Losing: Why forgetting everything that ever appeared on the Web wouldn't be a disaster",
+    "outlet": "Slate",
+    "author": "David Berreby",
+    "date": "1996-07-15",
+    "url": "http://www.slate.com/Concept/96-07-15/Concept.asp",
+    "wayback_url": "https://web.archive.org/web/20000312120056/http://slate.com:80/Concept/96-07-15/Concept.asp",
+    "summary": "An early skeptical essay, framed around Borges, questioning whether Kahle's plan to save everything on the Web is desirable.",
+    "verified": "verified via Wayback only"
+  },
+  {
+    "title": "History on the monitor: Looking for clues on the Internet",
+    "outlet": "San Jose Mercury News",
+    "author": "Dan Gillmor",
+    "date": "1996-09-01",
+    "url": "http://www.sjmercury.com/business/gillmor/dg090196.htm",
+    "wayback_url": "https://web.archive.org/web/19970410193346/http://www2.sjmercury.com:80/business/gillmor/dg090196.htm",
+    "summary": "Column using a vanished 1996 campaign website to explain why the new Internet Archive's crawlers matter to future historians.",
+    "verified": "verified via Wayback only"
+  },
+  {
+    "title": "In California, Creating a Web of the Past (syndicated as 'California Entrepreneur Creates An Internet Web Of The Past')",
+    "outlet": "The Washington Post (reprinted in The Spokesman-Review)",
+    "author": "Rajiv Chandrasekaran",
+    "date": "1996-09-22",
+    "url": "https://www.spokesman.com/stories/1996/sep/29/california-entrepreneur-creates-an-internet-web/",
+    "wayback_url": null,
+    "summary": "Profiles Kahle's plan to keep a permanent record of everything publicly accessible on the Internet, from Web pages to newsgroups.",
+    "verified": "partly verified: text read in the 1996-09-29 Spokesman reprint credited to The Washington Post; Post date/title/byline from the Internet Archive's old press list; no washingtonpost.com URL found"
+  },
+  {
+    "title": "Internet in a Box",
+    "outlet": "Wired (magazine, issue 4.10)",
+    "author": "Spencer Reiss",
+    "date": "1996-10-01",
+    "url": "https://www.wired.com/wired/archive/4.10/scans.html",
+    "wayback_url": "https://web.archive.org/web/20111217061101/http://www.wired.com:80/wired/archive/4.10/scans.html",
+    "summary": "Short magazine piece showing Kahle's 2-terabyte tape robot in the Presidio and his early partnership with the Smithsonian.",
+    "verified": "verified via Wayback only (original URL now 404; date is the October 1996 issue)"
+  },
+  {
+    "title": "Brewster's millions",
+    "outlet": "The Irish Times",
+    "author": "Michael Cunningham",
+    "date": "1997-01-27",
+    "url": "https://www.irishtimes.com/news/brewster-s-millions-1.26056",
+    "wayback_url": "https://web.archive.org/web/19990117071903/http://www.irish-times.com:80/irish-times/paper/1997/0127/cmp1.html",
+    "summary": "Explains who archives the World Wide Web and how Kahle spent about $400,000 setting up the Internet Archive.",
+    "verified": "verified"
+  },
+  {
+    "title": "Preserving the Internet",
+    "outlet": "Scientific American",
+    "author": "Brewster Kahle",
+    "date": "1997-03-01",
+    "url": "https://www.scientificamerican.com/article/preserving-the-internet/",
+    "wayback_url": "https://web.archive.org/web/20260415091848/https://www.scientificamerican.com/article/preserving-the-internet/",
+    "summary": "Kahle's founding essay (March 1997 issue) arguing that an archive of the Internet will be a vital record for historians, businesses and governments.",
+    "verified": "verified (date is the March 1997 issue)"
+  },
+  {
+    "title": "When Big Brother Is a Librarian",
+    "outlet": "The New York Times",
+    "author": "John Markoff",
+    "date": "1997-03-09",
+    "url": "https://www.nytimes.com/1997/03/09/weekinreview/when-big-brother-is-a-librarian.html",
+    "wayback_url": "https://web.archive.org/web/20171227184000/http://www.nytimes.com/1997/03/09/weekinreview/when-big-brother-is-a-librarian.html",
+    "summary": "Week in Review piece on the technical, legal, ethical and privacy questions raised by efforts to archive the whole Web.",
+    "verified": "verified via Wayback (nytimes.com blocks automated checks)"
+  },
+  {
+    "title": "Archiving the Internet for posterity",
+    "outlet": "MSNBC",
+    "author": "Alan Boyle",
+    "date": "1997-03-16",
+    "url": "http://www.msnbc.com/news/60659.asp",
+    "wayback_url": "https://web.archive.org/web/19970812102335/http://www.msnbc.com:80/NEWS/60659.asp",
+    "summary": "Describes the Internet Archive's first 2 trillion bytes on tape and the open questions about how the collection would be used.",
+    "verified": "partly verified: text read in a 1997 Wayback capture; date from the Internet Archive's old press list"
+  },
+  {
+    "title": "Archiving the Internet / Brewster Kahle makes digital snapshots of Web",
+    "outlet": "San Francisco Chronicle",
+    "author": "Carolyn Said",
+    "date": "1998-05-07",
+    "url": "https://www.sfgate.com/business/article/Archiving-the-Internet-Brewster-Kahle-makes-3006888.php",
+    "wayback_url": "https://web.archive.org/web/20261012101945/https://www.sfgate.com/business/article/Archiving-the-Internet-Brewster-Kahle-makes-3006888.php",
+    "summary": "Hometown profile of Kahle taking regular digital snapshots of the Web at the Internet Archive and Alexa.",
+    "verified": "verified"
+  },
+  {
+    "title": "In Search of Webs Past",
+    "outlet": "MIT Technology Review",
+    "author": "Nick Montfort",
+    "date": "2000-07-01",
+    "url": "https://www.technologyreview.com/2000/07/01/102143/in-search-of-webs-past/",
+    "wayback_url": "https://web.archive.org/web/20240524033959/https://www.technologyreview.com/2000/07/01/102143/in-search-of-webs-past/",
+    "summary": "Pre-Wayback Machine look at how the early Web was being lost and the Internet Archive's efforts to save it.",
+    "verified": "verified"
+  },
+  {
+    "title": "Net Archive Turns Back 10 Billion Pages of Time",
+    "outlet": "Los Angeles Times",
+    "author": "Joseph Menn",
+    "date": "2001-10-25",
+    "url": "https://www.latimes.com/archives/la-xpm-2001-oct-25-mn-61513-story.html",
+    "wayback_url": "https://web.archive.org/web/20261114155525/https://www.latimes.com/archives/la-xpm-2001-oct-25-mn-61513-story.html",
+    "summary": "Day-after report on the public launch of the Wayback Machine with 10 billion archived pages.",
+    "verified": "verified"
+  },
+  {
+    "title": "Wayback Goes Way Back on Web",
+    "outlet": "Wired",
+    "author": "Kendra Mayfield",
+    "date": "2001-10-29",
+    "url": "https://www.wired.com/2001/10/wayback-goes-way-back-on-web/",
+    "wayback_url": "https://web.archive.org/web/20261114163616/https://www.wired.com/2001/10/wayback-goes-way-back-on-web/",
+    "summary": "Wired News report on the newly opened Wayback Machine and what it lets users see of the Web since 1996.",
+    "verified": "verified (page metadata says 2001-10-29; Wikipedia cites 2001-10-28)"
+  },
+  {
+    "title": "New Economy; A library of Web pages that warms the cockles of the wired heart and beats the Library of Congress for sheer volume",
+    "outlet": "The New York Times",
+    "author": "John Schwartz",
+    "date": "2001-10-29",
+    "url": "https://www.nytimes.com/2001/10/29/business/new-economy-library-web-pages-that-warms-cockles-wired-heart-beats-library.html",
+    "wayback_url": "https://web.archive.org/web/20250916155704/https://www.nytimes.com/2001/10/29/business/new-economy-library-web-pages-that-warms-cockles-wired-heart-beats-library.html",
+    "summary": "The Times' column on the Wayback Machine launch, comparing the archive's size to the Library of Congress.",
+    "verified": "verified via Wayback (nytimes.com blocks automated checks)"
+  },
+  {
+    "title": "Dumpster diving on the Web",
+    "outlet": "Salon",
+    "author": "Katharine Mieszkowski",
+    "date": "2001-11-02",
+    "url": "https://www.salon.com/2001/11/02/wayback/",
+    "wayback_url": "https://web.archive.org/web/20261107204300/https://www.salon.com/2001/11/02/wayback/",
+    "summary": "Feature on browsing the newly public Wayback Machine and the Web history it surfaces.",
+    "verified": "verified (URL date 2001-11-02; metadata 2001-11-03 UTC)"
+  },
+  {
+    "title": "Wayback Machine",
+    "outlet": "The Christian Science Monitor",
+    "author": "Jim Regan",
+    "date": "2001-11-13",
+    "url": "https://www.csmonitor.com/2001/1113/p25s1-stin.html",
+    "wayback_url": "https://web.archive.org/web/20150920025319/http://www.csmonitor.com/2001/1113/p25s1-stin.html",
+    "summary": "Explainer on the newly launched Wayback Machine and its 10 billion pages (100 terabytes).",
+    "verified": "verified"
+  },
+  {
+    "title": "A Library as Big as the World",
+    "outlet": "BusinessWeek Online",
+    "author": "Heather Green",
+    "date": "2002-02-28",
+    "url": "http://www.businessweek.com/technology/content/feb2002/tc20020228_1080.htm",
+    "wayback_url": "https://web.archive.org/web/20120601095248/http://www.businessweek.com:80/technology/content/feb2002/tc20020228_1080.htm",
+    "summary": "Profile of Kahle building a digital Library of Alexandria and the copyright limits in his way.",
+    "verified": "verified via Wayback only (original redirects to bloomberg.com)"
+  },
+  {
+    "title": "Responsible Party - Brewster Kahle; A Library Of the Web, On the Web",
+    "outlet": "The New York Times",
+    "author": "Judy Tong",
+    "date": "2002-09-08",
+    "url": "https://www.nytimes.com/2002/09/08/business/responsible-party-brewster-kahle-a-library-of-the-web-on-the-web.html",
+    "wayback_url": "https://web.archive.org/web/20250818095452/https://www.nytimes.com/2002/09/08/business/responsible-party-brewster-kahle-a-library-of-the-web-on-the-web.html",
+    "summary": "Short Sunday Business profile of Kahle and the Internet Archive as a library of the Web.",
+    "verified": "verified via Wayback (nytimes.com blocks automated checks)"
+  },
+  {
+    "title": "Who Owns History? Brewster Kahle's Internet Archive",
+    "outlet": "Cabinet (Issue 10, Property)",
+    "author": "David Womack",
+    "date": "2003-03-01",
+    "url": "https://cabinetmagazine.org/issues/10/womack.php",
+    "wayback_url": "https://web.archive.org/web/20260610155731/https://www.cabinetmagazine.org/issues/10/womack.php",
+    "summary": "Essay on Kahle's attempt to archive the entire Internet over and over, and the ownership questions it raises.",
+    "verified": "verified (issue dated Spring 2003; day is a placeholder)"
+  },
+  {
+    "title": "The Archivist: Brewster Kahle made a copy of the Internet. Now he wants your files.",
+    "outlet": "Slate",
+    "author": "Paul Boutin",
+    "date": "2005-04-07",
+    "url": "https://slate.com/technology/2005/04/the-internet-archive-wants-your-files.html",
+    "wayback_url": "https://web.archive.org/web/20110805122015/http://www.slate.com/id/2116329/",
+    "summary": "Profile of Kahle and the Archive's move from saving the Web to hosting the public's own uploads.",
+    "verified": "verified"
+  },
+  {
+    "title": "Brewster Kahle",
+    "outlet": "New Statesman",
+    "author": "Becky Hogge",
+    "date": "2005-10-17",
+    "url": "https://www.newstatesman.com/long-reads/2005/10/brewster-kahle",
+    "wayback_url": "https://web.archive.org/web/20260603102555/https://www.newstatesman.com/long-reads/2005/10/brewster-kahle",
+    "summary": "Profile of Kahle and the Internet Archive's aim to put every book ever written online.",
+    "verified": "verified via Wayback (site blocks automated checks)"
+  },
+  {
+    "title": "A free digital library (TED talk, video)",
+    "outlet": "TED",
+    "author": "Brewster Kahle",
+    "date": "2007-12-12",
+    "url": "https://www.ted.com/talks/brewster_kahle_a_free_digital_library",
+    "wayback_url": "https://web.archive.org/web/20260927083816/https://www.ted.com/talks/brewster_kahle_a_free_digital_library",
+    "summary": "Video: Kahle explains the plan to put every book, film, recording and the history of the Web online for free.",
+    "verified": "verified (recorded 2007-12-12 per TED metadata; posted 2008-09-10)"
+  },
+  {
+    "title": "The internet's librarian",
+    "outlet": "The Economist (Technology Quarterly)",
+    "author": "unsigned (The Economist)",
+    "date": "2009-03-05",
+    "url": "https://www.economist.com/technology-quarterly/2009/03/05/the-internets-librarian",
+    "wayback_url": "https://web.archive.org/web/20181106194819/https://www.economist.com/technology-quarterly/2009/03/05/the-internets-librarian",
+    "summary": "Technology Quarterly profile of Kahle, the Wayback Machine and his campaign for open digital libraries.",
+    "verified": "verified via Wayback (economist.com blocks automated checks)"
+  },
+  {
+    "title": "How Google Threatens Books (op-ed)",
+    "outlet": "The Washington Post",
+    "author": "Brewster Kahle",
+    "date": "2009-05-19",
+    "url": "https://www.washingtonpost.com/wp-dyn/content/article/2009/05/18/AR2009051802637.html",
+    "wayback_url": "https://web.archive.org/web/20231031174252/https://www.washingtonpost.com/wp-dyn/content/article/2009/05/18/AR2009051802637.html",
+    "summary": "Kahle's op-ed arguing that the Google Book Search settlement would give one company control of digitized books.",
+    "verified": "verified via Wayback (Wikipedia cites it as 'A Book Grab by Google')"
+  },
+  {
+    "title": "The Big Deal: Brewster Kahle",
+    "outlet": "Forbes",
+    "author": "Quentin Hardy",
+    "date": "2009-11-27",
+    "url": "https://www.forbes.com/2009/11/25/alexa-amazon-entrepreneur-intelligent-technology-kahle-big.html",
+    "wayback_url": "https://web.archive.org/web/20260908093310/https://www.forbes.com/2009/11/25/alexa-amazon-entrepreneur-intelligent-technology-kahle-big.html",
+    "summary": "Profile of Kahle's path from Thinking Machines, WAIS and Alexa to running the nonprofit Internet Archive.",
+    "verified": "verified"
+  },
+  {
+    "title": "A Memory of Webs Past",
+    "outlet": "IEEE Spectrum",
+    "author": "Ariel Bleicher",
+    "date": "2011-02-28",
+    "url": "https://spectrum.ieee.org/a-memory-of-webs-past",
+    "wayback_url": "https://web.archive.org/web/20250705083545/https://spectrum.ieee.org/a-memory-of-webs-past",
+    "summary": "Explains how the Internet Archive crawls, stores and replays the Web, and what it misses.",
+    "verified": "verified"
+  },
+  {
+    "title": "Brewster Kahle's Internet Archive",
+    "outlet": "San Francisco Chronicle",
+    "author": "Benny Evangelista",
+    "date": "2012-10-14",
+    "url": "https://www.sfgate.com/default/article/Brewster-Kahle-s-Internet-Archive-3946898.php",
+    "wayback_url": "https://web.archive.org/web/20251122114716/https://www.sfgate.com/default/article/Brewster-Kahle-s-Internet-Archive-3946898.php",
+    "summary": "Front-page profile of the Internet Archive in its former church on Funston Avenue.",
+    "verified": "verified"
+  },
+  {
+    "title": "Brewster's trillions: Internet Archive strives to keep web history alive",
+    "outlet": "The Guardian",
+    "author": "not confirmed",
+    "date": "2013-04-26",
+    "url": "https://www.theguardian.com/technology/2013/apr/26/brewster-kahle-internet-archive",
+    "wayback_url": null,
+    "summary": "Profile of the Internet Archive as a digital Library of Alexandria, with a tour of its San Francisco building.",
+    "verified": "partly verified: headline and date from a 2013 change-tracking copy (newssniffer.co.uk) and InfoDocket; theguardian.com blocks automated checks and the Wayback Machine returns no capture for this URL"
+  },
+  {
+    "title": "Brewster Kahle, the Librarian of 404 Billion Websites",
+    "outlet": "Vice (Motherboard)",
+    "author": "Nadja Sayej",
+    "date": "2014-05-13",
+    "url": "https://www.vice.com/en/article/brewster-kahle-the-librarian-of-404-billion-websites/",
+    "wayback_url": "https://web.archive.org/web/20260415020200/https://www.vice.com/en/article/brewster-kahle-the-librarian-of-404-billion-websites/",
+    "summary": "Interview-profile of Kahle on the scale and purpose of the Wayback Machine.",
+    "verified": "verified"
+  },
+  {
+    "title": "Meet the People Behind the Wayback Machine, One of Our Favorite Things About the Internet (video)",
+    "outlet": "Mother Jones",
+    "author": "Brett Brownell and Benjy Hansen-Bundy",
+    "date": "2014-05-22",
+    "url": "https://www.motherjones.com/media/2014/05/internet-archive-wayback-machine-brewster-kahle/",
+    "wayback_url": "https://web.archive.org/web/20260711200829/https://www.motherjones.com/media/2014/05/internet-archive-wayback-machine-brewster-kahle/",
+    "summary": "Short documentary video visiting the Internet Archive and the staff who run the Wayback Machine.",
+    "verified": "verified"
+  },
+  {
+    "title": "The Cobweb: Can the Internet be archived?",
+    "outlet": "The New Yorker",
+    "author": "Jill Lepore",
+    "date": "2015-01-26",
+    "url": "https://www.newyorker.com/magazine/2015/01/26/cobweb",
+    "wayback_url": "https://web.archive.org/web/20261116035248/https://www.newyorker.com/magazine/2015/01/26/cobweb",
+    "summary": "Landmark essay on link rot, web impermanence and the Wayback Machine as the main defense against it.",
+    "verified": "verified (Jan. 26, 2015 issue; posted online 2015-01-19)"
+  },
+  {
+    "title": "Raiders of the Lost Web",
+    "outlet": "The Atlantic",
+    "author": "Adrienne LaFrance",
+    "date": "2015-10-14",
+    "url": "https://www.theatlantic.com/technology/archive/2015/10/raiders-of-the-lost-web/409210/",
+    "wayback_url": "https://web.archive.org/web/20151015230331/http://www.theatlantic.com/technology/archive/2015/10/raiders-of-the-lost-web/409210/",
+    "summary": "Tells how a Pulitzer-finalist newspaper series vanished from the Web and what that shows about digital preservation and the Wayback Machine.",
+    "verified": "verified (first published under the headline 'The Internet's Dark Ages')"
+  },
+  {
+    "title": "The Internet Archive Turns 20: A Behind The Scenes Look At Archiving The Web",
+    "outlet": "Forbes",
+    "author": "Kalev Leetaru",
+    "date": "2016-01-18",
+    "url": "https://www.forbes.com/sites/kalevleetaru/2016/01/18/the-internet-archive-turns-20-a-behind-the-scenes-look-at-archiving-the-web/",
+    "wayback_url": "https://web.archive.org/web/20261115030722/https://www.forbes.com/sites/kalevleetaru/2016/01/18/the-internet-archive-turns-20-a-behind-the-scenes-look-at-archiving-the-web/",
+    "summary": "Detailed look at how the Wayback Machine selects, crawls and stores the Web, based on interviews with Archive staff.",
+    "verified": "verified via Wayback (forbes.com blocks automated checks)"
+  },
+  {
+    "title": "Internet history is fragile. This archive is making sure it doesn't disappear (video)",
+    "outlet": "PBS NewsHour",
+    "author": "PBS NewsHour",
+    "date": "2017-01-02",
+    "url": "https://www.pbs.org/newshour/show/internet-history-fragile-archive-making-sure-doesnt-disappear",
+    "wayback_url": "https://web.archive.org/web/20261012000344/https://www.pbs.org/newshour/show/internet-history-fragile-archive-making-sure-doesnt-disappear",
+    "summary": "Broadcast segment on the Internet Archive and the Wayback Machine's role in saving disappearing Web pages.",
+    "verified": "verified"
+  },
+  {
+    "title": "Tomorrow's Library",
+    "outlet": "Craftsmanship Magazine",
+    "author": "Tim Redmond",
+    "date": "2017-04-14",
+    "url": "https://craftsmanship.net/tomorrows-library/",
+    "wayback_url": "https://web.archive.org/web/20250814232323/https://craftsmanship.net/tomorrows-library/",
+    "summary": "Long-form profile of Kahle and the people and machinery behind the Internet Archive.",
+    "verified": "verified"
+  },
+  {
+    "title": "Things Break and Decay on the Internet—That's a Good Thing",
+    "outlet": "Wired",
+    "author": "Virginia Heffernan",
+    "date": "2018-09-18",
+    "url": "https://www.wired.com/story/wired25-virginia-heffernan-internet-archive-wayback-machine/",
+    "wayback_url": "https://web.archive.org/web/20260810194651/https://www.wired.com/story/wired25-virginia-heffernan-internet-archive-wayback-machine/",
+    "summary": "WIRED25 essay on the Wayback Machine and what it means to have a record of the Web's past.",
+    "verified": "verified"
+  },
+  {
+    "title": "Inside Wayback Machine, the internet's time capsule",
+    "outlet": "The Hustle",
+    "author": "Zachary Crockett",
+    "date": "2018-09-28",
+    "url": "https://thehustle.co/inside-wayback-machine-internet-archive",
+    "wayback_url": "https://web.archive.org/web/20261118025256/https://thehustle.co/inside-wayback-machine-internet-archive",
+    "summary": "Explainer on how the Wayback Machine works, what it costs and who uses it.",
+    "verified": "verified (date from Wikipedia citation; page metadata now shows a 2024 republish date)"
+  },
+  {
+    "title": "I Set Out to Build the Next Library of Alexandria. Now I Wonder: Will There Be Libraries in 25 Years? (op-ed)",
+    "outlet": "Time",
+    "author": "Brewster Kahle",
+    "date": "2021-10-22",
+    "url": "https://time.com/6108581/internet-archive-future-books/",
+    "wayback_url": "https://web.archive.org/web/20260826024418/https://time.com/6108581/internet-archive-future-books/",
+    "summary": "Kahle's 25th-anniversary essay on the Internet Archive's founding vision and the threat publishers' licensing poses to libraries.",
+    "verified": "verified via Wayback (time.com blocks automated checks)"
+  },
+  {
+    "title": "After 25 years, Brewster Kahle and the Internet Archive are still working to democratize knowledge",
+    "outlet": "Nieman Lab",
+    "author": "Joshua Benton",
+    "date": "2022-03-24",
+    "url": "https://www.niemanlab.org/2022/03/after-25-years-brewster-kahle-and-the-internet-archive-are-still-working-to-democratize-knowledge/",
+    "wayback_url": "https://web.archive.org/web/20260919184427/https://www.niemanlab.org/2022/03/after-25-years-brewster-kahle-and-the-internet-archive-are-still-working-to-democratize-knowledge/",
+    "summary": "Interview-based piece on the Internet Archive's 25 years and the Wayback Machine's value to journalism.",
+    "verified": "verified via Wayback (site blocks automated checks)"
+  },
+  {
+    "title": "Brewster Kahle: The Internet Archive is a digital library of everything (TED Radio Hour, audio)",
+    "outlet": "NPR",
+    "author": "Manoush Zomorodi",
+    "date": "2023-01-27",
+    "url": "https://www.npr.org/2023/01/27/1151702292/how-do-you-create-an-internet-archive-of-all-human-knowledge",
+    "wayback_url": "https://web.archive.org/web/20260828230822/https://www.npr.org/2023/01/27/1151702292/how-do-you-create-an-internet-archive-of-all-human-knowledge",
+    "summary": "Radio interview in which Kahle explains why he started the Internet Archive and the Wayback Machine.",
+    "verified": "verified"
+  },
+  {
+    "title": "Inside the old church where one trillion webpages are being saved (video)",
+    "outlet": "CNN",
+    "author": "Hadas Gold",
+    "date": "2025-11-16",
+    "url": "https://www.cnn.com/2025/11/16/business/video/internet-archive-wayback-machine-church-digvid",
+    "wayback_url": "https://web.archive.org/web/20260421063514/https://www.cnn.com/2025/11/16/business/video/internet-archive-wayback-machine-church-digvid",
+    "summary": "Video tour of the Internet Archive's headquarters after the Wayback Machine passed one trillion saved web pages.",
+    "verified": "verified (correspondent Hadas Gold per syndicated text; CNN page metadata lists producer Zachary Wasser)"
+  },
+  {
+    "title": "Brewster Kahle Is a Creative Force",
+    "outlet": "The Tyee",
+    "author": "The Tyee (Creative Forces series)",
+    "date": "2026-04-10",
+    "url": "https://thetyee.ca/Culture/2026/04/10/Brewster-Kahle-Creative-Force/",
+    "wayback_url": "https://web.archive.org/web/20261102064505/https://thetyee.ca/Culture/2026/04/10/Brewster-Kahle-Creative-Force/",
+    "summary": "Interview-profile of Kahle ahead of the Internet Archive's 30th birthday, touching on AI and Internet Archive Canada.",
+    "verified": "verified (byline not extracted)"
+  },
+  {
+    "title": "The Internet's Most Powerful Archiving Tool Is in Peril",
+    "outlet": "Wired",
+    "author": "Kate Knibbs",
+    "date": "2026-04-13",
+    "url": "https://www.wired.com/story/the-internets-most-powerful-archiving-tool-is-in-mortal-peril/",
+    "wayback_url": "https://web.archive.org/web/20261115070548/https://www.wired.com/story/the-internets-most-powerful-archiving-tool-is-in-mortal-peril/",
+    "summary": "Reports on news publishers limiting the Wayback Machine's access to their sites over AI scraping concerns, and what that means for the record.",
+    "verified": "verified"
+  },
+  {
+    "title": "The Internet Archive at 30: Can the web's memory bank withstand the AI era?",
+    "outlet": "Fast Company",
+    "author": "Jared Newman",
+    "date": "2026-05-14",
+    "url": "https://www.fastcompany.com/91539598/internet-archive-at-30-ai-scraping",
+    "wayback_url": "https://web.archive.org/web/20260516140014/https://www.fastcompany.com/91539598/internet-archive-at-30-ai-scraping",
+    "summary": "30th-anniversary feature on the Internet Archive's challenges: AI scraping fears, publishers blocking it, and storage costs.",
+    "verified": "verified via Wayback (fastcompany.com blocks automated checks)"
+  }
+]

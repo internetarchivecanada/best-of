@@ -1,0 +1,314 @@
+312
+Counter({'2024': 69, '2020': 47, '2025': 37, '2023': 37, '2018': 29, '2026': 25, '2019': 20, '2017': 18, '2022': 16, '2021': 7, '2014': 4, '2016': 1, '2013': 1, '2012': 1})
+12719 2012-09-18 | Columbia Journalism Review | Internet Archive launches TV news database | -
+12712 2013-04-21 | Nieman Lab | Internet Archive plans to grow its TV news catalog | -
+12698 2014-04-22 | Mother Jones | Meet the People Behind the Wayback Machine, One of Our Favorite Things About the Internet | S
+12693 2014-07-01 | Nieman Lab | In Philadelphia, the Internet Archive is assembling a new way to monitor campaigns on TV | -
+12692 2014-07-03 | Technical.ly / Philly | Why the Internet Archive is recording every minute of Philly TV news | S
+12674 2014-10-31 | The New York Times | The Internet Archive, Trying to Encompass All Creation | S
+12431 2016-11-29 | Fortune | The Internet Archive Is Building a Replica Database in Canada Because of Donald Trump | S
+12426 2017-01-05 | The Hill | Internet Archive launches library of Trump videos | -
+12416 2017-01-06 | Newsweek | Internet archive launches dedicated Trump library | S
+12417 2017-01-06 | Forbes | The Internet Archive's New Donald Trump And White House Archives: Transparency And History As Data | S
+12418 2017-01-06 | Business Insider | The Internet Archive launched a 'Trump Archive' of old TV footage to hold the president-elect to account | S
+12419 2017-01-06 | Nieman Lab | The Internet Archive is building up a Trump presidential library — of everything he’s ever said, on video | -
+12420 2017-01-06 | Forbes | The Internet Archive's New Donald Trump And White House Archives: Transparency And History As Data | S
+12373 2017-02-02 | The National Review | Patent Owner’s Challenge to Wayback Machine Evidence Fails | S
+12372 2017-02-03 | ScienceNode | The Internet Archive is your portal to history | -
+12319 2017-04-16 | The Verge | Go back in time with the Internet Archive’s collection of Macintosh programs from the 1980s | S
+12268 2017-07-25 | MotherBoard | Why Is the Internet Archive Painstakingly Preserving One Man's Junk Mail? | -
+12263 2017-08-04 | Gaylord Harold Times | OPINION: Tech Talk — Internet Archive holds a piece of my Learning Company nostalgia | S
+12249 2017-08-09 | KQED | Two Artists, One Oyster-Filled Future, and the Vast Internet Archive | S
+12250 2017-08-09 | engadget | Internet Archive: 25.000 digitalisierte Schellack-Platten | -
+12253 2017-08-09 | BBC news | Bollywood blocks the Internet Archive' | S
+12242 2017-08-11 | The San Francisco Chronicle | Internet Archive is a treasure trove of material for artists | S
+12238 2017-08-12 | The Verge | Over 50,000 digitized pieces of vinyl can now be listened to on Internet Archive | -
+12225 2017-08-19 | San Francisco Public News | Mining the Internet Archive’s TV News | -
+12057 2017-12-27 | engadget | Internet Archive gets $1 million donation from bitcoin fund | -
+12036 2018-01-14 | Sierra Sun Times | Director for the Internet Archive Website Presents ‘Defeating The Digital Information Gap’ at Fresno State on  | S
+11860 2018-03-11 | The Outline | NASA Internet Archive Portal | S
+11830 2018-03-18 | Mashable | Remember the old Tiger Electronics handheld games? Play them now on the Internet Archive | S
+11815 2018-03-19 | The Verge | The Internet Archive put your favorite LCD handheld games online | S
+11819 2018-03-19 | MotherBoard | Relive the Golden Age of Tiger Electronics Handhelds Thanks to the Internet Archive | -
+11821 2018-03-19 | Fast Company | Play the worst version of Mortal Kombat with the Internet Archive’s LCD handhelds | -
+11825 2018-03-19 | Engadget | Internet Archive is saving all your favorite handheld LCD games | S
+11827 2018-03-19 | TechCrunch | Internet Archive adds trove of cheap LCD handhelds to its emulation collection | S
+11741 2018-04-12 | Smithsonian.com | The Hottest Place to Play Retro Handheld Computer Games? Try the Internet Archive | S
+11691 2018-04-24 | Fast Company | The Internet Archive rejects MSNBC host Joy Reid’s claim that her old blog was hacked | -
+11658 2018-04-25 | The Washington Post | The Joy Reid fight reinforces how critical the Internet Archive is to modern politics | -
+11670 2018-04-25 | MSN / National Review | Internet Archive Says No Evidence Joy Reid’s Anti-LGBT Posts Were Fraudulent | S
+11622 2018-04-30 | Motherboard | The Internet Archive Can't Preserve the Web's History by Itself | -
+11533 2018-05-15 | BBC | IS propaganda 'hidden on Internet Archive' | S
+11509 2018-05-22 | Motherboard | The Wayback Machine Is Deleting Evidence of Malware Sold to Stalkers | -
+11408 2018-06-07 | The National Law Review | "Issues Snapshots" and The Wayback Machine | S
+11324 2018-06-29 | The Verge | The EFF, the Internet Archive, and human rights groups have sued to stop FOSTA | S
+11310 2018-07-03 | Fast Company | The Internet Archive is helping these artists get inspired by digital history | -
+10957 2018-10-02 | Engadget | Wikipedia fixes 9 million broken links thanks to the Internet Archive | S
+10958 2018-10-02 | TechCrunch | Internet Archive project helps restore millions of broken Wikipedia links | S
+10962 2018-10-02 | Motherboard | The Internet Archive Fixes 9 Million Broken Links on Wikipedia | -
+10944 2018-10-03 | Wiredfocus | Internet Archive Publishes Brett Kavanaugh’s 1983 Yearbook | -
+10950 2018-10-03 | Fast Company | Read Mark Judge’s “Wasted” Gen X book, courtesy of the Internet Archive | -
+10952 2018-10-03 | The Intercept | The Internet Archive Publishes Brett Kavanaugh’s 1983 Yearbook, a Key Document in Nomination Battle | S
+10954 2018-10-03 | Gizmodo | Mark Judge's Book Wasted Now Available for Free on the Internet Archive | S
+10955 2018-10-03 | BBC News | Wikipedia's broken links fixed by the Internet Archive | S
+10931 2018-10-05 | Fast Company | The Internet Archive wants to help you play your favorite Commodore 64 games | -
+10921 2018-10-09 | San Francisco Chronicle | Internet Archive in SF throws a ‘Let’s fix the fricking web’ party | S
+10789 2018-11-28 | Gizmodo | When the Internet Archive Forgets | S
+10570 2019-01-22 | The Guardian | Internet Archive's ebook loans face UK copyright challenge | S
+10321 2019-03-13 | Business Insider Australia | Dorky early webpages frozen in time in Australia's very own internet archive | -
+10303 2019-03-17 | Engadget | Internet Archive races to preserve public Google+ posts | S
+10304 2019-03-17 | The Verge | The Internet Archive is working to preserve public Google+ posts before it shuts down | S
+10205 2019-04-03 | TechCrunch | The Internet Archive has uploaded 450,000 songs collected before Myspace’s massive data loss | S
+10195 2019-04-04 | Mashable | Internet Archive rescues half a million lost MySpace songs | S
+10202 2019-04-04 | Engadget | The Internet Archive will host 490,000 music tracks 'lost' by MySpace | S
+10173 2019-04-09 | Marketplace | If it’s online, it’s not permanent. Internet archives can disappear. | S
+10161 2019-04-11 | The Verge | Archive.org hit with hundreds of false terrorist content notices from EU | S
+10156 2019-04-12 | BBC News | Internet Archive denies hosting 'terrorist' content | S
+9878 2019-07-01 | Forbes | Troubleshoot Your SEO Issues Using The Wayback Machine | -
+9611 2019-09-16 | Financial Times | How the Internet Archive is waging war on misinformation | S
+9534 2019-10-14 | Ars Technica | Thousands of DOS games have been added to the Internet Archive | S
+9472 2019-11-03 | Wired | The Internet Archive Is Making Wikipedia More Reliable | S
+9466 2019-11-04 | Engadget | Wikipedia references now include book previews hosted by the Internet Archive | S
+9467 2019-11-04 | Gizmodo | The Internet Archive Fights Wiki Citation Wars With Books | S
+9469 2019-11-04 | The Verge | The Internet Archive is adding digital previews of book sources to Wikipedia articles | S
+9454 2019-11-05 | Gizmodo | The Internet Archive Fights Wiki Citation Wars With Books | -
+9432 2019-11-08 | Gizmodo | Neo-Nazi Web Forum Iron March Has SQL Database Dumped on the Internet Archive | S
+9426 2019-11-11 | Gizmodo Australia | Neo-Nazi Web Forum Iron March Has SQL Database Dumped On The Internet Archive | S
+9071 2020-02-26 | The Verge | Brave browser now automatically points to Wayback Machine on 404 | S
+9057 2020-02-28 | The Verge | The Internet Archive’s VHS Vault will send you on a 90s nostalgia trip | S
+9033 2020-03-06 | Forbes | Vint Cerf on Digital Preservation and How The Internet Archive is Helping | S
+8996 2020-03-20 | Arkansas Times | More quarantine to-dos: Terry Border, the Internet Archive and more | S
+8972 2020-03-25 | Vice | You Can Now Access 1.4 Million Books for Free Thanks to the Internet Archive | S
+8949 2020-03-28 | Ars Technica | Internet Archive offers 1.4 million copyrighted books for free online | S
+8938 2020-03-30 | Times Union | Internet Archive opens 'National Emergency Library' | S
+8942 2020-03-30 | The Guardian | Internet Archive accused of using Covid-19 as 'an excuse for piracy' | S
+8913 2020-04-01 | Slate | The Internet Archive Started an “Emergency” Online Library. Authors Are Furious. | S
+8909 2020-04-02 | Vox | Why authors are so angry about the Internet Archive’s Emergency Library | S
+8843 2020-04-13 | Bloomberg Law | Internet Archive Defends Massive Online ‘Emergency Library’ | S
+8822 2020-04-16 | National Writers Union | What is the Internet Archive doing with our books? | S
+8737 2020-05-07 | Gizmodo | Somebody Is Furiously Uploading '90s Windows Desktop Themes to the Internet Archive | S
+8708 2020-05-12 | The Verge | The Internet Archive is warning users about debunked ‘zombie’ coronavirus misinformation | S
+8693 2020-05-14 | Vice | Viacom Forced Internet Archive to Remove Hundreds of Hours of MTV Broadcasts | S
+8600 2020-06-01 | ARS Technica | Lawsuit over online book lending could bankrupt Internet Archive | S
+8601 2020-06-01 | Engadget | Book publishers sue Internet Archive for allegedly enabling piracy | S
+8602 2020-06-01 | New York Times | Publishers Sue Internet Archive Over Free E-Books | -
+8606 2020-06-01 | The Verge | Publishers sue Internet Archive over Open Library ebook lending | S
+8607 2020-06-01 | Bloomberg Law | Publishers Sue Internet Archive Over Digital Library | S
+8609 2020-06-01 | Washington Post | Publishers sue Internet Archive over scanning of books | -
+8587 2020-06-02 | Gizmodo | Publishers Mad About Ebooks Again, Sue Internet Archive Over Free Library Program | S
+8569 2020-06-03 | Smithsonian | Publishers Sue Internet Archive for Copyright Infringement | S
+8571 2020-06-03 | NPR | Publishers Sue Internet Archive For 'Mass Copyright Infringement' | S
+8541 2020-06-09 | Vice | It’s Time to Archive the Internet Archive | S
+8523 2020-06-11 | New York Times | Internet Archive Will End Its Program for Free E-Books | -
+8524 2020-06-11 | New York Times | Internet Archive Will End Its Program for Free E-Books | -
+8508 2020-06-13 | Gizmodo | Internet Archive Ends Free Ebook Program Early in Bid to Stave Off Dangerous Lawsuit | S
+8505 2020-06-14 | The Verge | The Internet Archive has ended its ‘emergency library’ early | S
+8488 2020-06-17 | Vice | This Senator Is Seemingly Obsessed With Threatening the Internet Archive | S
+8463 2020-06-23 | Vox | A lawsuit is threatening the Internet Archive — but it’s not as dire as you may have heard | S
+8451 2020-06-24 | Gizmodo | The Endangered Internet Archive Is Full of Treasures | S
+8339 2020-07-20 | Bloomberg Law | Wikimedia, Internet Archive Drop WordLogic Text-Patent Fight | S
+8322 2020-07-22 | Bloomberg Law | Scholars Back Internet Archive’s Defense of Digital Lending | S
+8295 2020-07-29 | Bloomberg Law | Internet Archive Says ‘Open Library’ Protected by Fair Use | S
+8297 2020-07-29 | Vice | Internet Archives Fires Back in Lawsuit Over Covid-19 Emergency Library | S
+8118 2020-09-17 | Vice | The Internet Archive Has a New Tool to Save Research Papers From Vanishing | S
+8119 2020-09-17 | Wired | The Wayback Machine and Cloudflare Want to Backstop the Web | -
+8112 2020-09-18 | Ars Technica | Wayback Machine and Cloudflare team up to archive more of the Web | S
+7945 2020-10-31 | Gizmodo | Even the Wayback Machine Is Adding Fact-Checking Labels Now | S
+7939 2020-11-03 | mashable | Internet Archive rolls out fact-checking on archived webpages | S
+7940 2020-11-03 | engadget | Internet Archive adds fact checks to explain web page takedowns | S
+7892 2020-11-19 | engadget | Flash content like Homestar Runner lives on in the Internet Archive | S
+7893 2020-11-19 | Verge | The Internet Archive is now preserving Flash games and animations | S
+7890 2020-11-20 | Times of India | Internet Archive is saving old games as Adobe set to kill Flash by 2020-end - Times of India | S
+7872 2020-11-24 | Times Live | The Internet Archive now has over 1000 Flash games preserved | -
+7772 2020-12-24 | mashable | Internet Archive's Library Explorer makes it fun to search for books online | S
+7620 2021-02-02 | Nieman Lab | Thanks to the Internet Archive, the history of American newspapers is more searchable than ever | -
+7348 2021-04-26 | Verge | Here’s how the Internet Archive digitizes 78rpm records | -
+6877 2021-09-27 | Vice | A Treasure Trove of Furry History Is Available on the Internet Archive | S
+6738 2021-10-25 | KQED | The Internet Archive Turns 25 | S
+6689 2021-11-12 | Tech Times | Internet Archive, the Largest Digital Library in the World, Celebrates its 25th Anniversary | S
+6665 2021-11-22 | Reuters | Book publishers say Internet Archive 'stonewalling' discovery | -
+6653 2021-11-24 | Voxy | Labour must delay disposal of 600,000 books to Internet Archive - Simon O'Connor | S
+6431 2022-02-13 | Mashable | The publisher of 'Maus' wants the book taken off the Internet Archive, because profit | S
+6329 2022-03-16 | The San Francisco Standard | As the Digital World Turns, the Internet Archive Soldiers on in Quest to Preserve History | -
+6302 2022-03-23 | Nieman Labs | After 25 years, Brewster Kahle and the Internet Archive are still working to democratize knowledge | -
+5975 2022-07-08 | Reuters | Book publishers, Internet Archive ask court to decide ebook-lending fight | -
+5969 2022-07-11 | Popular Science | A copyright lawsuit threatens to kill free access to Internet Archive’s library of books | S
+5959 2022-07-14 | Vice | Big Publishers Are Putting The Internet Archive On Trial | S
+5935 2022-07-20 | The Conversation | Publishers vs the Internet Archive: why the world’s biggest online library is in court over digital book lendi | S
+5932 2022-07-21 | MarketPlace | Lawsuit against Internet Archive tackles digital lending and copyright | S
+5924 2022-07-23 | Gizmodo Australia | Why Do Publishers Have Beef With the Internet Archive? | S
+5808 2022-09-06 | Reuters | Book publishers, Internet Archive spar over fate of digital-book lending lawsuit | -
+5804 2022-09-07 | The Verge | Kiwi Farms has been scrubbed from the Internet Archive | S
+5789 2022-09-12 | Slate | Could the Internet Archive Go Out Like Napster? | S
+5755 2022-09-29 | Reuters | Author coalition blasts publishers in legal fight with Internet Archive | -
+5746 2022-10-03 | Bloomberg | Internet Archive Pandemic Library Provokes Broader Lending Fight | S
+5730 2022-10-05 | Gizmodo | The Internet Archive Wants Your Help Building Its Collection of Amateur Radio Material | S
+5586 2022-11-25 | The Verge | The Internet Archive just put 565 Palm Pilot apps in your web browser | S
+5365 2023-01-27 | NPR | How do you create an internet archive of all human knowledge? | S
+5358 2023-01-29 | The Verge | Check out these emulated calculators at the Internet Archive | S
+5300 2023-02-21 | Irish Times | Saved – Frank McNally on a former church that houses the Internet Archive | S
+5254 2023-03-20 | Gizmodo | Internet Archive Faces Uphill Battle in Lawsuit Over Its Free Digital Library | S
+5255 2023-03-20 | Reuters | Internet Archive faces skeptical judge in publishers' copyright lawsuit | -
+5259 2023-03-20 | The Verge | The Internet Archive is defending its digital library in court today | S
+5238 2023-03-24 | The Verge | The Internet Archive has lost its first fight to scan and lend e-books like a library | S
+5239 2023-03-24 | Bloomberg News | Internet Archive Loses Suit Over E-book Lending, Covid Library | S
+5233 2023-03-25 | Mashable | Internet Archive loses first ruling in copyright lawsuit | S
+5234 2023-03-25 | Rolling Stone | Internet Archive Loses First Battle in Publishers’ Copyright Infringement Lawsuit | S
+5237 2023-03-25 | Reuters | Internet Archive's digital book lending violates copyrights, US judge rules | -
+5227 2023-03-26 | Time | Internet Archive Loses Lawsuit Over E-Book Copyright Infringement. Here’s What to Know | S
+5229 2023-03-26 | NPR | A judge sided with publishers in a lawsuit over the Internet Archive's online library | S
+5224 2023-03-27 | VICE | Internet Archive Loses Historic Copyright Case, Vows to Appeal | S
+5213 2023-03-28 | Popular Science | Internet Archive just lost a federal lawsuit against big book publishers | S
+5211 2023-03-29 | National Review | District Court Rules Internet Archive’s Open Library Project is Not Fair Use | S
+5212 2023-03-29 | Bloomberg Law | Internet Archive Copyright Loss Hits Library Digital Lending (1) | S
+5203 2023-03-30 | Marketplace | The Internet Archive lawsuit highlights the tricky economics of e-books and libraries | S
+5201 2023-03-31 | Wired | The Internet Archive’s Literary Civil War | S
+5186 2023-04-05 | KQED | SF-Based Internet Archive Is Fighting a Ruling That Could Change the Future of Digital Libraries | S
+5175 2023-04-07 | National Law Review | Internet Archive’s Unauthorized Lending of Copyrighted eBooks is Not Fair Use | S
+5145 2023-04-19 | KQED | Internet Archive Wants To Share Books Online, But Are They Breaking the Law? | S
+5142 2023-04-20 | KQED | KQED April 20 2023 Internet Archive | S
+5138 2023-04-21 | KQED | San Francisco Supervisors Throw Support Behind Internet Archive as It Fights Copyright Ruling | S
+5029 2023-05-28 | Forbes | Internet Archive Suffers Major Global Outage | S
+4940 2023-07-07 | The Economic Times | Documentary row: Court issues fresh summons to BBC, Wikimedia, Internet Archive through Ministry of Law and Ju | S
+4841 2023-08-11 | Reuters | Music labels sue Internet Archive over digitized record collection | -
+4848 2023-08-11 | Reuters | Publishers, Internet Archive agree to streamline digital book-lending case | -
+4832 2023-08-12 | Fortune | Music labels sue nonprofit Internet Archive for copyright infringement over digitized 78s of Frank Sinatra and | S
+4837 2023-08-12 | Rolling Stone | Record Labels File $412 Million Copyright Infringement Lawsuit Against Internet Archive | S
+4839 2023-08-12 | Engadget | Sony and other music labels sue Internet Archive for digitizing old records | S
+4828 2023-08-14 | Le Monde | Internet Archive poursuivi en justice par des labels de musique | S
+4833 2023-08-14 | Engadget | The Morning After: The music industry battles the Internet Archive | S
+4818 2023-08-15 | Ars Technica | Internet Archive’s legal woes mount as record labels sue for $400M | S
+4819 2023-08-15 | AP News | Judge blocks Internet Archive from sharing copyrighted books | S
+4799 2023-08-22 | The Conversation | Internet Archive’s digital library has been found in breach of copyright. The decision has some important impl | S
+4753 2023-09-11 | The Verge | Internet Archive appeals loss in library ebook lawsuit | S
+4398 2024-01-04 | Mashable India | Elon Musk Extends Support To Internet Archive Despite The Differences: ‘Has A Ton Of Negative BS But…’ | S
+4389 2024-01-08 | Rolling Stone | The Internet Archive Now Hosts One of the World's Biggest Collections of Rap Mixtapes | S
+4107 2024-04-08 | WIRED | The Internet Archive Just Backed Up an Entire Caribbean Island | S
+4101 2024-04-10 | The Verge | The Internet Archive is now hosting Aruba’s history | S
+4034 2024-05-03 | CNN | Paralegal at district attorney's office says she used Wayback Machine to retrieve articles | S
+3998 2024-05-16 | CBS San Francisco | Federal court gives go-ahead on lawsuit against Internet Archive | -
+4000 2024-05-16 | Reuters | Internet Archive must face record label copyright claims, judge rules | -
+3960 2024-05-29 | Fast Company | Hackers are mounting an attack on the Internet Archive | -
+3963 2024-05-29 | Engadget | The Internet Archive has been fending off DDoS attacks for days | S
+3890 2024-06-21 | Ars Technica | Internet Archive forced to remove 500,000 books after publishers’ court win | S
+3885 2024-06-23 | CBS News | The Wayback Machine, a time machine for the web | S
+3858 2024-06-28 | Ars Technica | Appeals court seems lost on how Internet Archive harms publishers | S
+3859 2024-06-28 | Courthouse News Service | Internet Archive fights to preserve digital libraries in Second Circuit hearing | S
+3860 2024-06-28 | Bloomberg Law | Internet Archive Grilled by 2nd Cir. Over E-Book Library (1) | S
+3836 2024-07-02 | Aposto | Exclusive: Journey to the heart of universal knowledge - Internet Archive | S
+3848 2024-07-02 | Rolling Stone | MTV News Is Back (Kind Of) Thanks to the Internet Archive | S
+3826 2024-07-08 | Gizmodo | Wayback Machine Outage Caused by ‘Environmental Factors’ as Heat Wave Hammers the U.S. | S
+3718 2024-08-02 | Gizmodo | A 20-Year-Old Rom Site Is Shutting Down and Moving to the Internet Archive | S
+3650 2024-08-07 | Web Science and Digital Libraries Research Group | Tools for Using the Internet Archive's TV News Archive as Research Data | S
+3591 2024-09-04 | Ars Technica | Internet Archive’s e-book lending is not fair use, appeals court rules | S
+3595 2024-09-04 | Rolling Stone | Internet Archive Loses Appeal of Book Publishers’ Copyright Infringement Suit | S
+3596 2024-09-04 | The New York Times | Internet Archive Loses Court Appeal in Fight Over Online Lending Library | -
+3598 2024-09-04 | Gizmodo | In a Big Blow to Internet Archive, Appeals Court Says Online Lending Library Is Not Fair Use | S
+3600 2024-09-04 | VICE | Internet Archive Loses Appeal in Copyright Case Against Major Publishers | S
+3601 2024-09-04 | The Verge | The Internet Archive just lost its appeal over ebook lending | S
+3603 2024-09-04 | Reuters | Major book publishers defeat Internet Archive appeal over digital scanning | S
+3604 2024-09-04 | Wired | The Internet Archive Loses Its Appeal of a Major Copyright Case | S
+3606 2024-09-04 | Bloomberg Law | Internet Archive Digital Lending Not Fair Use, 2nd Cir. Says | S
+3592 2024-09-05 | The Verge | How the Wayback Machine is trying to solve the web’s growing linkrot problem | S
+3564 2024-09-09 | TechCrunch | Another blow to the Internet Archive’s lending library | S
+3558 2024-09-10 | KQED | Internet Archive’s Open Library Faces Uncertain Future After Court Sides With Publishers | S
+3550 2024-09-11 | MIT Technology Review | Why a ruling against the Internet Archive threatens the future of America’s libraries | S
+3551 2024-09-11 | engadget | Google searches now link to the Internet Archive | S
+3552 2024-09-11 | gizmodo | Google Teams With the Internet Archive to Revive Cache Feature | S
+3554 2024-09-11 | The Verge | Google Search will take you ‘Wayback’ with links to the Internet Archive | S
+3530 2024-09-15 | BBC | We're losing our digital history. Can the Internet Archive save it? | S
+3460 2024-09-27 | Wired | The Internet Archive’s Fight to Save Itself | S
+3385 2024-10-09 | WIRED | Internet Archive Breach Exposes 31 Million Users | S
+3388 2024-10-09 | engadget | The Internet Archive taken down by DDoS attacks | S
+3398 2024-10-09 | The Verge | The Internet Archive is under attack, with a breach revealing info for 31 million accounts | S
+3360 2024-10-10 | The Hill | Internet Archive data breach exposes more than 31 million user accounts: Reports | -
+3362 2024-10-10 | ABC News Australia | What is the Internet Archive, and what could a full-scale hack on its data mean? | S
+3365 2024-10-10 | The Intercept | Internet Archive Was Exposing User Email Addresses for Years Before Recent Breach | S
+3367 2024-10-10 | Gizmodo | Hacktivists Claim Responsibility for Taking Down the Internet Archive | S
+3382 2024-10-10 | Newsweek | Hackers Claim 'Catastrophic' Internet Archive Attack | S
+3383 2024-10-10 | Forbes | Internet History Hacked, Wayback Machine Down—31 Million Passwords Stolen | S
+3358 2024-10-11 | The Verge | The Internet Archive is still down but will return in ‘days, not weeks’ | S
+3340 2024-10-14 | Fast Company | The Internet Archive is back online after a cyberattack | -
+3341 2024-10-14 | NBC News | The Internet Archive has faced a barrage of cyberattacks | -
+3342 2024-10-14 | ars technica | The Internet Archive and its 916 billion saved web pages are back online | S
+3345 2024-10-14 | Mashable | Internet Archive is back up as read-only after data breach | S
+3347 2024-10-14 | The Verge | The Internet Archive is back as a read-only service after cyberattacks | S
+3339 2024-10-15 | axios | Wayback Machine back up after Internet Archive hack | S
+3336 2024-10-16 | Fast Company | The Internet Archive is even more essential than I realized | -
+3327 2024-10-18 | Washington Post | The world’s largest internet archive is under siege — and fighting back | -
+3322 2024-10-20 | npr | Hackers steal information from 31 million Internet Archive users | S
+3325 2024-10-20 | The Verge | The Internet Archive hackers still have access to its internal emailing tools | S
+3318 2024-10-21 | Newsweek | Internet Archive Suffers Major Attack, Hackers Boast They Have 'Your Data' | S
+3319 2024-10-21 | mashable | Internet Archive hacked again: We know because the hacker responded to our email to the Archive. | S
+3320 2024-10-21 | Forbes | Internet Archive Breached Again—Third Cyber Attack In October 2024 | S
+3316 2024-10-22 | gizmodo | Internet Archive Finally Returns (In Read-Only Mode) After Devastating Hack | S
+3312 2024-10-23 | CBC | Internet Archive hack a signal that cultural institutions are cyber criminals' newest target | -
+3311 2024-10-24 | San Francisco Chronicle | S.F.’s Internet Archive was hacked. They say it’s part of a larger war. | S
+3304 2024-10-29 | npr | What would be lost if the Internet Archive were no more? | S
+3293 2024-11-05 | engadget | The Internet Archive's Wayback Machine is fully back in action with saving pages | S
+3295 2024-11-05 | gizmodo | The Internet Archive Returns Just in the Nick of Time | S
+3234 2024-12-03 | The Routledge Companion to Transnational Web Archive Studies | A transnational exploration of the evolution of climate news imagery through the Wayback Machine | S
+3211 2024-12-09 | engadget | Musicians demand music labels drop their Internet Archive lawsuit | S
+3223 2024-12-09 | Rolling Stone | Kathleen Hanna, Tegan and Sara, More Back Internet Archive in $621 Million Copyright Fight | S
+1425 2025-02-04 | Ars Technica | Internet Archive played crucial role in tracking shady CDC data removals | S
+3013 2025-02-04 | Gazetteer San Francisco | San Francisco’s Internet Archive fighting erasure of DEI, Jan. 6 materials | S
+3019 2025-02-04 | ars Technica | Internet Archive played crucial role in tracking shady CDC data removals | S
+2908 2025-02-18 | CNN | The ‘Wayback Machine’ is preserving the websites Trump’s White House took down | S
+2851 2025-02-25 | CBS News | How the Wayback Machine is preserving outdated government websites | -
+2783 2025-03-07 | Ars Technica | Music labels will regret coming for the Internet Archive, sound historian says | S
+2703 2025-03-19 | KQED | What Happens if the Internet Archive Goes Dark? | S
+2626 2025-04-07 | Bloomberg Law | Labels, Internet Archive Pause Copyright Suit to Discuss Deal | S
+2487 2025-05-03 | BBC News | Can the Internet Archive save our digital history? | S
+2393 2025-05-22 | The Verge | Now you can watch the Internet Archive preserve documents in real time | S
+2385 2025-05-23 | Fast Company | Need to relax? The Internet Archive is livestreaming microfiche scans to a lo-fi beats soundtrack | -
+2370 2025-05-26 | BBC | An inside look at how the Internet Archive saves the web | S
+2297 2025-06-13 | Engadget | The Internet Archive modernizes its GeoCities GIF search engine | S
+2118 2025-07-23 | KQED | SF-Based Internet Archive Is Now a Federal Depository Library. What Does That Mean? | S
+2111 2025-07-25 | Mashable | The Internet Archive just became an official U.S. federal library | S
+2114 2025-07-25 | Engadget | Internet Archive is now an official US government document library | S
+2108 2025-07-26 | Tech Times | US Senator Grants Internet Archive Federal Depository Status, Making It an Official Document Library | S
+2099 2025-07-28 | KQED | Bonus: A Big Win for the Internet Archive | S
+2060 2025-08-07 | 404 Media Podcast | More than 130,000 Claude, Grok, ChatGPT, and Other LLM Chats Readable on Archive.org | S
+2041 2025-08-11 | The Economic Times | Reddit locks out Wayback Machine to stop AI from scraping old posts | S
+2042 2025-08-11 | Gizmodo | Reddit Is Blocking the Wayback Machine From Archiving Posts | S
+2044 2025-08-11 | Engadget | Reddit is restricting its availability to the Internet Archive's Wayback Machine | S
+2046 2025-08-11 | The Verge | Reddit will block the Internet Archive | S
+2034 2025-08-12 | Fast Company | AI data wars push Reddit to block the Wayback Machine | -
+2037 2025-08-12 | Mashable | Reddit is blocking Wayback Machine from archiving users' posts | S
+1925 2025-09-15 | San Francisco Chronicle | Internet Archive ends legal battle with record labels over historic recordings | S
+1926 2025-09-15 | Ars Technica | Internet Archive’s big battle with music publishers ends in settlement | S
+1928 2025-09-15 | Rolling Stone | Internet Archive and Major Labels Settle $621 Million Copyright Lawsuit | S
+1924 2025-09-16 | Le Monde | Un accord met fin à la bataille judiciaire entre Internet Archive et des maisons de disque | S
+1927 2025-09-16 | Reuters | Music labels, Internet Archive settle record-streaming copyright case | -
+1774 2025-10-21 | Nieman Lab | The Wayback Machine’s snapshots of news homepages plummet after a “breakdown” in archiving projects | -
+1740 2025-10-22 | Mashable | Wayback Machine archiving snapshots plummet | S
+1757 2025-10-22 | Gizmodo | The Wayback Machine’s Snapshotting Operations Are Undergoing a ‘Breakdown’ | S
+1718 2025-10-26 | San Francisco Examiner | Internet Archive relishes its ‘phenomenal, fabulous success story’ | S
+1659 2025-11-02 | Gutenberg Times | Plugin Security, Divi to Gutenberg, Internet Archive, Gutenberg 21.9 and 22 — Weekend Edition 347 | S
+1663 2025-11-02 | San Francisco Examiner | How the Internet Archive is moving beyond its milestone | S
+1654 2025-11-03 | Ars Technica | Internet Archive’s legal fights are over, but its founder mourns what was lost | S
+1264 2026-01-28 | Nieman Lab | News publishers limit Internet Archive access due to AI scraping concerns | S
+1261 2026-01-29 | Engadget | Publishers are blocking the Internet Archive for fear AI scrapers can use it as a workaround | S
+1232 2026-02-04 | The Conversation | News sites are locking out the Internet Archive to stop AI crawling. Is the ‘open web’ closing? | S
+1164 2026-02-12 | Web Science and Digital Libraries Research Group | 2026-02-12: How to archive web pages in bulk using the Internet Archive Google Sheets service | S
+1154 2026-02-19 | The Verge | The Wayback Machine is built for human readers. | S
+1156 2026-02-19 | AXIOS San Francisco | Inside the Internet Archive's race to save federal webpages | S
+1129 2026-02-20 | Popular Science | The Internet Archive records its 1 trillionth website | S
+935 2026-04-13 | The Verge | Media organizations are increasingly blocking the Wayback Machine | S
+923 2026-04-14 | International Business Times | News Giants Block Wayback Machine, Raising Fears Over Transparency and Digital Archives | -
+927 2026-04-14 | Forbes | Why Major News Sites Are Blocking The Internet Archive’s Wayback Machine | S
+910 2026-04-15 | Nieman Lab | Journalists champion Wayback Machine after news publishers limit article archiving | S
+913 2026-04-15 | Fortune | News outlets like NYT and USA Today are blocking the Internet Archive’s Wayback Machine to prevent AI training | S
+862 2026-04-21 | Marketplace | News sites are blocking access to Internet Archive's Wayback Machine | S
+770 2026-05-11 | Le Monde | Internet Archive a 30 ans : pourquoi ce pilier du Web est aujourd’hui menacé | S
+743 2026-05-14 | Fast Company on Youtube | If You've Ever Used the Wayback Machine | S
+750 2026-05-14 | Fast Company | The Internet Archive at 30: Can the Web's Memory Bank Withstand the AI era? | -
+713 2026-05-20 | Nieman Lab | More than 340 local news outlets are limiting the Internet Archive’s access to their journalism | S
+619 2026-06-09 | NewsJunkie | New York Times stiff-arms Internet Archive | S
+357 2026-08-17 | International Business Times | Internet Archive Down? Wayback Machine Suffers Outage as User Reports Surge, Access Appears Restored | S
+287 2026-09-01 | International Business Times | Music, Video Games and News Archives Are Vanishing From Public Access, Internet Archive Report Finds | S
+221 2026-09-18 | KQED | At the Internet Archive, Negativland Reminds the World Why They Matter | S
+84 2026-10-21 | Mashable | Internet Archive, Wikipedia outages: What we know | S
+56 2026-10-31 | Fast Company | This free creative app is like Internet Archive meets Pinterest | -
+18 2026-11-14 | The National | My Journey Through San Francisco’s Internet Archive | S
+2 2026-11-20 | WIRED | Internet Archive Staffers Are Unionizing | S
