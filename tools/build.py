@@ -54,6 +54,7 @@ def embed_src(it):
     return None
 
 
+import hashlib
 CSS = r"""
 :root{--paper:#f6f2e9;--card:#fffdf8;--ink:#1c1a16;--soft:#5b554b;--faint:#8a8378;--rule:#e2dccf;
 --accent:#b4321f;--accent-ink:#fff;--key:#1f4e79;--shadow:0 1px 2px rgba(40,30,10,.06),0 6px 18px rgba(40,30,10,.07)}
@@ -156,6 +157,9 @@ footer p{margin:4px 0}
 """
 
 
+VER = None
+
+
 def head(title, desc, canon, depth=0):
     up = "../" * depth
     return f"""<!doctype html>
@@ -166,7 +170,7 @@ def head(title, desc, canon, depth=0):
 <link rel="canonical" href="{e(canon)}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{SITE}static/cover.jpg">
-<link rel="stylesheet" href="{up}static/site.css">
+<link rel="stylesheet" href="{up}static/site.css?v={VER}">
 <link rel="icon" href="{up}static/ia-logo.png">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -255,8 +259,9 @@ tiles.forEach(t=>{if(!t.dataset.embed)return;t.addEventListener('click',ev=>{
 def build():
     items = json.load(open(ROOT / "data" / "items.json"))
     items.sort(key=lambda x: x["date"], reverse=True)
-    assert len(items) <= 100, len(items)
     assert len({i["id"] for i in items}) == len(items)
+    global VER
+    VER = hashlib.sha1((CSS + JS).encode()).hexdigest()[:8]
     (PUB / "static").mkdir(parents=True, exist_ok=True)
     (PUB / "static" / "site.css").write_text(CSS)
     (PUB / "static" / "site.js").write_text(JS)
@@ -299,7 +304,7 @@ San Francisco headquarters. Videos play here; articles open at the publisher, wi
 <dialog id="player" aria-label="Video player"><div class="frame"><iframe title="Video player" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen src="about:blank"></iframe></div>
 <div class="cap"><div><h3></h3><p class="m"></p><p class="links"><a class="more" href="#">Details and source</a></p></div><button class="x" type="button" aria-label="Close">✕</button></div></dialog>
 {FOOT}
-<script src="static/site.js"></script>
+<script src="static/site.js?v={VER}"></script>
 </body></html>"""
     (PUB / "index.html").write_text(page)
 

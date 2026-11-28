@@ -1,6 +1,6 @@
 # Best of the Press
 
-A hand-picked gallery (100 items at most) of the best general coverage of the Internet Archive and the
+A hand-picked gallery of the best general coverage of the Internet Archive and the
 Wayback Machine, 1996–2026: articles, TV and radio pieces, and recordings of events at the Archive's
 San Francisco headquarters, shown year by year with thumbnails. Live at
 https://wayback-labs.sf.archive.org/best-of/ (a static Wayback Labs tile).

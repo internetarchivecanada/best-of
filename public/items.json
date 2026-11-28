@@ -173,6 +173,33 @@
   "duration": "1:51:54"
  },
  {
+  "id": "2025-eff-how-to-fix-the-internet-building-and-preserving-the-library",
+  "date": "2025-09-10",
+  "kind": "audio",
+  "outlet": "EFF How to Fix the Internet",
+  "title": "Building and preserving the library of everything",
+  "url": "https://www.eff.org/deeplinks/2025/09/podcast-episode-building-and-preserving-library-everything",
+  "summary": "The EFF's How to Fix the Internet with Brewster Kahle on building and preserving the library of everything.",
+  "key": false,
+  "embed": {
+   "youtube": "XZBhJhIfz7s"
+  },
+  "image": "https://i.ytimg.com/vi/XZBhJhIfz7s/hqdefault.jpg",
+  "duration": "42:52",
+  "speakers": "Brewster Kahle"
+ },
+ {
+  "id": "2025-kqed-close-all-tabs-a-big-win-for-the-internet-archive",
+  "date": "2025-07-28",
+  "kind": "audio",
+  "outlet": "KQED Close All Tabs",
+  "title": "A big win for the Internet Archive",
+  "url": "https://www.kqed.org/news/12050027/bonus-a-big-win-for-the-internet-archive",
+  "summary": "KQED's Close All Tabs on the Internet Archive becoming a federal depository library.",
+  "key": false,
+  "duration": "11:31"
+ },
+ {
   "id": "2025-mashable-the-internet-archive-just-became-an",
   "date": "2025-07-25",
   "kind": "article",
@@ -212,6 +239,18 @@
   "duration": "5:14"
  },
  {
+  "id": "2025-wnyc-the-brian-lehrer-show-preserving-the-internet",
+  "date": "2025-04-17",
+  "kind": "audio",
+  "outlet": "WNYC The Brian Lehrer Show",
+  "title": "Preserving the internet",
+  "url": "https://www.wnyc.org/story/preserving-the-internet/",
+  "summary": "Brian Lehrer talks with Mark Graham about preserving the internet.",
+  "key": false,
+  "duration": "26:18",
+  "speakers": "Mark Graham; Annie Rauwerda (Depths of Wikipedia)"
+ },
+ {
   "id": "2025-npr-all-things-considered-as-the-trump-administration-purges-w",
   "date": "2025-03-23",
   "kind": "audio",
@@ -230,6 +269,17 @@
   "url": "https://www.kqed.org/news/12031980/what-happens-if-the-internet-archive-goes-dark",
   "summary": "KQED's Close All Tabs asks what would happen if the Internet Archive went dark.",
   "key": false
+ },
+ {
+  "id": "2025-bbc-world-service-the-forum-libraries-in-the-digital-age",
+  "date": "2025-03-15",
+  "kind": "audio",
+  "outlet": "BBC World Service The Forum",
+  "title": "Libraries in the digital age",
+  "url": "https://www.bbc.co.uk/programmes/w3ct5n0l",
+  "summary": "BBC World Service's The Forum on libraries in the digital age, with Brewster Kahle.",
+  "key": false,
+  "speakers": "Brewster Kahle; Andrew Hui (Yale-NUS College)"
  },
  {
   "id": "2025-democracy-now-wayback-machine-saves-thousands-of-f",
@@ -272,6 +322,19 @@
   "key": true,
   "author": "Amanda Lewellyn",
   "itn_shot": "static/thumbs/42894a638204aa6e.webp"
+ },
+ {
+  "id": "2025-today-explained-breaking-the-internet",
+  "date": "2025-02-19",
+  "kind": "audio",
+  "outlet": "Today, Explained (Vox)",
+  "title": "Breaking the internet",
+  "url": "https://podcasts.apple.com/us/podcast/breaking-the-internet/id1346207297?i=1000694103289",
+  "summary": "Today, Explained on the government web pages going offline in 2025, with Mark Graham of the Wayback Machine.",
+  "key": false,
+  "duration": "26:05",
+  "speakers": "Adi Robertson (The Verge); Mark Graham (Wayback Machine)",
+  "no_thumb": true
  },
  {
   "id": "2025-cnn-the-wayback-machine-is-preserving-th",
@@ -352,6 +415,51 @@
   "author": "Kevin Collier"
  },
  {
+  "id": "2024-fireship-hackers-are-destroying-the-internet",
+  "date": "2024-10-10",
+  "kind": "video",
+  "outlet": "Fireship",
+  "title": "Hackers are destroying the Internet's history book right now",
+  "url": "https://www.youtube.com/watch?v=N3ZGNT5S5IU",
+  "summary": "Fireship's fast explainer on the October 2024 attacks that took the Wayback Machine offline; seen almost two million times.",
+  "key": true,
+  "embed": {
+   "youtube": "N3ZGNT5S5IU"
+  },
+  "image": "https://i.ytimg.com/vi/N3ZGNT5S5IU/hqdefault.jpg",
+  "duration": "4:21"
+ },
+ {
+  "id": "2024-someordinarygamers-hackers-took-down-the-internet-archi",
+  "date": "2024-10-10",
+  "kind": "video",
+  "outlet": "SomeOrdinaryGamers",
+  "title": "Hackers took down the Internet Archive",
+  "url": "https://www.youtube.com/watch?v=uMGcUZQmDmA",
+  "summary": "SomeOrdinaryGamers on the October 2024 hack and outage of the Internet Archive.",
+  "key": false,
+  "embed": {
+   "youtube": "uMGcUZQmDmA"
+  },
+  "image": "https://i.ytimg.com/vi/uMGcUZQmDmA/hqdefault.jpg",
+  "duration": "18:47"
+ },
+ {
+  "id": "2024-fantano-the-internet-archive-situation",
+  "date": "2024-10-01",
+  "kind": "video",
+  "outlet": "fantano",
+  "title": "The Internet Archive situation",
+  "url": "https://www.youtube.com/watch?v=J9THbx2Zyqw",
+  "summary": "Music critic Anthony Fantano on the record labels' lawsuit over the Great 78 Project.",
+  "key": false,
+  "embed": {
+   "youtube": "J9THbx2Zyqw"
+  },
+  "image": "https://i.ytimg.com/vi/J9THbx2Zyqw/hqdefault.jpg",
+  "duration": "8:40"
+ },
+ {
   "id": "2024-wired-the-internet-archive-s-fight-to-save",
   "date": "2024-09-27",
   "kind": "article",
@@ -388,15 +496,16 @@
   "itn_shot": "static/thumbs/10fec75f864367c0.webp"
  },
  {
-  "id": "2024-the-verge-how-the-wayback-machine-is-trying-to",
+  "id": "2024-decoder-how-the-wayback-machine-is-trying-to",
   "date": "2024-09-05",
-  "kind": "article",
-  "outlet": "The Verge",
+  "kind": "audio",
+  "outlet": "Decoder (The Verge)",
   "title": "How the Wayback Machine is trying to solve the web’s growing linkrot problem",
   "url": "https://www.theverge.com/24236556/wayback-machine-linkrot-internet-archive-web-ai-mark-graham-decoder-interview-podcast",
   "summary": "Nilay Patel interviews Wayback Machine director Mark Graham on link rot and keeping the web's record.",
   "key": true,
   "author": "Nilay Patel",
+  "duration": "40:01",
   "itn_shot": "static/thumbs/3cd7fb50b4026764.webp"
  },
  {
@@ -412,6 +521,18 @@
   "itn_shot": "static/thumbs/8ad0038896768c5e.webp"
  },
  {
+  "id": "2024-why-is-this-happening-the-end-of-libraries-as-we-know-them",
+  "date": "2024-07-02",
+  "kind": "audio",
+  "outlet": "Why Is This Happening? (MSNBC)",
+  "title": "The end of libraries as we know them?",
+  "url": "https://www.ms.now/msnbc-podcast/msnbc/end-libraries-know-brewster-kahle-kyle-courtney-podcast-transcript-rcna160939",
+  "summary": "Chris Hayes talks with Brewster Kahle and Harvard's Kyle Courtney about digital lending and the future of libraries.",
+  "key": true,
+  "duration": "57:40",
+  "speakers": "Brewster Kahle; Kyle Courtney (Harvard Library)"
+ },
+ {
   "id": "2024-cbs-sunday-morning-the-wayback-machine-a-time-machine-f",
   "date": "2024-06-23",
   "kind": "video",
@@ -425,6 +546,29 @@
   },
   "image": "https://i.ytimg.com/vi/nQ6V9FkrO9U/hqdefault.jpg",
   "duration": "4:57"
+ },
+ {
+  "id": "2024-techstuff-the-internet-archive",
+  "date": "2024-05-06",
+  "kind": "audio",
+  "outlet": "TechStuff",
+  "title": "The Internet Archive",
+  "url": "https://omny.fm/shows/techstuff/the-internet-archive",
+  "summary": "A full episode of TechStuff on the history and work of the Internet Archive.",
+  "key": false,
+  "duration": "46:32"
+ },
+ {
+  "id": "2024-slate-what-next-tbd-the-internet-archive-endangered",
+  "date": "2024-04-21",
+  "kind": "audio",
+  "outlet": "Slate What Next: TBD",
+  "title": "The Internet Archive endangered",
+  "url": "https://shows.acast.com/whatnext-tbd-tech-power-and-the-future/episodes/69612db888da0c07c1b085f1",
+  "summary": "Wired's Kate Knibbs on the lawsuits that endanger the Internet Archive.",
+  "key": false,
+  "duration": "19:44",
+  "speakers": "Kate Knibbs (Wired)"
  },
  {
   "id": "2024-c-span-the-internet-archive-digital-librari",
@@ -464,6 +608,21 @@
   "key": false,
   "author": "Mike Powell",
   "itn_shot": "static/thumbs/35efd8b41e076dad.webp"
+ },
+ {
+  "id": "2023-all-things-lost-what-is-happening-to-the-internet-ar",
+  "date": "2023-04-27",
+  "kind": "video",
+  "outlet": "All Things Lost",
+  "title": "What is happening to the Internet Archive?",
+  "url": "https://www.youtube.com/watch?v=bp2aowF0jUw",
+  "summary": "A video essay on Hachette v. Internet Archive and what losing it could mean for preservation; seen nearly a million times.",
+  "key": false,
+  "embed": {
+   "youtube": "bp2aowF0jUw"
+  },
+  "image": "https://i.ytimg.com/vi/bp2aowF0jUw/hqdefault.jpg",
+  "duration": "16:45"
  },
  {
   "id": "2023-abc7-news-bay-area-ca-free-digital-library-at-center-of",
@@ -537,6 +696,21 @@
   "key": false
  },
  {
+  "id": "2022-the-commonwealth-club-brewster-kahle-public-libraries-and",
+  "date": "2022-10-12",
+  "kind": "video",
+  "outlet": "The Commonwealth Club",
+  "title": "Brewster Kahle: Public Libraries and American Democracy",
+  "url": "https://www.youtube.com/watch?v=UkR64u2B_1Y",
+  "summary": "Brewster Kahle at the Commonwealth Club on public libraries, democracy and digital lending.",
+  "key": false,
+  "embed": {
+   "youtube": "UkR64u2B_1Y"
+  },
+  "image": "https://i.ytimg.com/vi/UkR64u2B_1Y/hqdefault.jpg",
+  "duration": "57:25"
+ },
+ {
   "id": "2022-maddow-russian-sites",
   "date": "2022-05-10",
   "kind": "video",
@@ -553,6 +727,21 @@
   "image": "https://archive.org/services/img/MSNBCW_20220510_010000_The_Rachel_Maddow_Show",
   "quote": "…they were up for long enough that the great and good people at the Internet Archive, the Wayback Machine, they captured and saved all of it.",
   "note": "Broadcast 9 May 2022, 6 pm Pacific; the TV News Archive files it under its UTC date."
+ },
+ {
+  "id": "2022-the-new-york-public-library-brewster-kahle-and-tony-marx-the-int",
+  "date": "2022-04-25",
+  "kind": "video",
+  "outlet": "The New York Public Library",
+  "title": "Brewster Kahle and Tony Marx: The Internet Archive at 25",
+  "url": "https://www.youtube.com/watch?v=1pe-J8GER7I",
+  "summary": "Brewster Kahle in conversation with New York Public Library president Tony Marx about the Internet Archive at 25.",
+  "key": false,
+  "embed": {
+   "youtube": "1pe-J8GER7I"
+  },
+  "image": "https://i.ytimg.com/vi/1pe-J8GER7I/hqdefault.jpg",
+  "duration": "1:00:25"
  },
  {
   "id": "2022-nieman-lab-after-25-years-brewster-kahle-and-th",
@@ -615,6 +804,45 @@
   "wayback_url": "https://web.archive.org/web/20260826024418/https://time.com/6108581/internet-archive-future-books/"
  },
  {
+  "id": "2020-tech-won-t-save-us-major-publishers-want-to-shut-down-d",
+  "date": "2020-10-01",
+  "kind": "audio",
+  "outlet": "Tech Won't Save Us",
+  "title": "Major publishers want to shut down digital lending",
+  "url": "https://podcasts.apple.com/us/podcast/major-publishers-want-to-shut-down-digital-lending/id1507621076?i=1000493215427",
+  "summary": "Maria Bustillos on the publishers' lawsuit against the Internet Archive's digital lending.",
+  "key": false,
+  "duration": "45:22",
+  "speakers": "Maria Bustillos"
+ },
+ {
+  "id": "2020-this-week-in-startups-brewster-kahle-on-archiving-the-enti",
+  "date": "2020-09-18",
+  "kind": "audio",
+  "outlet": "This Week in Startups",
+  "title": "Brewster Kahle on archiving the entire internet",
+  "url": "https://www.thisweekinstartups.com/1111",
+  "summary": "Jason Calacanis interviews Brewster Kahle about archiving the entire internet.",
+  "key": false,
+  "embed": {
+   "youtube": "hbavuvSxsm0"
+  },
+  "image": "https://i.ytimg.com/vi/hbavuvSxsm0/hqdefault.jpg",
+  "speakers": "Brewster Kahle (host Jason Calacanis)"
+ },
+ {
+  "id": "2020-a16z-podcast-preserving-digital-history-how-to-cl",
+  "date": "2020-07-13",
+  "kind": "audio",
+  "outlet": "a16z Podcast",
+  "title": "Preserving digital history: how to close the web's memory hole",
+  "url": "https://a16z.simplecast.com/episodes/preserving-digital-history-how-to-close-the-webs-memory-hole-IMVJUhO6",
+  "summary": "Brewster Kahle and Sam Williams on closing the web's memory hole.",
+  "key": false,
+  "duration": "47:32",
+  "speakers": "Brewster Kahle; Sam Williams (Arweave)"
+ },
+ {
   "id": "2020-npr-publishers-sue-internet-archive-for",
   "date": "2020-06-03",
   "kind": "article",
@@ -625,6 +853,36 @@
   "key": false,
   "author": "Colin Dwyer",
   "itn_shot": "static/thumbs/9eb4c54cdb45974e.webp"
+ },
+ {
+  "id": "2020-michael-mjd-the-wayback-machine-view-old-website",
+  "date": "2020-06-01",
+  "kind": "video",
+  "outlet": "Michael MJD",
+  "title": "The Wayback Machine: view old websites in your browser",
+  "url": "https://www.youtube.com/watch?v=q47UQ2LR7nE",
+  "summary": "A retro-tech YouTuber's tour of the Wayback Machine and how to browse websites back to 1996.",
+  "key": false,
+  "embed": {
+   "youtube": "q47UQ2LR7nE"
+  },
+  "image": "https://i.ytimg.com/vi/q47UQ2LR7nE/hqdefault.jpg",
+  "duration": "10:20"
+ },
+ {
+  "id": "2020-joey-yee-the-internet-archive-is-way-more-imp",
+  "date": "2020-04-22",
+  "kind": "video",
+  "outlet": "Joey Yee",
+  "title": "The Internet Archive is way more important than you think",
+  "url": "https://www.youtube.com/watch?v=hLww6JRxD4k",
+  "summary": "An independent filmmaker visits the Internet Archive's headquarters and explains why it matters.",
+  "key": false,
+  "embed": {
+   "youtube": "hLww6JRxD4k"
+  },
+  "image": "https://i.ytimg.com/vi/hLww6JRxD4k/hqdefault.jpg",
+  "duration": "11:36"
  },
  {
   "id": "2020-npr-national-emergency-library-lends-a-h",
@@ -639,6 +897,16 @@
   "itn_shot": "static/thumbs/64bc906f6d0d6d44.webp"
  },
  {
+  "id": "2020-brainstuff-how-does-the-wayback-machine-work",
+  "date": "2020-01-10",
+  "kind": "audio",
+  "outlet": "BrainStuff",
+  "title": "How does the Wayback Machine work?",
+  "url": "https://www.iheart.com/podcast/105-brainstuff-20922291/episode/how-does-the-wayback-machine-work-55411455/",
+  "summary": "A short explainer on how the Wayback Machine works.",
+  "key": false
+ },
+ {
   "id": "2019-financial-times-how-the-internet-archive-is-waging-w",
   "date": "2019-09-16",
   "kind": "article",
@@ -649,6 +917,18 @@
   "key": false,
   "author": "Camilla Hodgson",
   "itn_shot": "static/thumbs/a90b22a807fc8b0c.webp"
+ },
+ {
+  "id": "2019-team-human-the-library-of-everything",
+  "date": "2019-04-24",
+  "kind": "audio",
+  "outlet": "Team Human",
+  "title": "The Library of Everything",
+  "url": "https://podcasts.apple.com/us/podcast/ep-128-brewster-kahle-the-library-of-everything/id1140331811?i=1000436246201",
+  "summary": "Douglas Rushkoff talks with Brewster Kahle about building a library of everything.",
+  "key": false,
+  "duration": "67:04",
+  "speakers": "Brewster Kahle"
  },
  {
   "id": "2019-marketplace-tech-if-it-s-online-it-s-not-permanent-in",
@@ -736,6 +1016,18 @@
   "author": "Philip Bump"
  },
  {
+  "id": "2017-recode-decode-brewster-kahle-the-internet-archive",
+  "date": "2017-03-01",
+  "kind": "audio",
+  "outlet": "Recode Decode",
+  "title": "Brewster Kahle, the Internet Archive",
+  "url": "https://www.vox.com/2017/3/8/14843408/transcript-internet-archive-founder-brewster-kahle-wayback-machine-recode-decode",
+  "summary": "Kara Swisher interviews Brewster Kahle about the Internet Archive, the Wayback Machine and the copy in Canada.",
+  "key": true,
+  "duration": "53:52",
+  "speakers": "Brewster Kahle"
+ },
+ {
   "id": "2017-pbs-newshour-internet-history-is-fragile-this-arc",
   "date": "2017-01-02",
   "kind": "video",
@@ -764,6 +1056,21 @@
   },
   "image": "https://i.ytimg.com/vi/cIb0KsGO4pg/hqdefault.jpg",
   "duration": "15:15"
+ },
+ {
+  "id": "2016-cnet-the-world-s-digital-history-is-store",
+  "date": "2016-12-19",
+  "kind": "video",
+  "outlet": "CNET",
+  "title": "The world's digital history is stored in this old church",
+  "url": "https://www.youtube.com/watch?v=J5p_4Rw7nNY",
+  "summary": "CNET goes inside the Internet Archive's San Francisco building as it turns 20.",
+  "key": false,
+  "embed": {
+   "youtube": "J5p_4Rw7nNY"
+  },
+  "image": "https://i.ytimg.com/vi/J5p_4Rw7nNY/hqdefault.jpg",
+  "duration": "2:39"
  },
  {
   "id": "2016-maddow-god-bless",
@@ -844,6 +1151,22 @@
   "wayback_url": "https://web.archive.org/web/20151015230331/http://www.theatlantic.com/technology/archive/2015/10/raiders-of-the-lost-web/409210/"
  },
  {
+  "id": "2015-the-long-now-foundation-the-web-in-an-eye-blink",
+  "date": "2015-02-24",
+  "kind": "video",
+  "outlet": "The Long Now Foundation",
+  "title": "The Web in an Eye Blink",
+  "url": "https://www.youtube.com/watch?v=kugg_fewUgQ",
+  "summary": "Jason Scott on rescuing GeoCities and early text files, and making old software playable in the browser at the Internet Archive.",
+  "key": false,
+  "embed": {
+   "youtube": "kugg_fewUgQ"
+  },
+  "image": "https://i.ytimg.com/vi/kugg_fewUgQ/hqdefault.jpg",
+  "duration": "1:00:48",
+  "note": "Given 24 February 2015; posted to YouTube in February 2020."
+ },
+ {
   "id": "2015-cbs-this-morning-an-inside-look-at-the-internet-archi",
   "date": "2015-01-31",
   "kind": "video",
@@ -881,6 +1204,21 @@
   "key": true,
   "author": "David Streitfeld",
   "itn_shot": "static/thumbs/47f2bf78c33acf59.webp"
+ },
+ {
+  "id": "2014-vpro-backlight-digital-amnesia",
+  "date": "2014-09-11",
+  "kind": "video",
+  "outlet": "VPRO Backlight",
+  "title": "Digital Amnesia",
+  "url": "https://www.youtube.com/watch?v=NdZxI3nFVJs",
+  "summary": "VPRO Backlight's documentary on digital memory loss, with a segment at the Internet Archive with Brewster Kahle and Jason Scott.",
+  "key": true,
+  "embed": {
+   "youtube": "NdZxI3nFVJs"
+  },
+  "image": "https://i.ytimg.com/vi/NdZxI3nFVJs/hqdefault.jpg",
+  "duration": "49:12"
  },
  {
   "id": "2014-vice-brewster-kahle-the-librarian-of-404",
@@ -939,7 +1277,23 @@
   "title": "Brewster's trillions: Internet Archive strives to keep web history alive",
   "url": "https://www.theguardian.com/technology/2013/apr/26/brewster-kahle-internet-archive",
   "summary": "The Guardian on the Internet Archive's work to keep web history alive as it passes hundreds of billions of saved pages.",
-  "key": false
+  "key": false,
+  "no_thumb": true
+ },
+ {
+  "id": "2013-twit-triangulation-triangulation-98-brewster-kahle",
+  "date": "2013-04-10",
+  "kind": "audio",
+  "outlet": "TWiT Triangulation",
+  "title": "Triangulation 98: Brewster Kahle",
+  "url": "https://twit.tv/shows/triangulation/episodes/98",
+  "summary": "Leo Laporte's long-form interview with Brewster Kahle on his career and the Internet Archive.",
+  "key": false,
+  "embed": {
+   "youtube": "06CkHpuGLEM"
+  },
+  "image": "https://i.ytimg.com/vi/06CkHpuGLEM/hqdefault.jpg",
+  "speakers": "Brewster Kahle (host Leo Laporte)"
  },
  {
   "id": "2012-internet-archive-books-in-browsers-2012",
@@ -966,6 +1320,22 @@
   "key": false,
   "author": "Benny Evangelista",
   "wayback_url": "https://web.archive.org/web/20251122114716/https://www.sfgate.com/default/article/Brewster-Kahle-s-Internet-Archive-3946898.php"
+ },
+ {
+  "id": "2011-the-long-now-foundation-universal-access-to-all-knowledge",
+  "date": "2011-11-30",
+  "kind": "video",
+  "outlet": "The Long Now Foundation",
+  "title": "Universal Access to All Knowledge",
+  "url": "https://www.youtube.com/watch?v=RV_ALlJGU_c",
+  "summary": "Brewster Kahle's Long Now seminar, hosted by Stewart Brand, on universal access to all knowledge: books, the web, music and film.",
+  "key": true,
+  "embed": {
+   "youtube": "RV_ALlJGU_c"
+  },
+  "image": "https://i.ytimg.com/vi/RV_ALlJGU_c/hqdefault.jpg",
+  "duration": "1:34:50",
+  "note": "Given 30 November 2011; posted to YouTube in May 2020."
  },
  {
   "id": "2011-internet-archive-books-in-browsers-2011",
@@ -997,6 +1367,22 @@
   "duration": "8:05"
  },
  {
+  "id": "2011-ap-archive-the-plan-to-scan-every-book-ever-pub",
+  "date": "2011-07-21",
+  "kind": "video",
+  "outlet": "AP Archive",
+  "title": "The plan to scan every book ever published",
+  "url": "https://www.youtube.com/watch?v=lPAY7gyXh84",
+  "summary": "Associated Press footage of donated books arriving at the Internet Archive's physical archive in Richmond, California.",
+  "key": false,
+  "embed": {
+   "youtube": "lPAY7gyXh84"
+  },
+  "image": "https://i.ytimg.com/vi/lPAY7gyXh84/hqdefault.jpg",
+  "duration": "4:30",
+  "note": "Filmed 21 July 2011; posted to YouTube in July 2015."
+ },
+ {
   "id": "2011-wnyc-on-the-media-an-internet-archivist-recommits-to-b",
   "date": "2011-06-10",
   "kind": "audio",
@@ -1004,7 +1390,8 @@
   "title": "An Internet Archivist Recommits to Books",
   "url": "https://www.wnycstudios.org/podcasts/otm/segments/140907-internet-archivist-recommits-books",
   "summary": "On the Media on the Internet Archive's plan to collect a physical copy of every book.",
-  "key": false
+  "key": false,
+  "no_thumb": true
  },
  {
   "id": "2011-ieee-spectrum-a-memory-of-webs-past",
@@ -1043,7 +1430,8 @@
   "url": "https://www.economist.com/technology-quarterly/2009/03/05/the-internets-librarian",
   "summary": "The Economist profiles Brewster Kahle, 'the internet's librarian', and his goal of universal access to all knowledge.",
   "key": true,
-  "wayback_url": "https://web.archive.org/web/20181106194819/https://www.economist.com/technology-quarterly/2009/03/05/the-internets-librarian"
+  "wayback_url": "https://web.archive.org/web/20181106194819/https://www.economist.com/technology-quarterly/2009/03/05/the-internets-librarian",
+  "no_thumb": true
  },
  {
   "id": "2008-ted-a-free-digital-library",
@@ -1202,6 +1590,22 @@
   "key": true,
   "author": "Brewster Kahle",
   "wayback_url": "https://web.archive.org/web/20260415091848/https://www.scientificamerican.com/article/preserving-the-internet/"
+ },
+ {
+  "id": "1996-computer-history-museum-brewster-kahle-and-tim-pozar-intervi",
+  "date": "1996-10-29",
+  "kind": "video",
+  "outlet": "Computer History Museum",
+  "title": "Brewster Kahle and Tim Pozar interviewed in 1996",
+  "url": "https://www.youtube.com/watch?v=u2h2LHRFbNA",
+  "summary": "Brewster Kahle, months after founding the Internet Archive, describes it and Alexa to the Computer History Museum's Marc Weber.",
+  "key": true,
+  "embed": {
+   "youtube": "u2h2LHRFbNA"
+  },
+  "image": "https://i.ytimg.com/vi/u2h2LHRFbNA/hqdefault.jpg",
+  "duration": "49:12",
+  "note": "Recorded 29 October 1996; posted to YouTube in March 2020."
  },
  {
   "id": "1996-wired-internet-in-a-box",

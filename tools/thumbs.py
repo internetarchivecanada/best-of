@@ -106,7 +106,7 @@ def main():
         if only and it["id"] not in only:
             continue
         dest = OUT / f"{it['id']}.webp"
-        if dest.exists() and not force:
+        if (dest.exists() and not force) or it.get("no_thumb"):
             continue
         got = None
         for how, src in candidates(it):

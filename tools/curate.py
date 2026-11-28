@@ -167,7 +167,7 @@ lm(38, "Nieman Lab on Brewster Kahle and the archive's 25 years of work to democ
 itn(5229, "article", "NPR on the March 2023 ruling for the publishers in Hachette v. Internet Archive.")
 itn(5201, "article", "Kate Knibbs on the split among writers and librarians over the Internet Archive's book lending.")
 itn(4837, "article", "Rolling Stone on record labels suing over the Great 78 Project's digitized 78 rpm records.")
-itn(3592, "article", "Nilay Patel interviews Wayback Machine director Mark Graham on link rot and keeping the web's record.", key=True, outlet="The Verge")
+itn(3592, "audio", "Nilay Patel interviews Wayback Machine director Mark Graham on link rot and keeping the web's record.", key=True, outlet="Decoder (The Verge)", duration="40:01")
 itn(3550, "article", "MIT Technology Review on why the appeals-court ruling against the Internet Archive matters for every library.")
 itn(3530, "article", "BBC Future on the archivists battling to save the web, and the scale of what is being lost.", key=True, outlet="BBC Future")
 itn(3460, "article", "Wired's long look inside the Internet Archive as lawsuits threaten parts of its work.", key=True, outlet="Wired")
@@ -209,12 +209,113 @@ add("2025-10-09", "event", "The Commonwealth Club", "Building and Preserving the
     embed={"youtube": "mM5WFHtdgQE"}, image="https://i.ytimg.com/vi/mM5WFHtdgQE/hqdefault.jpg", duration="46:18",
     speakers="Tim Berners-Lee, Brewster Kahle")
 
+
+# ---------------------------------------------------------------- YouTube (research/youtube.json, added 2026-11-28)
+Y = json.load(open(R / "youtube.json"))
+
+
+def yt(n, summary, *, date=None, outlet=None, title=None, key=False, kind="video", note=None):
+    x = Y[n]
+    add(date or x["date"], kind, outlet or x["channel"], title or x["title"],
+        f"https://www.youtube.com/watch?v={x['youtube_id']}", summary, key=key,
+        duration=x.get("duration"), embed={"youtube": x["youtube_id"]},
+        image=f"https://i.ytimg.com/vi/{x['youtube_id']}/hqdefault.jpg", note=note)
+
+
+yt(24, "Brewster Kahle, months after founding the Internet Archive, describes it and Alexa to the Computer History Museum's Marc Weber.",
+   date="1996-10-29", outlet="Computer History Museum", title="Brewster Kahle and Tim Pozar interviewed in 1996", key=True,
+   note="Recorded 29 October 1996; posted to YouTube in March 2020.")
+yt(15, "Associated Press footage of donated books arriving at the Internet Archive's physical archive in Richmond, California.",
+   date="2011-07-21", outlet="AP Archive", title="The plan to scan every book ever published",
+   note="Filmed 21 July 2011; posted to YouTube in July 2015.")
+yt(3, "Brewster Kahle's Long Now seminar, hosted by Stewart Brand, on universal access to all knowledge: books, the web, music and film.",
+   date="2011-11-30", outlet="The Long Now Foundation", title="Universal Access to All Knowledge", key=True,
+   note="Given 30 November 2011; posted to YouTube in May 2020.")
+yt(1, "VPRO Backlight's documentary on digital memory loss, with a segment at the Internet Archive with Brewster Kahle and Jason Scott.",
+   outlet="VPRO Backlight", title="Digital Amnesia", key=True)
+yt(16, "Jason Scott on rescuing GeoCities and early text files, and making old software playable in the browser at the Internet Archive.",
+   date="2015-02-24", outlet="The Long Now Foundation", title="The Web in an Eye Blink",
+   note="Given 24 February 2015; posted to YouTube in February 2020.")
+yt(5, "CNET goes inside the Internet Archive's San Francisco building as it turns 20.", outlet="CNET",
+   title="The world's digital history is stored in this old church")
+yt(23, "A retro-tech YouTuber's tour of the Wayback Machine and how to browse websites back to 1996.", outlet="Michael MJD",
+   title="The Wayback Machine: view old websites in your browser")
+yt(14, "An independent filmmaker visits the Internet Archive's headquarters and explains why it matters.", outlet="Joey Yee",
+   title="The Internet Archive is way more important than you think")
+yt(19, "Brewster Kahle in conversation with New York Public Library president Tony Marx about the Internet Archive at 25.",
+   outlet="The New York Public Library", title="Brewster Kahle and Tony Marx: The Internet Archive at 25")
+yt(18, "Brewster Kahle at the Commonwealth Club on public libraries, democracy and digital lending.",
+   outlet="The Commonwealth Club", title="Brewster Kahle: Public Libraries and American Democracy")
+yt(2, "A video essay on Hachette v. Internet Archive and what losing it could mean for preservation; seen nearly a million times.",
+   outlet="All Things Lost", title="What is happening to the Internet Archive?")
+yt(9, "Music critic Anthony Fantano on the record labels' lawsuit over the Great 78 Project.", outlet="fantano",
+   title="The Internet Archive situation")
+yt(0, "Fireship's fast explainer on the October 2024 attacks that took the Wayback Machine offline; seen almost two million times.",
+   outlet="Fireship", title="Hackers are destroying the Internet's history book right now", key=True)
+yt(6, "SomeOrdinaryGamers on the October 2024 hack and outage of the Internet Archive.", outlet="SomeOrdinaryGamers",
+   title="Hackers took down the Internet Archive")
+
+
+# ---------------------------------------------------------------- podcasts (research/podcasts.json, added 2026-11-28)
+P = json.load(open(R / "podcasts.json"))
+
+
+def pod(n, summary, *, outlet, title=None, key=False):
+    x = P[n]
+    yid = x.get("youtube_id")
+    dur = x.get("duration")
+    if dur and dur.startswith("about "):
+        dur = None
+    add(x["date"], "audio", outlet, title or x["title"], x["url"], summary, key=key, duration=dur,
+        speakers=x.get("guests") if x.get("guests") and x["guests"] not in ("None", "none (host-narrated)") else None,
+        embed={"youtube": yid} if yid else None,
+        image=f"https://i.ytimg.com/vi/{yid}/hqdefault.jpg" if yid else None)
+
+
+pod(12, "Leo Laporte's long-form interview with Brewster Kahle on his career and the Internet Archive.",
+    outlet="TWiT Triangulation", title="Triangulation 98: Brewster Kahle")
+pod(2, "Kara Swisher interviews Brewster Kahle about the Internet Archive, the Wayback Machine and the copy in Canada.",
+    outlet="Recode Decode", title="Brewster Kahle, the Internet Archive", key=True)
+pod(10, "Douglas Rushkoff talks with Brewster Kahle about building a library of everything.",
+    outlet="Team Human", title="The Library of Everything")
+pod(18, "A short explainer on how the Wayback Machine works.", outlet="BrainStuff",
+    title="How does the Wayback Machine work?")
+pod(11, "Brewster Kahle and Sam Williams on closing the web's memory hole.", outlet="a16z Podcast",
+    title="Preserving digital history: how to close the web's memory hole")
+pod(8, "Jason Calacanis interviews Brewster Kahle about archiving the entire internet.", outlet="This Week in Startups",
+    title="Brewster Kahle on archiving the entire internet")
+pod(14, "Maria Bustillos on the publishers' lawsuit against the Internet Archive's digital lending.",
+    outlet="Tech Won't Save Us", title="Major publishers want to shut down digital lending")
+pod(4, "Wired's Kate Knibbs on the lawsuits that endanger the Internet Archive.", outlet="Slate What Next: TBD",
+    title="The Internet Archive endangered")
+pod(13, "A full episode of TechStuff on the history and work of the Internet Archive.", outlet="TechStuff",
+    title="The Internet Archive")
+pod(1, "Chris Hayes talks with Brewster Kahle and Harvard's Kyle Courtney about digital lending and the future of libraries.",
+    outlet="Why Is This Happening? (MSNBC)", title="The end of libraries as we know them?", key=True)
+pod(3, "Today, Explained on the government web pages going offline in 2025, with Mark Graham of the Wayback Machine.",
+    outlet="Today, Explained (Vox)", title="Breaking the internet")
+pod(5, "BBC World Service's The Forum on libraries in the digital age, with Brewster Kahle.",
+    outlet="BBC World Service The Forum", title="Libraries in the digital age")
+pod(7, "Brian Lehrer talks with Mark Graham about preserving the internet.", outlet="WNYC The Brian Lehrer Show",
+    title="Preserving the internet")
+pod(17, "KQED's Close All Tabs on the Internet Archive becoming a federal depository library.",
+    outlet="KQED Close All Tabs", title="A big win for the Internet Archive")
+pod(6, "The EFF's How to Fix the Internet with Brewster Kahle on building and preserving the library of everything.",
+    outlet="EFF How to Fix the Internet", title="Building and preserving the library of everything")
+
 # originals that no longer load (checked 2026-11-28): link the Wayback Machine copy instead
 DEAD = {"1996-slate-the-art-of-losing-why-forgetting-eve", "1996-wired-internet-in-a-box"}
 for it in items:
     if it["id"] in DEAD:
         it["original_url"], it["url"] = it["url"], it["wayback_url"]
         it["note"] = "The original address no longer works; this link opens the copy saved in the Wayback Machine."
+
+# previews that are only cookie walls or error pages: show the outlet card instead
+NO_THUMB = {"2009-the-economist-the-internet-s-librarian", "2011-wnyc-on-the-media-an-internet-archivist-recommits-to-b",
+            "2013-the-guardian-brewster-s-trillions-internet-archiv", "2025-today-explained-breaking-the-internet"}
+for it in items:
+    if it["id"] in NO_THUMB:
+        it["no_thumb"] = True
 
 ids = [i["id"] for i in items]
 dups = {x for x in ids if ids.count(x) > 1}
