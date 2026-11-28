@@ -18,7 +18,7 @@ h1{{margin:0;font-size:104px;line-height:.95;letter-spacing:-2px}} h1 em{{color:
 p{{margin:26px 0 0;font:500 30px/1.35 -apple-system,Helvetica,sans-serif;color:#e6dfd0}}
 p b{{color:#fff}}
 </style></head><body><div class=m>{tiles}</div><div class=s></div>
-<div class=t><h1>Best of<br>the <em>Press</em></h1><p><b>{n} picks · {y0}–{y1}</b><br>The Internet Archive &amp; the Wayback Machine<br>in articles, broadcasts and talks</p></div></body></html>"""
+<div class=t><h1>Best of<br>the <em>Press</em></h1><p><b>{n} picks · {y0}–{y1}</b><br>The Internet Archive &amp; the Wayback Machine<br>in articles, videos and podcasts</p></div></body></html>"""
 d = tempfile.mkdtemp(); f = pathlib.Path(d) / "c.html"; f.write_text(html)
 png = pathlib.Path(d) / "c.png"
 subprocess.run(["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "--headless=new", f"--user-data-dir={d}/p",
