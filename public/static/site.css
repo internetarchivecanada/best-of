@@ -33,7 +33,7 @@ section.year{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:26px 
 section.year[hidden]{display:none}
 .yl{position:relative}
 .yl h2{position:sticky;top:70px;margin:0;font:700 2.6rem/1 Georgia,serif;color:var(--accent);letter-spacing:-.02em}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;align-content:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));grid-auto-flow:row dense;gap:18px;align-content:start}
 .tile{display:flex;flex-direction:column;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease;position:relative}
 .tile:hover,.tile:focus-visible{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.08),0 14px 30px rgba(40,30,10,.16)}
 .tile:focus-visible{outline:3px solid var(--key);outline-offset:2px}

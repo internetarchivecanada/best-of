@@ -83,7 +83,7 @@ section.year{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:26px 
 section.year[hidden]{display:none}
 .yl{position:relative}
 .yl h2{position:sticky;top:70px;margin:0;font:700 2.6rem/1 Georgia,serif;color:var(--accent);letter-spacing:-.02em}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;align-content:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));grid-auto-flow:row dense;gap:18px;align-content:start}
 .tile{display:flex;flex-direction:column;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease;position:relative}
 .tile:hover,.tile:focus-visible{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.08),0 14px 30px rgba(40,30,10,.16)}
 .tile:focus-visible{outline:3px solid var(--key);outline-offset:2px}
@@ -353,6 +353,12 @@ If something does not work for you, please <a href="{FEEDBACK}">tell us</a>.</p>
 </body></html>"""
     (PUB / "about").mkdir(exist_ok=True)
     (PUB / "about" / "index.html").write_text(about)
+
+    nf = head(f"Not found — {TITLE}", "Page not found.", SITE, 0).replace('href="static/', f'href="{BASE}static/').replace('src="static/', f'src="{BASE}static/').replace('href="./"', f'href="{BASE}"').replace('href="about/"', f'href="{BASE}about/"')
+    (PUB / "404.html").write_text(nf + f"""
+<main id="main" class="page"><h1>Page not found</h1><p>There is nothing at this address. <a href="{BASE}">See all the picks</a>.</p></main>
+{FOOT}
+</body></html>""")
 
     urls = [SITE, SITE + "about/"] + [f"{SITE}item/{i['id']}/" for i in items]
     (PUB / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
