@@ -4,16 +4,25 @@ const tiles=[...document.querySelectorAll('.tile')];
 const secs=[...document.querySelectorAll('section.year')];
 const chips=[...document.querySelectorAll('.chip[data-f]')];
 const count=document.getElementById('count');
+const qi=document.getElementById('q');
+const fold=t=>t.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let qt;qi.addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(()=>{const p=new URLSearchParams(location.search);
+  qi.value.trim()?p.set('q',qi.value.trim()):p.delete('q');history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()},120)});
+qi.form.addEventListener('submit',ev=>{ev.preventDefault();qi.blur()});
 function apply(){
   const p=new URLSearchParams(location.search);const k=p.get('kind')||'';const key=p.get('key')==='1';
+  const q=fold(p.get('q')||'');const words=q.split(/\s+/).filter(Boolean);
+  if(document.activeElement!==qi)qi.value=p.get('q')||'';
   chips.forEach(c=>{const f=c.dataset.f;c.setAttribute('aria-pressed',String(f==='key'?key:(f===k)||(f==='all'&&!k&&!key)))});
-  let n=0;tiles.forEach(t=>{const ok=(!k||t.dataset.kind===k)&&(!key||t.dataset.key==='1');t.hidden=!ok;if(ok)n++});
+  let n=0;tiles.forEach(t=>{const ok=(!k||t.dataset.kind===k)&&(!key||t.dataset.key==='1')&&words.every(w=>t.dataset.s.includes(w));t.hidden=!ok;if(ok)n++});
   secs.forEach(s=>{s.hidden=![...s.querySelectorAll('.tile')].some(t=>!t.hidden)});
   document.querySelectorAll('.years a').forEach(a=>{const s=document.getElementById(a.getAttribute('href').slice(1));a.hidden=s&&s.hidden});
   count.textContent=n+(n===1?' pick':' picks');
+  document.getElementById('none').hidden=n>0;
+  document.querySelector('.intro').hidden=!!(words.length);
 }
 chips.forEach(c=>c.addEventListener('click',ev=>{ev.preventDefault();const f=c.dataset.f;const p=new URLSearchParams(location.search);
-  if(f==='all'){p.delete('kind');p.delete('key')}else if(f==='key'){p.get('key')==='1'?p.delete('key'):p.set('key','1')}else{p.get('kind')===f?p.delete('kind'):p.set('kind',f)}
+  if(f==='all'){p.delete('kind');p.delete('key');p.delete('q');qi.value=''}else if(f==='key'){p.get('key')==='1'?p.delete('key'):p.set('key','1')}else{p.get('kind')===f?p.delete('kind'):p.set('kind',f)}
   history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()}));
 apply();
 const dlg=document.getElementById('player');const fr=dlg.querySelector('iframe');

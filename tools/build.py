@@ -33,6 +33,12 @@ def fmt_date(d):
         return d or ""
 
 
+def fold(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t)
+    return "".join(c for c in t if not unicodedata.combining(c)).lower()
+
+
 def embed_src(it):
     em = it.get("embed") or {}
     if "youtube" in em:
@@ -73,10 +79,17 @@ header.top nav a{margin-left:16px;color:var(--soft)}
 .chip{font:inherit;font-size:.88rem;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:5px 12px;border-radius:999px;cursor:pointer;text-decoration:none}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .chip .n{opacity:.6;margin-left:4px;font-size:.8em}
-.years{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin;flex:1 1 300px;min-width:0}
+.years{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1 1 300px;min-width:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 28px),transparent);padding:0 14px}
+.years::-webkit-scrollbar{display:none}
 .years a{font-size:.8rem;color:var(--soft);text-decoration:none;padding:3px 6px;border-radius:5px;white-space:nowrap}
 .years a:hover{background:var(--card);color:var(--ink)}
 .count{font-size:.85rem;color:var(--faint);margin-left:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.search{flex:0 1 260px;min-width:180px}
+.search input{width:100%;font:inherit;font-size:.9rem;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink)}
+.search input:focus{outline:2px solid var(--key);outline-offset:1px}
+.none{padding:30px 0;color:var(--soft);font-size:1.05rem}
+.none[hidden]{display:none}
 main{max-width:1320px;margin:0 auto;padding:8px 24px 40px}
 .intro{max-width:760px;color:var(--soft);margin:18px 0 6px}
 section.year{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:26px 0 8px;border-bottom:1px solid var(--rule)}
@@ -134,6 +147,7 @@ footer p{margin:4px 0}
   header.top{padding:16px 16px 10px;flex-wrap:wrap}header.top img{width:42px;height:42px}
   header.top nav{margin-left:0;width:100%}header.top nav a{margin:0 14px 0 0}
   .bar .in{padding:8px 16px;gap:6px 10px}.count{margin-left:0;display:none}
+  .search{flex:1 1 100%}
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.chip{white-space:nowrap}
   main,.page{padding-left:16px;padding-right:16px}
   section.year{grid-template-columns:1fr;gap:8px}.yl h2{position:static;font-size:2rem}
@@ -183,7 +197,9 @@ def tile(it, up=""):
     quote = f'<p class="quote">“{e(it["quote"])}”</p>' if it.get("quote") else ""
     author = f" · {e(it['author'])}" if it.get("author") else ""
     href = f"{up}item/{e(it['id'])}/"
-    data = f'data-kind="{it["kind"]}" data-key="{1 if it.get("key") else 0}" data-id="{e(it["id"])}"'
+    hay = " ".join(str(it.get(f) or "") for f in ("title", "outlet", "author", "summary", "quote", "speakers", "date"))
+    hay += " " + fmt_date(it["date"]) + " " + KINDS[it["kind"]][0]
+    data = f'data-kind="{it["kind"]}" data-key="{1 if it.get("key") else 0}" data-id="{e(it["id"])}" data-s="{e(fold(hay))}"'
     if playable:
         data += f' data-embed="{e(embed_src(it))}"'
     return f"""<a class="tile{' key' if it.get('key') else ''}" href="{href}" {data}>
@@ -199,16 +215,25 @@ const tiles=[...document.querySelectorAll('.tile')];
 const secs=[...document.querySelectorAll('section.year')];
 const chips=[...document.querySelectorAll('.chip[data-f]')];
 const count=document.getElementById('count');
+const qi=document.getElementById('q');
+const fold=t=>t.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let qt;qi.addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(()=>{const p=new URLSearchParams(location.search);
+  qi.value.trim()?p.set('q',qi.value.trim()):p.delete('q');history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()},120)});
+qi.form.addEventListener('submit',ev=>{ev.preventDefault();qi.blur()});
 function apply(){
   const p=new URLSearchParams(location.search);const k=p.get('kind')||'';const key=p.get('key')==='1';
+  const q=fold(p.get('q')||'');const words=q.split(/\s+/).filter(Boolean);
+  if(document.activeElement!==qi)qi.value=p.get('q')||'';
   chips.forEach(c=>{const f=c.dataset.f;c.setAttribute('aria-pressed',String(f==='key'?key:(f===k)||(f==='all'&&!k&&!key)))});
-  let n=0;tiles.forEach(t=>{const ok=(!k||t.dataset.kind===k)&&(!key||t.dataset.key==='1');t.hidden=!ok;if(ok)n++});
+  let n=0;tiles.forEach(t=>{const ok=(!k||t.dataset.kind===k)&&(!key||t.dataset.key==='1')&&words.every(w=>t.dataset.s.includes(w));t.hidden=!ok;if(ok)n++});
   secs.forEach(s=>{s.hidden=![...s.querySelectorAll('.tile')].some(t=>!t.hidden)});
   document.querySelectorAll('.years a').forEach(a=>{const s=document.getElementById(a.getAttribute('href').slice(1));a.hidden=s&&s.hidden});
   count.textContent=n+(n===1?' pick':' picks');
+  document.getElementById('none').hidden=n>0;
+  document.querySelector('.intro').hidden=!!(words.length);
 }
 chips.forEach(c=>c.addEventListener('click',ev=>{ev.preventDefault();const f=c.dataset.f;const p=new URLSearchParams(location.search);
-  if(f==='all'){p.delete('kind');p.delete('key')}else if(f==='key'){p.get('key')==='1'?p.delete('key'):p.set('key','1')}else{p.get('kind')===f?p.delete('kind'):p.set('kind',f)}
+  if(f==='all'){p.delete('kind');p.delete('key');p.delete('q');qi.value=''}else if(f==='key'){p.get('key')==='1'?p.delete('key'):p.set('key','1')}else{p.get('kind')===f?p.delete('kind'):p.set('kind',f)}
   history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()}));
 apply();
 const dlg=document.getElementById('player');const fr=dlg.querySelector('iframe');
@@ -258,11 +283,14 @@ def build():
             f"{first}–{last}, shown over time.")
     page = head(f"{TITLE} — the Internet Archive and the Wayback Machine in the news", desc, SITE) + f"""
 <div class="bar"><div class="in">
+  <form class="search" role="search" action="./" method="get"><label for="q" class="vh">Search the picks</label>
+    <input id="q" name="q" type="search" placeholder="Search: Maddow, lawsuit, 2001, NPR…" autocomplete="off"></form>
   <div class="chips" role="group" aria-label="Show">{''.join(chips)}</div>
   <nav class="years" aria-label="Jump to year">{yearnav}</nav>
   <span class="count" id="count" aria-live="polite">{len(items)} picks</span>
 </div></div>
 <main id="main">
+<p class="none" id="none" hidden>No picks match. <a href="./">Show all picks</a>.</p>
 <p class="intro">A short, hand-picked gallery: the features, broadcasts and interviews that best explain what the Internet Archive
 and its Wayback Machine are, why they matter, and how journalists use them — plus recordings of events at the Archive's
 San Francisco headquarters. Videos play here; articles open at the publisher, with a Wayback Machine copy one click away.</p>

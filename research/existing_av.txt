@@ -1,0 +1,47 @@
+2001-04-27 audio | NPR Talk of the Nation | Digital Preservation | 
+2007-05-11 audio | NPR Science Friday | Libraries Enter the Digital Age | 
+2007-07-29 video | KRON 4 | Brewster Kahle on KRON 4's Bay Area Web (Part One) | LgHY1enEgbk
+2008-09-10 video | TED | A free digital library | pXoHC2D15hM
+2010-10-21 event | Internet Archive | Books in Browsers 2010: Brewster Kahle's keynote | 
+2011-06-10 audio | WNYC On the Media | An Internet Archivist Recommits to Books | 
+2011-08-24 video | Democracy Now! | Brewster Kahle and Rick Prelinger on preservation | _dR8f3SFKvM
+2011-10-27 event | Internet Archive | Books in Browsers 2011 | 
+2012-10-24 event | Internet Archive | Books in Browsers 2012 | 
+2013-05-22 audio | NPR All Things Considered | The First Web Page, Amazingly, Is Lost | 
+2013-11-06 video | C-SPAN | American Artifacts Preview: Internet Archive | VlyO0ZWWZ6k
+2015-01-31 video | CBS This Morning | An inside look at the Internet Archive | 6wz90mBFwBk
+2015-12-18 audio | Science Friday | Backing Up the World Wide Web | 
+2016-11-29 video | MSNBC The Rachel Maddow Show | Rachel Maddow: “The Wayback Machine, it is a national treasure” | 
+2016-12-16 video | MSNBC The Rachel Maddow Show | Rachel Maddow: “God bless you, Wayback Machine” | 
+2016-12-29 video | Democracy Now! | Facing Possible Threats Under Trump, Internet Archive to Build Server  | cIb0KsGO4pg
+2017-01-02 video | PBS NewsHour | Internet history is fragile. This archive is making sure it doesn't di | K8I28erYFLc
+2019-03-31 video | NBC Sunday TODAY | The Internet Archive Wants To Be A Digital Library For Everything | 8Qk9Me2bQYg
+2019-04-09 audio | Marketplace Tech | If it’s online, it’s not permanent. Internet archives can disappear. | 
+2021-10-22 audio | KQED Forum | The Internet Archive Turns 25 | 
+2021-12-21 audio | BBC World Service | Digital Planet: The Internet Archive is 25! | 
+2022-03-16 video | The San Francisco Standard | The Internet is Archived in This Former Church | 86ViWCG2u3Q
+2022-05-10 video | MSNBC The Rachel Maddow Show | Rachel Maddow on anti-war headlines the Wayback Machine saved | 
+2022-11-11 audio | WNYC On the Media | The Lawsuit Over E-Book Lending | 
+2023-01-27 audio | NPR TED Radio Hour | How do you create an internet archive of all human knowledge? | 
+2023-04-03 video | ABC7 News Bay Area | CA free digital library at center of ongoing legal battle with publish | P40h4vvcTRI
+2023-05-25 audio | Marketplace Tech | The challenges of archiving the internet | 
+2024-04-03 video | C-SPAN | The Internet Archive & Digital Libraries | _f2Fiu0tICE
+2024-06-23 video | CBS Sunday Morning | The Wayback Machine, a time machine for the web | nQ6V9FkrO9U
+2024-07-11 audio | Marketplace Tech | More website links are expiring. Is it a bug or a feature of the inter | 
+2024-10-23 audio | CBC As It Happens | Internet Archive hack a signal that cultural institutions are cyber cr | 
+2024-10-29 audio | NPR All Things Considered | What would be lost if the Internet Archive were no more? | 
+2025-01-07 audio | WBUR On Point | The Internet Archive is in danger | 
+2025-02-25 video | CBS News | How the Wayback Machine is preserving outdated government websites | xX5Hz7luELk
+2025-02-28 video | Democracy Now! | Wayback Machine Saves Thousands of Federal Webpages Amid Purge of Gove | U38hSOZgQAk
+2025-03-19 audio | KQED Close All Tabs | What Happens if the Internet Archive Goes Dark? | 
+2025-03-23 audio | NPR All Things Considered | As the Trump administration purges web pages, this group is rushing to | 
+2025-05-03 video | BBC News | Can the Internet Archive save our digital history? | jh98N46DM5k
+2025-05-26 video | BBC Reel | An inside look at how the Internet Archive saves the web | 
+2025-10-07 event | Internet Archive | The Vast Blue We: Del Sol Quartet at the Internet Archive | 
+2025-10-09 event | The Commonwealth Club | Building and Preserving the Web: Tim Berners-Lee and Brewster Kahle | mM5WFHtdgQE
+2025-10-22 event | Internet Archive | The Web We've Built: celebrating one trillion web pages | 
+2025-10-22 event | Internet Archive | The Web We've Built: documentary | 
+2025-11-16 video | CNN | Inside the old church where one trillion webpages are being saved | 
+2026-04-21 audio | Marketplace Tech | News sites are blocking access to Internet Archive's Wayback Machine | 
+2026-05-06 video | TVO Today | What is the Wayback Machine? | Deep Dive | gKROdqyUNxg
+2026-10-21 event | Internet Archive | Democracy's Library: Tools for Participation | 
