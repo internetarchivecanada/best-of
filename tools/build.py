@@ -12,7 +12,7 @@ PUB = ROOT / "public"
 BASE = "/best-of/"
 SITE = "https://wayback-labs.sf.archive.org" + BASE
 TITLE = "Best of the Press"
-SUB = "The Internet Archive and the Wayback Machine in the news, 1996–2026"
+SUB = "The Internet Archive, its Wayback Machine, Open Library and TV News Archive in the news, 1996–2026"
 FEEDBACK = "mailto:info@archive.org?subject=Best%20of%20the%20Press"
 
 KINDS = {
@@ -288,7 +288,7 @@ def build():
 
     desc = (f"{len(items)} hand-picked articles, broadcasts and talks about the Internet Archive and the Wayback Machine, "
             f"{first}–{last}, shown over time.")
-    page = head(f"{TITLE} — the Internet Archive and the Wayback Machine in the news", desc, SITE) + f"""
+    page = head(f"{TITLE} — the Internet Archive in the news", desc, SITE) + f"""
 <div class="bar"><div class="in">
   <form class="search" role="search" action="./" method="get"><label for="q" class="vh">Search the picks</label>
     <input id="q" name="q" type="search" placeholder="Search: Maddow, lawsuit, 2001, NPR…" autocomplete="off"></form>
@@ -299,7 +299,7 @@ def build():
 <main id="main">
 <p class="none" id="none" hidden>No picks match. <a href="./">Show all picks</a>.</p>
 <p class="intro">A short, hand-picked gallery: the features, broadcasts and interviews that best explain what the Internet Archive
-and its Wayback Machine are, why they matter, and how journalists use them — plus recordings of events at the Archive's
+and its Wayback Machine, Open Library and TV News Archive are, why they matter, and how journalists use them — plus recordings of events at the Archive's
 San Francisco headquarters. Videos play here; articles open at the publisher, with a Wayback Machine copy one click away.</p>
 {''.join(secs)}
 </main>
@@ -355,8 +355,8 @@ San Francisco headquarters. Videos play here; articles open at the publisher, wi
     about = head(f"About — {TITLE}", "How the picks were chosen.", f"{SITE}about/", 1) + f"""
 <main id="main" class="page">
 <h1>About this gallery</h1>
-<p>{TITLE} is a hand-picked gallery of {len(items)} pieces ({src_counts}) about the Internet Archive and the Wayback Machine,
-from {first} to {last}. It is meant as a starting point: the stories, broadcasts and interviews that best explain what the
+<p>{TITLE} is a hand-picked gallery of {len(items)} pieces ({src_counts}) about the Internet Archive and its Wayback Machine,
+Open Library and TV News Archive, from {first} to {last}. It is meant as a starting point: the stories, broadcasts and interviews that best explain what the
 Archive does and why people rely on it, shown year by year. It is not a complete record. For that, see
 <a href="https://wayback-labs.sf.archive.org/inthenews/">In The News</a>, which lists more than 12,000 media mentions and was the
 main source for these picks.</p>
@@ -367,6 +367,8 @@ passing mentions or routine briefs.</li>
 <li>Television and radio from Marketplace, CBS, NBC, the BBC, NPR and others, including Rachel Maddow's segments about the
 Wayback Machine, played from the Internet Archive's TV News Archive.</li>
 <li>Recordings of public events at the Internet Archive's headquarters in San Francisco.</li>
+<li>Coverage of Open Library and of the TV News Archive (including Marion Stokes's tapes); search for
+"Open Library" or "TV News Archive" to see those pieces.</li>
 <li>Pieces marked <b>Key</b> are the ones to start with.</li>
 </ul>
 <p>Dates are publication or broadcast dates as given by the publisher. Summaries describe what each piece covers; quotations are
