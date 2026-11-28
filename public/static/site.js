@@ -10,7 +10,7 @@ let qt;qi.addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(()=>{cons
   qi.value.trim()?p.set('q',qi.value.trim()):p.delete('q');history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()},120)});
 document.querySelectorAll('a.tl').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();const p=new URLSearchParams(location.search);
   const k=a.dataset.topic;k&&p.get('topic')!==k?p.set('topic',k):p.delete('topic');
-  history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply();document.getElementById('main').scrollIntoView({behavior:'smooth'})}));
+  history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));apply()}));
 qi.form.addEventListener('submit',ev=>{ev.preventDefault();qi.blur()});
 function apply(){
   const p=new URLSearchParams(location.search);const k=p.get('kind')||'';const key=p.get('key')==='1';
@@ -23,7 +23,6 @@ function apply(){
   document.querySelectorAll('.years a').forEach(a=>{const s=document.getElementById(a.getAttribute('href').slice(1));a.hidden=s&&s.hidden});
   count.textContent=n+(n===1?' pick':' picks');
   document.getElementById('none').hidden=n>0;
-  document.querySelector('.intro').hidden=!!(words.length||tp);
 }
 chips.forEach(c=>c.addEventListener('click',ev=>{ev.preventDefault();const f=c.dataset.f;const p=new URLSearchParams(location.search);
   if(f==='all'){p.delete('kind');p.delete('key');p.delete('q');p.delete('topic');qi.value=''}else if(f==='key'){p.get('key')==='1'?p.delete('key'):p.set('key','1')}else{p.get('kind')===f?p.delete('kind'):p.set('kind',f)}
